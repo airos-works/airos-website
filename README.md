@@ -65,8 +65,9 @@ both from the repository's actual Pages configuration.
   libraries and run on that board (ARM64 release hrev60207+2552, RK3588 NPU); each `.out` file is
   the output they printed. When the kit's API changes, update the JSON and rebuild and re-run
   the examples.
-- Virtualization (`docs/virtualization/`): running the x86-64 and ARM64 ISOs in QEMU on Linux
-  and in UTM on a Mac. In the header, Documentation opens a menu on hover or keyboard focus:
+- Virtualization (`docs/virtualization/`): running the x86-64 and ARM64 ISOs in QEMU on Linux,
+  in UTM on a Mac and (x86-64) in VMware Workstation and Fusion, and sharing the clipboard and
+  files with the host. In the header, Documentation opens a menu on hover or keyboard focus:
   API (`docs/`) and Virtualization (below 1060 pixels the menu is hidden, and the docs overview
   links to the guide). The QEMU command lines were checked on 17 November 2026 with the
   16 November x86-64 and 17 November ARM64 ISOs in QEMU 10.2 on Linux (ARM64 emulated): each
@@ -74,6 +75,11 @@ both from the repository's actual Pages configuration.
   disk driver on x86-64, so the guide uses NVMe; `bootindex=1` keeps OVMF from trying the
   network before the installed disk. The UTM settings are UTM's own defaults, read from its
   source, with the devices the QEMU runs showed are needed; UTM itself was not run.
+  The VMware section (Workstation and Fusion) follows from the devices VMware emulates and
+  the drivers in the x86-64 image; VMware was not run, and the page says so. "Clipboard and
+  files" covers airos-works/haiku's vm_agent (haiku#241, `docs/airos/VM-AGENT.md` there): its
+  QEMU lines were run on 29 November 2026 with QEMU 10.2, spice-gtk 0.42 and phodav 3.0 and
+  QEMU's own qemu-vdagent; UTM's channels are its defaults, read from its source.
 - Installation (`docs/install/`, under Documentation in the header menu): a platform selector
   (the apps page's tabs) with a guide for each: x86-64 PC, ARM64 with UEFI (ROCK 5 ITX,
   Dragon Q8B), Raspberry Pi 4 and 5, Cubie A7S and Intel Mac. Each covers the download (direct

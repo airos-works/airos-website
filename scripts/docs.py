@@ -113,7 +113,7 @@ def overview(s):
     total = sum(len(kit['changes']) for kit in k['kits'])
     body += f'<a class="doc-card feature" href="{s.url("docs/kits/")}"><span class="tag">{total} changes</span><strong>Kit differences</strong><span>Every public API the fork adds or changes, shown as a diff against Haiku, plus behaviour changes and the private APIs system apps use.</span><em>Kit by kit →</em></a>'
     body += '</div>'
-    body += f'<p>To install air/OS on a PC, an ARM64 board, a Raspberry Pi, a Cubie A7S or an Intel Mac, see the {s.link(s.url("docs/install/"), "installation guides →")} To try your app, or air/OS itself, without a spare computer, run it in a virtual machine: {s.link(s.url("docs/virtualization/"), "QEMU and UTM set-up →")}</p></section>'
+    body += f'<p>To install air/OS on a PC, an ARM64 board, a Raspberry Pi, a Cubie A7S or an Intel Mac, see the {s.link(s.url("docs/install/"), "installation guides →")} To try your app, or air/OS itself, without a spare computer, run it in a virtual machine: {s.link(s.url("docs/virtualization/"), "QEMU, UTM and VMware set-up →")}</p></section>'
 
     body += '<section id="kits"><h2>Kit by kit</h2>'
     rows = []
@@ -548,7 +548,26 @@ def virtualization(s):
     never reached the installed disk. The UTM settings are UTM's own defaults,
     read from its source (Configuration/*.swift, main, 17 November 2026); the
     Intel Mac defaults (q35, virtio-vga, e1000, IDE/SATA) were booted in QEMU and
-    the Installer offered the SATA disk. UTM itself was not run."""
+    the Installer offered the SATA disk. UTM itself was not run.
+
+    Clipboard and files (29 November 2026, airos-works/haiku haiku#241,
+    vm_agent and virtio_console, docs/airos/VM-AGENT.md there): the QEMU
+    lines below were run with QEMU 10.2 and the x86-64 image with that
+    branch: the Python host side, spice-gtk 0.42 with phodav 3.0 (Ubuntu's,
+    the client virt-viewer and virt-manager use) and qemu-vdagent through
+    QEMU's VNC server; Tracker's Paste of host files on the Desktop. UTM's
+    channels are its QEMU defaults for q35 and virt machines, read from its
+    source (UTMQemuConfigurationSharing.swift: clipboard sharing and WebDAV
+    directory sharing on; UTMQemuConfiguration+Arguments.swift: the
+    com.redhat.spice.0 and org.spice-space.webdav.0 ports).
+
+    VMware was not available to run: its settings come from the devices
+    VMware documents and the drivers in the x86-64 image (ahci, nvme_disk,
+    ipro1000, vmxnet, hda, xhci; no driver for its SCSI controllers, its
+    ES1371 sound card or its SVGA adapter, so the EFI loader's frame buffer,
+    which takes the largest GOP mode unless one is chosen in the boot menu,
+    opened with Space). The clipboard follows open-vm-tools' legacy copy and
+    paste (copyPasteCompat.c, pointer.cpp)."""
     dl = s.url('downloads/#system')
     body = '<aside class="note"><strong>What to expect.</strong> A virtual machine is the quickest way to try air/OS, but it isn’t the hardware air/OS is tuned for. The desktop is drawn by the processor, without graphics acceleration, and the GPU, video and NPU features on the ' + s.link(s.url('hardware/'), 'hardware page') + ' don’t apply. The desktop, the apps and the network work as they do on a PC.</aside>'
 
@@ -626,6 +645,62 @@ qemu-system-aarch64 -machine virt -accel kvm -cpu host -m 4G -smp 4 \\
     body += '<p>Click <strong>Save</strong>, then start the machine with ▶︎. It starts from the ISO: install as in <a href="#qemu-install">Install and start from the disk</a>, choosing the 32 GB disk (<strong>QEMU NVMe Ctrl</strong> on Apple silicon, <strong>QEMU HARDDISK</strong> on an Intel Mac). When the Installer has finished, don’t click Restart: shut air/OS down from the Deskbar menu (<strong>Shutdown…</strong> → <strong>Power off</strong>), then in UTM’s window select the CD/DVD drive and choose <strong>Clear</strong>: UTM starts the drives in the order they are listed, so with the ISO still attached it would start the installer again.</p>'
     body += '<p>UTM captures the mouse when you click in the window; press <kbd>Control</kbd>+<kbd>Option</kbd> to release it.</p></section>'
 
+    body += '<section class="guide" id="vmware"><h2>VMware Workstation and Fusion</h2>'
+    body += '<p>' + s.link('https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion', 'VMware Workstation Pro ↗') + ' (Windows and Linux) and VMware Fusion (Mac) run the x86-64 ISO, on an Intel or AMD processor. air/OS has drivers for VMware’s SATA and NVMe disks, its Intel and VMXNET3 network cards, its HD Audio and its USB controllers, but not for its SCSI controllers, its Ensoniq sound card or its graphics adapter: the desktop is drawn into the picture the firmware sets up, without graphics acceleration.</p>'
+    body += '<aside class="note"><strong>Not tried yet.</strong> These settings follow from the devices VMware emulates and the drivers air/OS has; air/OS has not been run in VMware for this guide. If something here doesn’t work, ' + s.link(s.url('report/'), 'report it') + '.</aside>'
+    body += '<h3 id="vmware-create">Create the virtual machine</h3><ol class="steps">'
+    body += '<li>Workstation: <strong>File</strong> ▸ <strong>New Virtual Machine…</strong>, choose <strong>Custom (advanced)</strong>. Fusion: <strong>File</strong> ▸ <strong>New…</strong>, then <strong>Create a custom virtual machine</strong>.</li>'
+    body += '<li>Choose the unpacked <code>airos-x86_64.iso</code> as the installer disc image. VMware doesn’t know air/OS: as the operating system, choose <strong>Other</strong> ▸ <strong>Other 64-bit</strong>.</li>'
+    body += '<li>Set the firmware to <strong>UEFI</strong>, with Secure Boot off (Workstation asks in the wizard; in Fusion it is under <strong>Settings</strong> ▸ <strong>Advanced</strong>).</li>'
+    body += '<li>Give it <strong>4 GB</strong> of memory and <strong>2 to 4</strong> processor cores, <strong>NAT</strong> networking, and a new <strong>32 GB</strong> disk of type <strong>NVMe</strong> or <strong>SATA</strong>, not SCSI.</li>'
+    body += '<li>Finish, but don’t start it yet.</li></ol>'
+    body += '<h3 id="vmware-settings">Check the settings</h3>'
+    body += table(['Device', 'Choose', 'Why'], [
+        ['Hard disk and CD/DVD drive', 'NVMe or SATA', 'air/OS has no driver for VMware’s SCSI controllers (LSI Logic, LSI Logic SAS, PVSCSI)'],
+        ['Network adapter', '<code>e1000e</code> (or <code>e1000</code>, or <code>vmxnet3</code>)', 'All three have air/OS drivers'],
+        ['Sound card', 'HD Audio', 'VMware’s other sound card, the Ensoniq ES1371, has no air/OS driver'],
+        ['USB controller', 'USB 3.1', 'air/OS’s xHCI driver'],
+        ['Display', '<strong>Accelerate 3D graphics</strong> off', 'air/OS draws in software in a virtual machine'],
+    ])
+    body += '<p>Some of these are only in the virtual machine’s <code>.vmx</code> file (in its folder; edit it while VMware is closed). These lines give HD Audio, the e1000e card, and a USB pointer that follows the host’s, so the pointer moves in and out of the window without being captured:</p>'
+    body += pre("""firmware = "efi"
+sound.virtualDev = "hdaudio"
+ethernet0.virtualDev = "e1000e"
+usb_xhci.present = "TRUE"
+mouse.vusb.enable = "TRUE"
+mouse.vusb.useBasicMouse = "FALSE"
+""")
+    body += '<p>Start the machine. It starts from the ISO: install as in <a href="#qemu-install">Install and start from the disk</a>, choosing the 32 GB disk under <strong>Erase a whole disk and set it up for UEFI</strong>. After the Installer has finished, shut air/OS down, disconnect the CD/DVD drive (or remove the ISO from it) and start the machine again.</p>'
+    body += '<p>The screen’s size is the one VMware’s firmware offers that is largest. To pick another, press the space bar while air/OS starts; in the boot menu, choose <strong>Select video mode</strong>, then <strong>Continue booting</strong>. Without the USB pointer above, VMware captures the mouse when you click in the window: <kbd>Ctrl</kbd>+<kbd>Alt</kbd> releases it in Workstation, <kbd>Control</kbd>+<kbd>Command</kbd> in Fusion.</p>'
+    body += '<p>VMware Fusion on a Mac with Apple silicon runs ARM64 systems only; there, use ' + s.link('#utm', 'UTM') + ' with the ARM64 ISO.</p></section>'
+
+    body += '<section class="guide" id="sharing"><h2>Clipboard and files</h2>'
+    body += '<p>In a virtual machine, air/OS shares the clipboard with the host: copy on one side, paste on the other. What it shares depends on the host:</p>'
+    body += table(['Host', 'Text', 'Pictures', 'Files to air/OS'], [
+        ['virt-manager, virt-viewer and other SPICE viewers', 'Both ways', 'Both ways', 'Copy on the host, <strong>Paste</strong> in an air/OS folder or on the Desktop; or drop files onto the window (they land on the Desktop)'],
+        ['UTM', 'Both ways', 'Both ways', 'As far as UTM’s viewer passes them on'],
+        ['QEMU’s own window or VNC server', 'Both ways', '—', '—'],
+        ['VMware', 'Both ways, when the pointer crosses the window’s edge', '—', '—'],
+    ])
+    body += '<p>Files don’t go the other way: SPICE has no way to send them to the host. Nothing needs to be installed in air/OS; it works with images from 29 November 2026 on.</p>'
+    body += '<h3 id="sharing-qemu">QEMU</h3>'
+    body += '<p>The clipboard goes through a VirtIO serial port named <code>com.redhat.spice.0</code>. With QEMU’s own window (<code>-display gtk</code>) or its VNC server, add to the command line:</p>'
+    body += pre("""-device virtio-serial-pci \\
+-chardev qemu-vdagent,id=vdagent,clipboard=on \\
+-device virtserialport,chardev=vdagent,name=com.redhat.spice.0""")
+    body += '<p>A VNC viewer shares the clipboard only if it has VNC’s extended clipboard, as TigerVNC does. For pictures and files, use SPICE: these lines give QEMU a SPICE server, the agent’s port and the port copied files travel over, and <code>remote-viewer spice://127.0.0.1:5930</code> (from virt-viewer) shows the machine:</p>'
+    body += pre("""-spice port=5930,addr=127.0.0.1,disable-ticketing=on \\
+-device virtio-serial-pci \\
+-chardev spicevmc,id=vdagent,name=vdagent \\
+-device virtserialport,chardev=vdagent,name=com.redhat.spice.0 \\
+-chardev spiceport,id=webdav,name=org.spice-space.webdav.0 \\
+-device virtserialport,chardev=webdav,name=org.spice-space.webdav.0""")
+    body += '<p>In virt-manager, a machine with a SPICE display usually has the agent’s channel already; if not, add it with <strong>Add Hardware</strong> ▸ <strong>Channel</strong> ▸ <code>com.redhat.spice.0</code> (spicevmc). Add <code>org.spice-space.webdav.0</code> (spiceport) the same way for copied files.</p>'
+    body += '<h3 id="sharing-utm">UTM</h3>'
+    body += '<p>Nothing to set up: <strong>Clipboard Sharing</strong> and the SPICE WebDAV directory share are on by default (the machine’s <strong>Sharing</strong> settings), and they give air/OS both ports.</p>'
+    body += '<h3 id="sharing-vmware">VMware</h3>'
+    body += '<p>Text is passed when the pointer moves into the window (the host’s text) and out of it (air/OS’s), as VMware’s tools do for systems without its newer copy and paste. Copy and paste must be allowed in the machine’s <strong>Guest Isolation</strong> settings; files can’t be copied this way, so use a network share for them.</p></section>'
+
     body += '<section class="guide" id="trouble"><h2>If something goes wrong</h2><ul class="checks">'
     body += '<li><strong>The Installer doesn’t list the disk.</strong> The virtual disk probably uses the VirtIO interface: air/OS, like Haiku, has no VirtIO disk driver on x86-64. Use NVMe as above (SATA works too).</li>'
     body += '<li><strong>A black screen on a Mac with Apple silicon.</strong> Check that the display card is <code>ramfb</code>, the display these instructions were checked with. Display cards with their own video memory, such as VGA, generally don’t work in ARM64 virtual machines on Apple silicon.</li>'
@@ -633,10 +708,10 @@ qemu-system-aarch64 -machine virt -accel kvm -cpu host -m 4G -smp 4 \\
     body += '<li><strong>It started, then stopped in the kernel debugger.</strong> ' + s.link(s.url('report/'), 'Report an issue') + ' with the virtual machine’s settings and, if you can, the serial output (QEMU: add <code>-serial file:serial.log</code>).</li>'
     body += '</ul></section>'
 
-    toc = [('image', 'Pick the image'), ('qemu', 'QEMU on Linux'), ('qemu-install', 'Install and start'), ('utm', 'UTM on a Mac'), ('utm-settings', 'UTM settings'), ('trouble', 'If something goes wrong')]
-    doc_page(s, 'docs/virtualization/', 'Virtualization', 'Run air/OS in a virtual machine: QEMU on Linux, and UTM on a Mac with Apple silicon or an Intel processor.',
+    toc = [('image', 'Pick the image'), ('qemu', 'QEMU on Linux'), ('qemu-install', 'Install and start'), ('utm', 'UTM on a Mac'), ('utm-settings', 'UTM settings'), ('vmware', 'VMware'), ('vmware-settings', 'VMware settings'), ('sharing', 'Clipboard and files'), ('trouble', 'If something goes wrong')]
+    doc_page(s, 'docs/virtualization/', 'Virtualization', 'Run air/OS in a virtual machine: QEMU on Linux, UTM on a Mac, and VMware Workstation and Fusion, with the clipboard and files shared with the host.',
              'Documentation · Virtualization', 'air/OS in a virtual machine.',
-             'Try air/OS without a spare computer. The x86-64 and ARM64 ISOs start in QEMU on Linux and in UTM on a Mac, and install onto a virtual disk.', toc, body, tabs=False)
+             'Try air/OS without a spare computer. The x86-64 and ARM64 ISOs start in QEMU on Linux and in UTM on a Mac, the x86-64 ISO in VMware, and install onto a virtual disk. Copy and paste works between air/OS and the host.', toc, body, tabs=False)
 
 
 # ---------------------------------------------------------------- installation
