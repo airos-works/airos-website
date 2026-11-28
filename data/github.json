@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T07:59:27+00:00",
+  "updated": "2026-11-28T20:16:14+00:00",
   "ci_head": "951125becf9b78623304480cab917672e396adc4",
   "sources": [
     {
@@ -31405,8 +31405,158 @@
       "branch": "main",
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
-      "head": "506eead9bed779b80ee32fb1d6562d511e2f1c9f",
+      "head": "33b7426999f292bf92656d28ade1e41278476829",
       "commits": [
+        {
+          "sha": "429a3f99c40b9a71857b67eb1a99e2471da81d90",
+          "url": "https://github.com/airos-works/summit/commit/429a3f99c40b9a71857b67eb1a99e2471da81d90",
+          "date": "2026-11-28T19:44:22Z",
+          "subject": "Android: WebDriver screenshots of the viewport as composited"
+        },
+        {
+          "sha": "fead47c4b04e0fd8cef1f57e79402a01bc354bb3",
+          "url": "https://github.com/airos-works/summit/commit/fead47c4b04e0fd8cef1f57e79402a01bc354bb3",
+          "date": "2026-11-28T19:14:48Z",
+          "subject": "Android: chrome.downloads for extensions"
+        },
+        {
+          "sha": "e797e442d8d8f0c42d627869c14ebe49ebdaf15c",
+          "url": "https://github.com/airos-works/summit/commit/e797e442d8d8f0c42d627869c14ebe49ebdaf15c",
+          "date": "2026-11-28T18:28:30Z",
+          "subject": "Android: long-press menus for links, images and videos"
+        },
+        {
+          "sha": "2fd848369340c48e12e1bcd8e67f8b67be86bf75",
+          "url": "https://github.com/airos-works/summit/commit/2fd848369340c48e12e1bcd8e67f8b67be86bf75",
+          "date": "2026-11-28T18:10:14Z",
+          "subject": "Engine: the arm64 overlay applies again (captureVisibleTab without Skia types)"
+        },
+        {
+          "sha": "7499012ed81e301ab2a02f3ef78baf4533580b9e",
+          "url": "https://github.com/airos-works/summit/commit/7499012ed81e301ab2a02f3ef78baf4533580b9e",
+          "date": "2026-11-28T18:00:33Z",
+          "subject": "Android WPT: an emulator fleet with hosts entries, runs spread over it"
+        },
+        {
+          "sha": "646848c80b4c4d025289b4c791ac3d34fbc21b89",
+          "url": "https://github.com/airos-works/summit/commit/646848c80b4c4d025289b4c791ac3d34fbc21b89",
+          "date": "2026-11-28T17:53:36Z",
+          "subject": "Android deps: libsoup does not resend a streamed body on a 421; WPT without the proxy"
+        },
+        {
+          "sha": "d6fcbd7c03d16a0a419656cd6f7c362ee8c9b47a",
+          "url": "https://github.com/airos-works/summit/commit/d6fcbd7c03d16a0a419656cd6f7c362ee8c9b47a",
+          "date": "2026-11-28T17:53:36Z",
+          "subject": "Android: cookies.onChanged, chrome.idle, fetch upload streams, popups' web features"
+        },
+        {
+          "sha": "f68001c4d76908d4431d81c2c2bc428c17fa6966",
+          "url": "https://github.com/airos-works/summit/commit/f68001c4d76908d4431d81c2c2bc428c17fa6966",
+          "date": "2026-11-28T17:17:45Z",
+          "subject": "Android: load installed extensions four at a time; WPT proxy: not-web-platform.test"
+        },
+        {
+          "sha": "ac07f01ad244f9f696120067eac01afbd0e1f424",
+          "url": "https://github.com/airos-works/summit/commit/ac07f01ad244f9f696120067eac01afbd0e1f424",
+          "date": "2026-11-28T16:35:01Z",
+          "subject": "Android: tabs.captureVisibleTab and chrome.debugger input on WPE"
+        },
+        {
+          "sha": "4c53b5f8d2a62dd8d9a09e0536e8b8629ad0053d",
+          "url": "https://github.com/airos-works/summit/commit/4c53b5f8d2a62dd8d9a09e0536e8b8629ad0053d",
+          "date": "2026-11-28T16:28:01Z",
+          "subject": "Extensions: Safari web extensions from an .ipa or a zipped app"
+        },
+        {
+          "sha": "9bc683e71dce87f173ff574943477efc2762874f",
+          "url": "https://github.com/airos-works/summit/commit/9bc683e71dce87f173ff574943477efc2762874f",
+          "date": "2026-11-28T16:20:50Z",
+          "subject": "Android: stage extension packages beside their storage, keep unpacked archives"
+        },
+        {
+          "sha": "e6ef09b116c5243615f51c5013833c0113604945",
+          "url": "https://github.com/airos-works/summit/commit/e6ef09b116c5243615f51c5013833c0113604945",
+          "date": "2026-11-28T16:17:06Z",
+          "subject": "Android: the disk cache of compiled scripts, module analysis cache and wasm batching"
+        },
+        {
+          "sha": "f0977192b007eb874c0b1a8bd6dd8baa136e66ef",
+          "url": "https://github.com/airos-works/summit/commit/f0977192b007eb874c0b1a8bd6dd8baa136e66ef",
+          "date": "2026-11-28T16:04:56Z",
+          "subject": "Engine: USE(SUMMIT) in JavaScriptCore's runtime and interpreter"
+        },
+        {
+          "sha": "b9f6b2d866241f0ffb5aff555f437479129203dd",
+          "url": "https://github.com/airos-works/summit/commit/b9f6b2d866241f0ffb5aff555f437479129203dd",
+          "date": "2026-11-28T15:00:32Z",
+          "subject": "Engine: USE(SUMMIT) in graphics, scrolling and the web page process"
+        },
+        {
+          "sha": "c4e54c109bdba1bce0bfab27da89d6964c5cf77b",
+          "url": "https://github.com/airos-works/summit/commit/c4e54c109bdba1bce0bfab27da89d6964c5cf77b",
+          "date": "2026-11-28T14:18:44Z",
+          "subject": "docs/sensors.md: the new sensor interfaces checked on the Android emulator [skip ci]"
+        },
+        {
+          "sha": "48ce4fc76298aa052b06a280aaa35b280903c4ed",
+          "url": "https://github.com/airos-works/summit/commit/48ce4fc76298aa052b06a280aaa35b280903c4ed",
+          "date": "2026-11-28T13:28:48Z",
+          "subject": "Sensors: Gyroscope, Magnetometer, orientation and ambient light sensors"
+        },
+        {
+          "sha": "a7a4a5ee3a8c3eee11cdd2a77e89ba7a8f86f462",
+          "url": "https://github.com/airos-works/summit/commit/a7a4a5ee3a8c3eee11cdd2a77e89ba7a8f86f462",
+          "date": "2026-11-28T12:17:06Z",
+          "subject": "Android: motion sensors (Generic Sensor API, device motion and orientation)"
+        },
+        {
+          "sha": "5995d22a0bcf92d0dbcd1790e0de9ff251888c20",
+          "url": "https://github.com/airos-works/summit/commit/5995d22a0bcf92d0dbcd1790e0de9ff251888c20",
+          "date": "2026-11-28T11:42:23Z",
+          "subject": "Engine: USE(SUMMIT) for Summit's web behaviour on air/OS and Android"
+        },
+        {
+          "sha": "3c97a2022d6e3be26555755bc851c55ec3ce2427",
+          "url": "https://github.com/airos-works/summit/commit/3c97a2022d6e3be26555755bc851c55ec3ce2427",
+          "date": "2026-11-28T09:53:03Z",
+          "subject": "WebDriver on WPE (Android): wheel actions scroll by their pixels, and snap"
+        },
+        {
+          "sha": "441d79e8191f60b2a425d878cd3abf2d09c10684",
+          "url": "https://github.com/airos-works/summit/commit/441d79e8191f60b2a425d878cd3abf2d09c10684",
+          "date": "2026-11-28T08:59:44Z",
+          "subject": "Extensions' notifications on Android"
+        },
+        {
+          "sha": "478d02d7f574f2f7bb96bed8e85562b056a4625b",
+          "url": "https://github.com/airos-works/summit/commit/478d02d7f574f2f7bb96bed8e85562b056a4625b",
+          "date": "2026-11-28T08:33:06Z",
+          "subject": "Extensions: chrome.runtime.lastError for web pages"
+        },
+        {
+          "sha": "685ad6b96bef7b9d5c5770240a729780d030879a",
+          "url": "https://github.com/airos-works/summit/commit/685ad6b96bef7b9d5c5770240a729780d030879a",
+          "date": "2026-11-28T08:27:27Z",
+          "subject": "docs: Claude in Chrome sign-in (page messages to missing extensions, curl body rewind)"
+        },
+        {
+          "sha": "e2718f222fb73103bd4f2ca5104bd1874fabef5c",
+          "url": "https://github.com/airos-works/summit/commit/e2718f222fb73103bd4f2ca5104bd1874fabef5c",
+          "date": "2026-11-28T08:27:00Z",
+          "subject": "Engine: motion sensors (Generic Sensor API, device motion and orientation)"
+        },
+        {
+          "sha": "1661bb8de94074ecca656cd6ae34064d9f2a34d5",
+          "url": "https://github.com/airos-works/summit/commit/1661bb8de94074ecca656cd6ae34064d9f2a34d5",
+          "date": "2026-11-28T08:16:55Z",
+          "subject": "docs/android.md: status and plan after the extensions work"
+        },
+        {
+          "sha": "67bdc9fa21afeea743055bdd1d1926d83696216a",
+          "url": "https://github.com/airos-works/summit/commit/67bdc9fa21afeea743055bdd1d1926d83696216a",
+          "date": "2026-11-28T08:10:25Z",
+          "subject": "WebDriver: sslProxy is a plain proxy for TLS traffic; Android test runs over HTTPS"
+        },
         {
           "sha": "506eead9bed779b80ee32fb1d6562d511e2f1c9f",
           "url": "https://github.com/airos-works/summit/commit/506eead9bed779b80ee32fb1d6562d511e2f1c9f",
@@ -49049,43 +49199,43 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-11-28T07:06:47Z",
+      "published": "2026-11-28T20:00:46Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261128.0600-1-arm64.hpkg",
-          "size": 16072870,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261128.0600-1-arm64.hpkg",
-          "digest": "sha256:fc3008e883677293d9434d8d6287b70f31b5df97e0bd703f19a4a3359feaeb45"
+          "name": "summit-0.1.0.git20261128.1944-1-arm64.hpkg",
+          "size": 16088480,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261128.1944-1-arm64.hpkg",
+          "digest": "sha256:9e2c49d29a384193b02fcf951c60d939ce5223b30acf126623687e02dda7238c"
         },
         {
-          "name": "summit-0.1.0.git20261128.0600-1-x86_64.hpkg",
-          "size": 16341459,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261128.0600-1-x86_64.hpkg",
-          "digest": "sha256:833017c44839dd0111a039b12248e36939a3177d3750d3acfd69b69f423dc224"
+          "name": "summit-0.1.0.git20261128.1944-1-x86_64.hpkg",
+          "size": 16331635,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261128.1944-1-x86_64.hpkg",
+          "digest": "sha256:dc110a9ba95f82ccd10bb31d847ecd0088a738ac3ac6741ec9d4bf412097b955"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261128.0600-1-arm64.hpkg",
-          "size": 99151900,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261128.0600-1-arm64.hpkg",
-          "digest": "sha256:16edf15b0df9c6c756b7af009e04051aced8d80626070612ee4e91d936a7f02d"
+          "name": "summit_webkit-1.10.1.git20261128.1944-1-arm64.hpkg",
+          "size": 99308092,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261128.1944-1-arm64.hpkg",
+          "digest": "sha256:e142d3e4bae5b15c0b9d72bfaf652e1a681268b6c640739152d4e72f410b66c8"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261128.0600-1-x86_64.hpkg",
-          "size": 99793610,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261128.0600-1-x86_64.hpkg",
-          "digest": "sha256:4f0b02101c728a4f3ef5f47741a3a5591fc7e144e1b8423e4035905cf2db0198"
+          "name": "summit_webkit-1.10.1.git20261128.1944-1-x86_64.hpkg",
+          "size": 99908841,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261128.1944-1-x86_64.hpkg",
+          "digest": "sha256:e8c0982a8a4480d89deb2a023eb732e79a9d0bb3f2c4b890366583116a9bf4ce"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261128.0600-1-arm64.hpkg",
+          "name": "summit_webkitlegacy-1.10.1.git20261128.1944-1-arm64.hpkg",
           "size": 825249,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261128.0600-1-arm64.hpkg",
-          "digest": "sha256:605a3e0ff0bea82fbbbbf5d2ad5b49db8203e49dc22b59927cba0d4cbf648a2a"
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261128.1944-1-arm64.hpkg",
+          "digest": "sha256:93e59a62e53ebb9d64b30bc8dd05bb0a93b15e260a03f180b255651e3bb30720"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261128.0600-1-x86_64.hpkg",
-          "size": 877072,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261128.0600-1-x86_64.hpkg",
-          "digest": "sha256:b978ac2a791fc46f8da677ae38ac1d9968b8a59631e90e9e09aca3be958320a6"
+          "name": "summit_webkitlegacy-1.10.1.git20261128.1944-1-x86_64.hpkg",
+          "size": 877075,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261128.1944-1-x86_64.hpkg",
+          "digest": "sha256:e50eec67e05912f1a497934a30c8e88fc90dc0359fe7a005de1d3887e2f2c02b"
         }
       ]
     },
