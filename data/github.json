@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:16:14+00:00",
+  "updated": "2026-11-29T07:39:31+00:00",
   "ci_head": "951125becf9b78623304480cab917672e396adc4",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "base": "b42b90f5ec2839f8074400c849ee025b50d0f7f1",
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
-      "head": "9318b219ccad58295ea7da6032b9e4ac549bc78d",
+      "head": "d27706cd46e600b8a68c59b0820bdcb9c42feaf0",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -16996,6 +16996,42 @@
           "url": "https://github.com/airos-works/haiku/commit/9318b219ccad58295ea7da6032b9e4ac549bc78d",
           "date": "2026-11-28T07:30:14Z",
           "subject": "MediaPlayer: address peak-meter events through a messenger (haiku#240)"
+        },
+        {
+          "sha": "649617b2e016e78399197fcc4034b32d3574bf7a",
+          "url": "https://github.com/airos-works/haiku/commit/649617b2e016e78399197fcc4034b32d3574bf7a",
+          "date": "2026-11-28T21:36:00Z",
+          "subject": "HVIF translator: only HVIF data, not every PNG (haiku#241)"
+        },
+        {
+          "sha": "e665313102e371d76a509dec0ac12500093bfadb",
+          "url": "https://github.com/airos-works/haiku/commit/e665313102e371d76a509dec0ac12500093bfadb",
+          "date": "2026-11-28T21:36:00Z",
+          "subject": "virtio_console: the ports of a VirtIO serial device (haiku#241)"
+        },
+        {
+          "sha": "d5db9941eb35223560cbf27f527d9009459c7cb2",
+          "url": "https://github.com/airos-works/haiku/commit/d5db9941eb35223560cbf27f527d9009459c7cb2",
+          "date": "2026-11-28T21:36:00Z",
+          "subject": "Tracker: Paste of promised files (haiku#241)"
+        },
+        {
+          "sha": "da1078a93884ee58c5ae404653755f187a495989",
+          "url": "https://github.com/airos-works/haiku/commit/da1078a93884ee58c5ae404653755f187a495989",
+          "date": "2026-11-28T21:36:01Z",
+          "subject": "vm_agent: the clipboard and files shared with a VM's host (haiku#241)"
+        },
+        {
+          "sha": "442cf14fb224d0c27bc51a863b44efd24c53e6ca",
+          "url": "https://github.com/airos-works/haiku/commit/442cf14fb224d0c27bc51a863b44efd24c53e6ca",
+          "date": "2026-11-28T22:13:18Z",
+          "subject": "Merge vm-clipboard: the clipboard and files shared with a VM's host (haiku#241)"
+        },
+        {
+          "sha": "d27706cd46e600b8a68c59b0820bdcb9c42feaf0",
+          "url": "https://github.com/airos-works/haiku/commit/d27706cd46e600b8a68c59b0820bdcb9c42feaf0",
+          "date": "2026-11-28T22:40:20Z",
+          "subject": "VM-AGENT.md: tried on arm64 too (haiku#241)"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -31405,8 +31441,80 @@
       "branch": "main",
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
-      "head": "33b7426999f292bf92656d28ade1e41278476829",
+      "head": "6e021035b3eefda24813a42790536bc7dba582d1",
       "commits": [
+        {
+          "sha": "28f8f4953167e857f90cb07fc8e11126ea2bb346",
+          "url": "https://github.com/airos-works/summit/commit/28f8f4953167e857f90cb07fc8e11126ea2bb346",
+          "date": "2026-11-29T07:13:21Z",
+          "subject": "Android: link the engine with -Bsymbolic-functions, as air/OS's"
+        },
+        {
+          "sha": "8584892938d6b056f82aa0249bbea9152eb8a7b9",
+          "url": "https://github.com/airos-works/summit/commit/8584892938d6b056f82aa0249bbea9152eb8a7b9",
+          "date": "2026-11-29T06:56:55Z",
+          "subject": "Android: build-engine.sh reconfigures when the PGO mode changes; PGO how-to"
+        },
+        {
+          "sha": "10b2b458e299fc642f45b4e6837df762f52c69fe",
+          "url": "https://github.com/airos-works/summit/commit/10b2b458e299fc642f45b4e6837df762f52c69fe",
+          "date": "2026-11-29T06:21:51Z",
+          "subject": "Android PGO: no value profiling, each counter snapshot replaces the last"
+        },
+        {
+          "sha": "2840f4185968037a8330b0836363d88dc32c0192",
+          "url": "https://github.com/airos-works/summit/commit/2840f4185968037a8330b0836363d88dc32c0192",
+          "date": "2026-11-29T05:39:50Z",
+          "subject": "Android: phone viewport and pinch zoom; PGO build options"
+        },
+        {
+          "sha": "d9e9ae6151459bb246062350c9af097a8113623a",
+          "url": "https://github.com/airos-works/summit/commit/d9e9ae6151459bb246062350c9af097a8113623a",
+          "date": "2026-11-29T04:44:23Z",
+          "subject": "Android: performance hints for the web process's main thread (ADPF)"
+        },
+        {
+          "sha": "51dda0313314b0734843e1bcdb76b26bdd3201c4",
+          "url": "https://github.com/airos-works/summit/commit/51dda0313314b0734843e1bcdb76b26bdd3201c4",
+          "date": "2026-11-29T04:23:09Z",
+          "subject": "Extensions: menu items outlive a browser restart (air/OS and Android)"
+        },
+        {
+          "sha": "cf3271b818663141b1145fe353384b4c11f1da15",
+          "url": "https://github.com/airos-works/summit/commit/cf3271b818663141b1145fe353384b4c11f1da15",
+          "date": "2026-11-29T02:37:33Z",
+          "subject": "Android: extensions' items in the long-press menu, shared with air/OS"
+        },
+        {
+          "sha": "46c3803c07b6677a39b4c775ebb769b16243d730",
+          "url": "https://github.com/airos-works/summit/commit/46c3803c07b6677a39b4c775ebb769b16243d730",
+          "date": "2026-11-29T01:44:46Z",
+          "subject": "Android: GPU drawing and video on real phones (Adreno)"
+        },
+        {
+          "sha": "94a8591d42313ad288caaa7adda93388b41f8720",
+          "url": "https://github.com/airos-works/summit/commit/94a8591d42313ad288caaa7adda93388b41f8720",
+          "date": "2026-11-29T01:02:32Z",
+          "subject": "Android: WebTransport over HTTP/3, as air/OS"
+        },
+        {
+          "sha": "318b6ba0ac4a48edb15fbe7cad332739d19daed2",
+          "url": "https://github.com/airos-works/summit/commit/318b6ba0ac4a48edb15fbe7cad332739d19daed2",
+          "date": "2026-11-29T00:02:42Z",
+          "subject": "Android: WebRTC simulcast and VP9 scalability modes"
+        },
+        {
+          "sha": "af569669429133e2ce0440988bfd26abe07616fd",
+          "url": "https://github.com/airos-works/summit/commit/af569669429133e2ce0440988bfd26abe07616fd",
+          "date": "2026-11-28T23:57:26Z",
+          "subject": "Android: hardware MediaCodec encoders for WebRTC and WebCodecs"
+        },
+        {
+          "sha": "58541038387d0de35738c6dfb337f1f93a9a5341",
+          "url": "https://github.com/airos-works/summit/commit/58541038387d0de35738c6dfb337f1f93a9a5341",
+          "date": "2026-11-28T22:42:15Z",
+          "subject": "Android: WebRTC, mDNS host candidates, autoplay setting, IndexedDB Blobs"
+        },
         {
           "sha": "429a3f99c40b9a71857b67eb1a99e2471da81d90",
           "url": "https://github.com/airos-works/summit/commit/429a3f99c40b9a71857b67eb1a99e2471da81d90",
@@ -49199,43 +49307,43 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-11-28T20:00:46Z",
+      "published": "2026-11-29T07:24:16Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261128.1944-1-arm64.hpkg",
-          "size": 16088480,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261128.1944-1-arm64.hpkg",
-          "digest": "sha256:9e2c49d29a384193b02fcf951c60d939ce5223b30acf126623687e02dda7238c"
+          "name": "summit-0.1.0.git20261129.0713-1-arm64.hpkg",
+          "size": 16090621,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261129.0713-1-arm64.hpkg",
+          "digest": "sha256:1833455d697c70e5d30278851d53608cb50a70d31511984f623c4da34c1523cc"
         },
         {
-          "name": "summit-0.1.0.git20261128.1944-1-x86_64.hpkg",
-          "size": 16331635,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261128.1944-1-x86_64.hpkg",
-          "digest": "sha256:dc110a9ba95f82ccd10bb31d847ecd0088a738ac3ac6741ec9d4bf412097b955"
+          "name": "summit-0.1.0.git20261129.0713-1-x86_64.hpkg",
+          "size": 16337522,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261129.0713-1-x86_64.hpkg",
+          "digest": "sha256:47d06e0b2a9360f0d8472d6c161e9efc373e71a9841e0d5981305b5b94c2d25f"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261128.1944-1-arm64.hpkg",
-          "size": 99308092,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261128.1944-1-arm64.hpkg",
-          "digest": "sha256:e142d3e4bae5b15c0b9d72bfaf652e1a681268b6c640739152d4e72f410b66c8"
+          "name": "summit_webkit-1.10.1.git20261129.0713-1-arm64.hpkg",
+          "size": 99289146,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261129.0713-1-arm64.hpkg",
+          "digest": "sha256:50e153a0adec96ae891e955a04c620dc3037b943cb8f4589e6dd2fbcfacf198b"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261128.1944-1-x86_64.hpkg",
-          "size": 99908841,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261128.1944-1-x86_64.hpkg",
-          "digest": "sha256:e8c0982a8a4480d89deb2a023eb732e79a9d0bb3f2c4b890366583116a9bf4ce"
+          "name": "summit_webkit-1.10.1.git20261129.0713-1-x86_64.hpkg",
+          "size": 99899421,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261129.0713-1-x86_64.hpkg",
+          "digest": "sha256:9c14f02a45450f9344622c0a744acf0f1e9bbba833ad8b0848aecc489de4b2cf"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261128.1944-1-arm64.hpkg",
-          "size": 825249,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261128.1944-1-arm64.hpkg",
-          "digest": "sha256:93e59a62e53ebb9d64b30bc8dd05bb0a93b15e260a03f180b255651e3bb30720"
+          "name": "summit_webkitlegacy-1.10.1.git20261129.0713-1-arm64.hpkg",
+          "size": 825251,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261129.0713-1-arm64.hpkg",
+          "digest": "sha256:329a3e1f8e1d174369cc0aa7c18bfd52310fbe4f8f282bc56d371889ccb5823d"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261128.1944-1-x86_64.hpkg",
-          "size": 877075,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261128.1944-1-x86_64.hpkg",
-          "digest": "sha256:e50eec67e05912f1a497934a30c8e88fc90dc0359fe7a005de1d3887e2f2c02b"
+          "name": "summit_webkitlegacy-1.10.1.git20261129.0713-1-x86_64.hpkg",
+          "size": 877078,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261129.0713-1-x86_64.hpkg",
+          "digest": "sha256:721759b5c66f8be5e950f833d9278de66619353f2cd9eb6cdf9031d2c88f259b"
         }
       ]
     },
