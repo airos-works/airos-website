@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T02:29:43+00:00",
-  "ci_head": "ff39d8ce89467948dcb7632d6b384cf0a67ea861",
+  "updated": "2026-12-02T02:56:02+00:00",
+  "ci_head": "2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -9,7 +9,7 @@
       "base": "b42b90f5ec2839f8074400c849ee025b50d0f7f1",
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
-      "head": "c09dbbe9803c02609d2773e66ca231e183eca68d",
+      "head": "12eb0bebef0262f52410fde9ab6db984747b3e80",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -17128,6 +17128,498 @@
           "url": "https://github.com/airos-works/haiku/commit/c09dbbe9803c02609d2773e66ca231e183eca68d",
           "date": "2026-12-01T01:53:50Z",
           "subject": "Cloud Storage: use service artwork and clarify account setup"
+        },
+        {
+          "sha": "30cc24ae7dcd30ce037d6227caedcee5883f7990",
+          "url": "https://github.com/airos-works/haiku/commit/30cc24ae7dcd30ce037d6227caedcee5883f7990",
+          "date": "2026-12-01T06:47:10Z",
+          "subject": "boot loader: move boot partition candidates instead of linking them twice"
+        },
+        {
+          "sha": "864179b79174e28e5f9ae9b698cf507e2d914d41",
+          "url": "https://github.com/airos-works/haiku/commit/864179b79174e28e5f9ae9b698cf507e2d914d41",
+          "date": "2026-12-01T06:47:10Z",
+          "subject": "EFI loader: boot from an archive in memory; boot archive for Apple Silicon"
+        },
+        {
+          "sha": "4e37aa3ea15f3b9e031b8efb29511094cfedeed9",
+          "url": "https://github.com/airos-works/haiku/commit/4e37aa3ea15f3b9e031b8efb29511094cfedeed9",
+          "date": "2026-12-01T06:47:11Z",
+          "subject": "kernel/arm64: Apple AIC interrupt controller, FIQs for timer and IPIs"
+        },
+        {
+          "sha": "c0282e72c75fcfda7de252582dc536317fe36e21",
+          "url": "https://github.com/airos-works/haiku/commit/c0282e72c75fcfda7de252582dc536317fe36e21",
+          "date": "2026-12-01T06:56:09Z",
+          "subject": "xhci: the USB controllers of Apple's M1 (DWC3 behind bypassed DARTs)"
+        },
+        {
+          "sha": "8e4ba61c6d9f9a74474c7066e452df1e7e9d5a58",
+          "url": "https://github.com/airos-works/haiku/commit/8e4ba61c6d9f9a74474c7066e452df1e7e9d5a58",
+          "date": "2026-12-01T07:05:49Z",
+          "subject": "kernel/arm64: take over the Apple watchdog; restart through it"
+        },
+        {
+          "sha": "38fb7fcdff9a1c02b0a0828dfa9dcd4202233620",
+          "url": "https://github.com/airos-works/haiku/commit/38fb7fcdff9a1c02b0a0828dfa9dcd4202233620",
+          "date": "2026-12-01T07:13:31Z",
+          "subject": "apple-silicon: lab image with a shell on the serial debug port"
+        },
+        {
+          "sha": "9406dcecd1450fb406ef56c45217e4c892720e7e",
+          "url": "https://github.com/airos-works/haiku/commit/9406dcecd1450fb406ef56c45217e4c892720e7e",
+          "date": "2026-12-01T07:20:33Z",
+          "subject": "docs: Apple Silicon (README, BOOT, STATUS, LAB)"
+        },
+        {
+          "sha": "780bc959fe7101ce9b2d7e7e40601eec98dc9aa1",
+          "url": "https://github.com/airos-works/haiku/commit/780bc959fe7101ce9b2d7e7e40601eec98dc9aa1",
+          "date": "2026-12-01T07:23:24Z",
+          "subject": "Merge branch 'apple-silicon': air/OS boots on Apple's M1"
+        },
+        {
+          "sha": "ff9967adb068a9957adcccdf098f2e4add80446a",
+          "url": "https://github.com/airos-works/haiku/commit/ff9967adb068a9957adcccdf098f2e4add80446a",
+          "date": "2026-12-01T08:05:32Z",
+          "subject": "apple_nvme: the internal SSD of Apple Silicon Macs, read-only by default"
+        },
+        {
+          "sha": "8cb05c75efec96d2430c4494870d1681f3446439",
+          "url": "https://github.com/airos-works/haiku/commit/8cb05c75efec96d2430c4494870d1681f3446439",
+          "date": "2026-12-01T08:05:32Z",
+          "subject": "docs: Apple Silicon: the internal SSD"
+        },
+        {
+          "sha": "e4fcff2d2f4177e10d7102ca1946b81ca34c64d7",
+          "url": "https://github.com/airos-works/haiku/commit/e4fcff2d2f4177e10d7102ca1946b81ca34c64d7",
+          "date": "2026-12-01T08:07:26Z",
+          "subject": "apple_nvme: an optional range of blocks that may be written"
+        },
+        {
+          "sha": "4bcf69d3add705974beae7dee1b001782219acaf",
+          "url": "https://github.com/airos-works/haiku/commit/4bcf69d3add705974beae7dee1b001782219acaf",
+          "date": "2026-12-01T08:07:45Z",
+          "subject": "Merge branch 'apple-silicon': the internal SSD of Apple Silicon Macs"
+        },
+        {
+          "sha": "fd1ed8e82829c4723551682d350d2ee32dfecb5b",
+          "url": "https://github.com/airos-works/haiku/commit/fd1ed8e82829c4723551682d350d2ee32dfecb5b",
+          "date": "2026-12-01T08:26:15Z",
+          "subject": "apple-silicon: install on the internal SSD; lab settings, run-once script"
+        },
+        {
+          "sha": "eed79b1b854e285e661b78e22b176a290b032439",
+          "url": "https://github.com/airos-works/haiku/commit/eed79b1b854e285e661b78e22b176a290b032439",
+          "date": "2026-12-01T08:26:32Z",
+          "subject": "Merge branch 'apple-silicon': air/OS installed on a Mac's internal SSD"
+        },
+        {
+          "sha": "02fd40f72696f2db43fe3d3d681aa7e50be8cffb",
+          "url": "https://github.com/airos-works/haiku/commit/02fd40f72696f2db43fe3d3d681aa7e50be8cffb",
+          "date": "2026-12-01T08:38:16Z",
+          "subject": "apple_pcie: the PCIe host bridge of Apple Silicon Macs"
+        },
+        {
+          "sha": "a6276f7fadb060230ff25efd69f39e8d0297fc05",
+          "url": "https://github.com/airos-works/haiku/commit/a6276f7fadb060230ff25efd69f39e8d0297fc05",
+          "date": "2026-12-01T08:41:06Z",
+          "subject": "apple_smc: the system management controller; Wi-Fi power on the M1 iMac"
+        },
+        {
+          "sha": "c99c85d0fd6242ed39fd685553d5075d98248183",
+          "url": "https://github.com/airos-works/haiku/commit/c99c85d0fd6242ed39fd685553d5075d98248183",
+          "date": "2026-12-01T08:59:50Z",
+          "subject": "legacy drivers: a preloaded driver that cannot start yet gets a second try"
+        },
+        {
+          "sha": "fa6d0c868e771b4607c7e80191bdc53ce6468955",
+          "url": "https://github.com/airos-works/haiku/commit/fa6d0c868e771b4607c7e80191bdc53ce6468955",
+          "date": "2026-12-01T08:59:50Z",
+          "subject": "apple_pcie: DMA through the DARTs; a DMA interface of the PCI bus manager"
+        },
+        {
+          "sha": "3a756282b111565c4540bf2051f41f499160d871",
+          "url": "https://github.com/airos-works/haiku/commit/3a756282b111565c4540bf2051f41f499160d871",
+          "date": "2026-12-01T09:01:27Z",
+          "subject": "freebsd compat: DMA memory of devices behind an IOMMU; Ethernet on the M1 iMac"
+        },
+        {
+          "sha": "6fa68041bee0291f11ea437b74ef846bba1c3943",
+          "url": "https://github.com/airos-works/haiku/commit/6fa68041bee0291f11ea437b74ef846bba1c3943",
+          "date": "2026-12-01T09:24:58Z",
+          "subject": "broadcomfmac: the BCM4378 of Apple Silicon Macs; Wi-Fi on the M1 iMac"
+        },
+        {
+          "sha": "7b1ad8f2e58fe3bb0a0dcc8aee2363b03209b7ba",
+          "url": "https://github.com/airos-works/haiku/commit/7b1ad8f2e58fe3bb0a0dcc8aee2363b03209b7ba",
+          "date": "2026-12-01T10:13:48Z",
+          "subject": "apple-silicon: apple_smc is a boot module; run-once script variable; docs"
+        },
+        {
+          "sha": "62be5aea0de22f3296dd8d8d374c5a54a099c753",
+          "url": "https://github.com/airos-works/haiku/commit/62be5aea0de22f3296dd8d8d374c5a54a099c753",
+          "date": "2026-12-01T10:17:07Z",
+          "subject": "Merge branch 'apple-silicon': PCIe, SMC, DART translation, Wi-Fi on the M1"
+        },
+        {
+          "sha": "3961e016a84640151d1843757ca99d288741e65f",
+          "url": "https://github.com/airos-works/haiku/commit/3961e016a84640151d1843757ca99d288741e65f",
+          "date": "2026-12-01T10:42:38Z",
+          "subject": "Cloud Storage: syncs that start with nothing, sides that lose everything, small folders"
+        },
+        {
+          "sha": "6c9da44fb883ab4b973593109827c8949773b39e",
+          "url": "https://github.com/airos-works/haiku/commit/6c9da44fb883ab4b973593109827c8949773b39e",
+          "date": "2026-12-01T10:45:34Z",
+          "subject": "apple-silicon: a lab image that is on the network by itself; screenshots of a 30 bit screen"
+        },
+        {
+          "sha": "569d2bb093a08a5e1198c0d7f9ce5fe13310bfd0",
+          "url": "https://github.com/airos-works/haiku/commit/569d2bb093a08a5e1198c0d7f9ce5fe13310bfd0",
+          "date": "2026-12-01T10:45:56Z",
+          "subject": "apple_smc: the clock, restart and power off of Apple Silicon Macs"
+        },
+        {
+          "sha": "fb47de95865a5c87ebc84fc1a4d1af3c789e039c",
+          "url": "https://github.com/airos-works/haiku/commit/fb47de95865a5c87ebc84fc1a4d1af3c789e039c",
+          "date": "2026-12-01T10:45:56Z",
+          "subject": "framebuffer: the panel's size from the device tree; a dense panel starts at 200 %"
+        },
+        {
+          "sha": "0aeaa634c7f7cf73ed29d2e8092e36bd45acde36",
+          "url": "https://github.com/airos-works/haiku/commit/0aeaa634c7f7cf73ed29d2e8092e36bd45acde36",
+          "date": "2026-12-01T10:45:56Z",
+          "subject": "apple-silicon: docs for the network lab, clock, power and display scale"
+        },
+        {
+          "sha": "50b23c4e4f94e66b1a8cbc2047fb48de24112202",
+          "url": "https://github.com/airos-works/haiku/commit/50b23c4e4f94e66b1a8cbc2047fb48de24112202",
+          "date": "2026-12-01T10:50:59Z",
+          "subject": "Merge branch 'apple-silicon': clock, power, display scale, a lab on the network"
+        },
+        {
+          "sha": "3fc8b2c0a02de4b414bbeb6a8ba5c0a2e26e70e7",
+          "url": "https://github.com/airos-works/haiku/commit/3fc8b2c0a02de4b414bbeb6a8ba5c0a2e26e70e7",
+          "date": "2026-12-01T11:58:18Z",
+          "subject": "apple_firmware_import: a Mac's Wi-Fi and Bluetooth firmware from its EFI system partition"
+        },
+        {
+          "sha": "54a35a16eb0a4c3b36f0712e6f2a7bf3a99c656d",
+          "url": "https://github.com/airos-works/haiku/commit/54a35a16eb0a4c3b36f0712e6f2a7bf3a99c656d",
+          "date": "2026-12-01T11:58:18Z",
+          "subject": "bcm4377: a driver for the Bluetooth function of Apple Silicon Macs (not yet run)"
+        },
+        {
+          "sha": "b5bfc63675b38648698c7708374efa63ff718c2d",
+          "url": "https://github.com/airos-works/haiku/commit/b5bfc63675b38648698c7708374efa63ff718c2d",
+          "date": "2026-12-01T11:58:39Z",
+          "subject": "apple-silicon: docs for the firmware importer and the Bluetooth driver"
+        },
+        {
+          "sha": "879390aa681447be18245323768b844ce0d064d5",
+          "url": "https://github.com/airos-works/haiku/commit/879390aa681447be18245323768b844ce0d064d5",
+          "date": "2026-12-01T12:00:08Z",
+          "subject": "apple-silicon: the image and the boot archive are two builds"
+        },
+        {
+          "sha": "43932248905c7faa757288f1f6e9ec5d96c34df4",
+          "url": "https://github.com/airos-works/haiku/commit/43932248905c7faa757288f1f6e9ec5d96c34df4",
+          "date": "2026-12-01T12:28:18Z",
+          "subject": "apple-silicon: a full air/OS image (@apple-airos)"
+        },
+        {
+          "sha": "315396c1695aac6caa04b48028ac046d4e0e6d17",
+          "url": "https://github.com/airos-works/haiku/commit/315396c1695aac6caa04b48028ac046d4e0e6d17",
+          "date": "2026-12-01T12:31:24Z",
+          "subject": "apple_i2c: the I2C controllers of Apple Silicon Macs (not yet run)"
+        },
+        {
+          "sha": "0ec3f8630e3f653566789747f30c4e58efddabbf",
+          "url": "https://github.com/airos-works/haiku/commit/0ec3f8630e3f653566789747f30c4e58efddabbf",
+          "date": "2026-12-01T13:04:43Z",
+          "subject": "apple_cd321x, xhci: USB Type-C port controllers and USB hot plug on Apple Silicon (not yet run)"
+        },
+        {
+          "sha": "59aa70c95877fa9e411512e3b0da9611f1b5f4da",
+          "url": "https://github.com/airos-works/haiku/commit/59aa70c95877fa9e411512e3b0da9611f1b5f4da",
+          "date": "2026-12-01T13:16:22Z",
+          "subject": "apple_cluster: CPU frequency scaling for Apple Silicon Macs (not yet run)"
+        },
+        {
+          "sha": "a668a98baa2ed3c864359dd89268d4db42aaa8e6",
+          "url": "https://github.com/airos-works/haiku/commit/a668a98baa2ed3c864359dd89268d4db42aaa8e6",
+          "date": "2026-12-01T20:54:11Z",
+          "subject": "apple_audio: the headphone jack of Apple Silicon Macs (not yet run)"
+        },
+        {
+          "sha": "1a9705189df392522373cd72def271a11b76ab5e",
+          "url": "https://github.com/airos-works/haiku/commit/1a9705189df392522373cd72def271a11b76ab5e",
+          "date": "2026-12-01T20:59:44Z",
+          "subject": "apple_smc, apple_smc_button: the power button of Apple Silicon Macs (not yet run)"
+        },
+        {
+          "sha": "267dca31ab30582e3c3a742796d2c3b043acfbbf",
+          "url": "https://github.com/airos-works/haiku/commit/267dca31ab30582e3c3a742796d2c3b043acfbbf",
+          "date": "2026-12-01T21:01:52Z",
+          "subject": "apple_smc_sensors: the sensors of Apple Silicon Macs' controller (not yet run)"
+        },
+        {
+          "sha": "4e9cbe718e86e8d553d119b48edb9322a2acc2c6",
+          "url": "https://github.com/airos-works/haiku/commit/4e9cbe718e86e8d553d119b48edb9322a2acc2c6",
+          "date": "2026-12-01T21:05:38Z",
+          "subject": "apple_nvme: TRIM for Apple Silicon Macs' SSD (not yet run)"
+        },
+        {
+          "sha": "1504a064ab61d9be7707e749f8c74b10c7423150",
+          "url": "https://github.com/airos-works/haiku/commit/1504a064ab61d9be7707e749f8c74b10c7423150",
+          "date": "2026-12-01T21:08:37Z",
+          "subject": "docs/apple-silicon: the references of the jack's codec and the SMC notifications"
+        },
+        {
+          "sha": "3b078c9846cfe80bf27a9dc222eb9b6ffdf25988",
+          "url": "https://github.com/airos-works/haiku/commit/3b078c9846cfe80bf27a9dc222eb9b6ffdf25988",
+          "date": "2026-12-01T21:15:50Z",
+          "subject": "bcm4377: no function level reset by default; Bluetooth works on the M1 iMac"
+        },
+        {
+          "sha": "400026cf70ef83ff38fcea89d9760f691321625f",
+          "url": "https://github.com/airos-works/haiku/commit/400026cf70ef83ff38fcea89d9760f691321625f",
+          "date": "2026-12-01T21:15:59Z",
+          "subject": "Merge branch 'apple-hwtest': Bluetooth and the firmware importer tried on the M1 iMac"
+        },
+        {
+          "sha": "98d1a133fefc59115dd49526f5264ce019ed1d42",
+          "url": "https://github.com/airos-works/haiku/commit/98d1a133fefc59115dd49526f5264ce019ed1d42",
+          "date": "2026-12-01T22:04:45Z",
+          "subject": "bfs: trim stops at the volume's end; Apple Silicon: I2C, Type-C, cpufreq, sensors, TRIM tried"
+        },
+        {
+          "sha": "fcf3c70bf4db246867b3b2dbc10dbb5bea2e2778",
+          "url": "https://github.com/airos-works/haiku/commit/fcf3c70bf4db246867b3b2dbc10dbb5bea2e2778",
+          "date": "2026-12-01T22:04:51Z",
+          "subject": "Merge branch 'apple-hwtest': TRIM, I2C, Type-C, cpufreq, sensors tried on the M1 iMac"
+        },
+        {
+          "sha": "04696d0a6845182dd0bec824bbfc90302fe69287",
+          "url": "https://github.com/airos-works/haiku/commit/04696d0a6845182dd0bec824bbfc90302fe69287",
+          "date": "2026-12-01T22:06:22Z",
+          "subject": "Merge branch 'apple-silicon': Bluetooth, firmware import, I2C, USB-C, cpufreq, sensors, TRIM"
+        },
+        {
+          "sha": "f38d067f00dfc09b3ee628be55392f4649ede27d",
+          "url": "https://github.com/airos-works/haiku/commit/f38d067f00dfc09b3ee628be55392f4649ede27d",
+          "date": "2026-12-01T22:30:30Z",
+          "subject": "apple_cluster: on by default, up to the fastest point that is not turbo"
+        },
+        {
+          "sha": "6c8ea8bfaeb19055158aa90ffc41d8eac4cd69d5",
+          "url": "https://github.com/airos-works/haiku/commit/6c8ea8bfaeb19055158aa90ffc41d8eac4cd69d5",
+          "date": "2026-12-01T22:30:35Z",
+          "subject": "Merge branch 'apple-hwtest': CPU frequency scaling on by default on Apple Silicon"
+        },
+        {
+          "sha": "71ba36c7ff8dbfa2ef391c74aa51845dc315d9d3",
+          "url": "https://github.com/airos-works/haiku/commit/71ba36c7ff8dbfa2ef391c74aa51845dc315d9d3",
+          "date": "2026-12-01T22:43:02Z",
+          "subject": "docs/apple-silicon: the headphone jack plays, the full image runs"
+        },
+        {
+          "sha": "8c454727c6a29a0c15e7e413f1971f298a4030e9",
+          "url": "https://github.com/airos-works/haiku/commit/8c454727c6a29a0c15e7e413f1971f298a4030e9",
+          "date": "2026-12-01T22:43:08Z",
+          "subject": "Merge branch 'apple-hwtest': headphone jack and full image tried on the M1 iMac"
+        },
+        {
+          "sha": "fa0cdbd58f0311fe32f44549a62f6bff726d4b01",
+          "url": "https://github.com/airos-works/haiku/commit/fa0cdbd58f0311fe32f44549a62f6bff726d4b01",
+          "date": "2026-12-01T23:29:13Z",
+          "subject": "docs/apple-silicon: the GRUB entry's loader must match the installed image"
+        },
+        {
+          "sha": "eaf40d949f2fed40afa3ec4de4f40e48b1aa4eeb",
+          "url": "https://github.com/airos-works/haiku/commit/eaf40d949f2fed40afa3ec4de4f40e48b1aa4eeb",
+          "date": "2026-12-01T23:29:19Z",
+          "subject": "Merge branch 'apple-hwtest': lab notes on the GRUB entry's loader"
+        },
+        {
+          "sha": "0138a6715a5c1006a8cb27d0a51ce26419dbf10c",
+          "url": "https://github.com/airos-works/haiku/commit/0138a6715a5c1006a8cb27d0a51ce26419dbf10c",
+          "date": "2026-12-01T23:29:36Z",
+          "subject": "Merge branch 'apple-silicon': CPU frequency on by default, headphone jack and full image tried"
+        },
+        {
+          "sha": "3178e8adbd666d0bf3ddb25db49c55d6e0d65c39",
+          "url": "https://github.com/airos-works/haiku/commit/3178e8adbd666d0bf3ddb25db49c55d6e0d65c39",
+          "date": "2026-12-02T00:09:15Z",
+          "subject": "packagefs: free decompression buffers go back at once, 6-8 MiB less wired (#245)"
+        },
+        {
+          "sha": "9e6c525d57eb744f3b5c46b1266be4aea5c1f6e7",
+          "url": "https://github.com/airos-works/haiku/commit/9e6c525d57eb744f3b5c46b1266be4aea5c1f6e7",
+          "date": "2026-12-02T00:15:56Z",
+          "subject": "xhci: SuperSpeed on Apple M1 Thunderbolt ports (Type-C PHY), off by default"
+        },
+        {
+          "sha": "9d537aac6bf16df54719f95dcbffe192d02dc43e",
+          "url": "https://github.com/airos-works/haiku/commit/9d537aac6bf16df54719f95dcbffe192d02dc43e",
+          "date": "2026-12-02T00:17:06Z",
+          "subject": "docs/apple-silicon: SuperSpeed on the M1 iMac, how it was checked"
+        },
+        {
+          "sha": "629c01c1823c561b3e2809a8a7abe49cf9fb4d45",
+          "url": "https://github.com/airos-works/haiku/commit/629c01c1823c561b3e2809a8a7abe49cf9fb4d45",
+          "date": "2026-12-02T00:19:25Z",
+          "subject": "Merge branch 'apple-hwtest': USB 3 on the M1 iMac's back-left port"
+        },
+        {
+          "sha": "2144f8875248692c9ca1a340fe81df98ecf80a34",
+          "url": "https://github.com/airos-works/haiku/commit/2144f8875248692c9ca1a340fe81df98ecf80a34",
+          "date": "2026-12-02T00:20:06Z",
+          "subject": "Merge branch 'apple-silicon': USB 3 on Apple Silicon (off by default)"
+        },
+        {
+          "sha": "4a2d45902194e0d24b43956189ad5788e6809ab2",
+          "url": "https://github.com/airos-works/haiku/commit/4a2d45902194e0d24b43956189ad5788e6809ab2",
+          "date": "2026-12-02T00:27:53Z",
+          "subject": "write_overlay: mappings show what write() wrote, to every file (#242)"
+        },
+        {
+          "sha": "9b1d845a11e6c55f6ac6e3b46706210717b3ed87",
+          "url": "https://github.com/airos-works/haiku/commit/9b1d845a11e6c55f6ac6e3b46706210717b3ed87",
+          "date": "2026-12-02T00:37:00Z",
+          "subject": "usb_hid: report protocol on boot interfaces; feature reports as such"
+        },
+        {
+          "sha": "afbef6d15139457147597f84262160c40cb8c068",
+          "url": "https://github.com/airos-works/haiku/commit/afbef6d15139457147597f84262160c40cb8c068",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "hda: the ALC287's setup and the speaker amplifiers it drives"
+        },
+        {
+          "sha": "d7a2c1b1b3b5c49504d01619362ef0dea6fe0027",
+          "url": "https://github.com/airos-works/haiku/commit/d7a2c1b1b3b5c49504d01619362ef0dea6fe0027",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "intel_extreme: Tiger Lake is i915_drm's by default"
+        },
+        {
+          "sha": "8feea94adb65d0e159ede6ec7a9dce19bfa7799c",
+          "url": "https://github.com/airos-works/haiku/commit/8feea94adb65d0e159ede6ec7a9dce19bfa7799c",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "GLTeapot: render at the frame buffer's density on a scaled desktop"
+        },
+        {
+          "sha": "585b5fde37ef2872f69c4b0035b2d55c21041a31",
+          "url": "https://github.com/airos-works/haiku/commit/585b5fde37ef2872f69c4b0035b2d55c21041a31",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "hda: the ALC287's speaker amplifiers are set up when playback starts"
+        },
+        {
+          "sha": "fe4dc94087bc1031425d57f2d40f60089ddc692c",
+          "url": "https://github.com/airos-works/haiku/commit/fe4dc94087bc1031425d57f2d40f60089ddc692c",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "hda: HDA_SEND_VERB, one verb to a codec, for finding out what it needs"
+        },
+        {
+          "sha": "7b408b38eb336fe81020da26288b0c3c134777d8",
+          "url": "https://github.com/airos-works/haiku/commit/7b408b38eb336fe81020da26288b0c3c134777d8",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "kernel/vm: an area split keeps the wired ranges of its end section"
+        },
+        {
+          "sha": "5f598e459e58f6a73e12c91e8e9c336a10c9a1db",
+          "url": "https://github.com/airos-works/haiku/commit/5f598e459e58f6a73e12c91e8e9c336a10c9a1db",
+          "date": "2026-12-02T00:37:01Z",
+          "subject": "amdgpu_va: a display per decoder on iHD; MPEG-2 and VC-1; woven fields marked"
+        },
+        {
+          "sha": "3fc48230b82b8648928b27d6490c2b4067b7ab73",
+          "url": "https://github.com/airos-works/haiku/commit/3fc48230b82b8648928b27d6490c2b4067b7ab73",
+          "date": "2026-12-02T00:37:02Z",
+          "subject": "Merge branch 'x12-detachable': ThinkPad X12 Detachable: Folio touchpad and TrackPoint, speakers, Tiger Lake GPU, GL at full density, VA-API fixes, wired ranges across area splits"
+        },
+        {
+          "sha": "4bfa77e37fdaf32ebd7dac6f7d89fd727c5849dd",
+          "url": "https://github.com/airos-works/haiku/commit/4bfa77e37fdaf32ebd7dac6f7d89fd727c5849dd",
+          "date": "2026-12-02T00:42:32Z",
+          "subject": "Apple Silicon: hot plug, USB 3, I2C, headphones and Bluetooth on by default"
+        },
+        {
+          "sha": "582aed221961d9a45e722f568534481a2c638ab4",
+          "url": "https://github.com/airos-works/haiku/commit/582aed221961d9a45e722f568534481a2c638ab4",
+          "date": "2026-12-02T00:42:37Z",
+          "subject": "Merge branch 'apple-hwtest': Apple drivers on by default"
+        },
+        {
+          "sha": "d882c2c90623fc8c35e821d4f6af1ff652bcbce0",
+          "url": "https://github.com/airos-works/haiku/commit/d882c2c90623fc8c35e821d4f6af1ff652bcbce0",
+          "date": "2026-12-02T00:53:49Z",
+          "subject": "docs/apple-silicon: hot plug, keyboard, mice, power button and headphones tried with the owner"
+        },
+        {
+          "sha": "561fe648008747097b2c1dd8490c358d463bb8cb",
+          "url": "https://github.com/airos-works/haiku/commit/561fe648008747097b2c1dd8490c358d463bb8cb",
+          "date": "2026-12-02T00:53:53Z",
+          "subject": "Merge branch 'apple-hwtest': status after the owner's tests"
+        },
+        {
+          "sha": "e4a27bb90c9a977bfd9ffbf12a73eb7993924060",
+          "url": "https://github.com/airos-works/haiku/commit/e4a27bb90c9a977bfd9ffbf12a73eb7993924060",
+          "date": "2026-12-02T00:54:07Z",
+          "subject": "Merge branch 'apple-silicon': Apple drivers on by default after hands-on tests"
+        },
+        {
+          "sha": "f9fde7e38bef23f1f1eab507c7ef796c03c16de8",
+          "url": "https://github.com/airos-works/haiku/commit/f9fde7e38bef23f1f1eab507c7ef796c03c16de8",
+          "date": "2026-12-02T00:56:41Z",
+          "subject": "docs/airos: FULL-DENSITY.md, BGL_DEVICE_PIXELS is implemented"
+        },
+        {
+          "sha": "da293085a026451209a601097438a1ff2cac419f",
+          "url": "https://github.com/airos-works/haiku/commit/da293085a026451209a601097438a1ff2cac419f",
+          "date": "2026-12-02T01:15:56Z",
+          "subject": "packagefs: build the name, size and last modified indices on demand (#244)"
+        },
+        {
+          "sha": "ea8cfba2e4bd489b18e30ce8349c30913127c419",
+          "url": "https://github.com/airos-works/haiku/commit/ea8cfba2e4bd489b18e30ce8349c30913127c419",
+          "date": "2026-12-02T01:15:56Z",
+          "subject": "packagefs: 8 bytes less for every file and symlink (#244)"
+        },
+        {
+          "sha": "7d40939fe0d63cc4b994b8dcf5fb88b1d398d1bd",
+          "url": "https://github.com/airos-works/haiku/commit/7d40939fe0d63cc4b994b8dcf5fb88b1d398d1bd",
+          "date": "2026-12-02T02:24:02Z",
+          "subject": "amdgpu_va: damaged pictures cost pictures, not the film's hardware decoding"
+        },
+        {
+          "sha": "1985f90cbdd46bb1dfcb4bb6c191f903014deaed",
+          "url": "https://github.com/airos-works/haiku/commit/1985f90cbdd46bb1dfcb4bb6c191f903014deaed",
+          "date": "2026-12-02T02:31:31Z",
+          "subject": "apple_rtkit, apple_dart: what the display coprocessor needs"
+        },
+        {
+          "sha": "e8c671755b9834de2ccc635e4d5162acde2ac8b3",
+          "url": "https://github.com/airos-works/haiku/commit/e8c671755b9834de2ccc635e4d5162acde2ac8b3",
+          "date": "2026-12-02T02:31:31Z",
+          "subject": "apple_dcp: the built-in panel's backlight through the display coprocessor"
+        },
+        {
+          "sha": "092dba65fb4aea3f52fac5691693271a18fe98fb",
+          "url": "https://github.com/airos-works/haiku/commit/092dba65fb4aea3f52fac5691693271a18fe98fb",
+          "date": "2026-12-02T02:31:31Z",
+          "subject": "docs/apple-silicon: the panel's backlight through the display coprocessor"
+        },
+        {
+          "sha": "ca0579af9868bbd40e80c3401b050b21dbcd9694",
+          "url": "https://github.com/airos-works/haiku/commit/ca0579af9868bbd40e80c3401b050b21dbcd9694",
+          "date": "2026-12-02T02:33:21Z",
+          "subject": "Merge branch 'apple-hwtest': panel brightness through the DCP (off by default)"
+        },
+        {
+          "sha": "12eb0bebef0262f52410fde9ab6db984747b3e80",
+          "url": "https://github.com/airos-works/haiku/commit/12eb0bebef0262f52410fde9ab6db984747b3e80",
+          "date": "2026-12-02T02:35:59Z",
+          "subject": "Merge branch 'apple-silicon': panel brightness through the DCP (off by default)"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -17138,8 +17630,56 @@
       "branch": "main",
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
-      "head": "ff39d8ce89467948dcb7632d6b384cf0a67ea861",
+      "head": "2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
       "commits": [
+        {
+          "sha": "2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
+          "url": "https://github.com/airos-works/airos-ci/commit/2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
+          "date": "2026-12-02T02:34:15Z",
+          "subject": "summit: the stock arm64 OpenSSL does not probe the CPU"
+        },
+        {
+          "sha": "279692d1884661896379aa4fc8e0b2b74bf7f295",
+          "url": "https://github.com/airos-works/airos-ci/commit/279692d1884661896379aa4fc8e0b2b74bf7f295",
+          "date": "2026-12-02T02:34:15Z",
+          "subject": "summit: stock arm64 Haiku packages are zlib-compressed"
+        },
+        {
+          "sha": "c29cb32329431c6089d9601c7e73b1fe847553f4",
+          "url": "https://github.com/airos-works/airos-ci/commit/c29cb32329431c6089d9601c7e73b1fe847553f4",
+          "date": "2026-12-02T02:34:15Z",
+          "subject": "summit: packages for stock arm64 Haiku as well (Summit #314)"
+        },
+        {
+          "sha": "1b28e681250c5896620211c61aafde6e32a48ede",
+          "url": "https://github.com/airos-works/airos-ci/commit/1b28e681250c5896620211c61aafde6e32a48ede",
+          "date": "2026-12-02T00:43:42Z",
+          "subject": "GPU user land: Tiger Lake (i915_drm), GL at full density, iris present, iHD forks, MPEG-2 and VC-1"
+        },
+        {
+          "sha": "0649d975adb731dacc7ae754cb822a327fbfc1d5",
+          "url": "https://github.com/airos-works/airos-ci/commit/0649d975adb731dacc7ae754cb822a327fbfc1d5",
+          "date": "2026-12-02T00:38:00Z",
+          "subject": "GPU user land: iHD (media-driver) for Intel GPUs from Gen 11 on"
+        },
+        {
+          "sha": "586fc77fda44d5a847629b32c6b1ab65ac67ee30",
+          "url": "https://github.com/airos-works/airos-ci/commit/586fc77fda44d5a847629b32c6b1ab65ac67ee30",
+          "date": "2026-12-01T22:33:46Z",
+          "subject": "summit: the SDK mirror asks only for paths that exist"
+        },
+        {
+          "sha": "8720391862505b8d9703f4d3e1816ab4636a761f",
+          "url": "https://github.com/airos-works/airos-ci/commit/8720391862505b8d9703f4d3e1816ab4636a761f",
+          "date": "2026-12-01T09:52:44Z",
+          "subject": "forks: rclone tells a Proton account without Proton Drive what to do"
+        },
+        {
+          "sha": "06785f648d94836fb1d6099ea9871e4b81dab0b6",
+          "url": "https://github.com/airos-works/airos-ci/commit/06785f648d94836fb1d6099ea9871e4b81dab0b6",
+          "date": "2026-12-01T09:46:23Z",
+          "subject": "forks: rclone finds the main share of a Proton account with photos"
+        },
         {
           "sha": "ff39d8ce89467948dcb7632d6b384cf0a67ea861",
           "url": "https://github.com/airos-works/airos-ci/commit/ff39d8ce89467948dcb7632d6b384cf0a67ea861",
@@ -31567,8 +32107,182 @@
       "branch": "main",
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
-      "head": "86f5f861b683f39b717acdcf768dbba4d08eac22",
+      "head": "d288a5ab08abf939c8dfa615134f2ba2c315f469",
       "commits": [
+        {
+          "sha": "d288a5ab08abf939c8dfa615134f2ba2c315f469",
+          "url": "https://github.com/airos-works/summit/commit/d288a5ab08abf939c8dfa615134f2ba2c315f469",
+          "date": "2026-12-02T02:43:55Z",
+          "subject": "Stock Haiku arm64: IPC survives a spurious MSG_CTRUNC, fonts from the engine's Fontconfig (#314)"
+        },
+        {
+          "sha": "87d4d611b31c704807b223b53ad69cf1b9ada671",
+          "url": "https://github.com/airos-works/summit/commit/87d4d611b31c704807b223b53ad69cf1b9ada671",
+          "date": "2026-12-02T02:28:37Z",
+          "subject": "docs/content-blocker: page loads on a Raspberry Pi 4 (#318) [skip ci]"
+        },
+        {
+          "sha": "7affdc7741ab527513fb83d498875d95daab8536",
+          "url": "https://github.com/airos-works/summit/commit/7affdc7741ab527513fb83d498875d95daab8536",
+          "date": "2026-12-02T02:14:10Z",
+          "subject": "Content blocker: give back the memory a compile takes (#318)"
+        },
+        {
+          "sha": "cc0e3fbb1ed27e51b090756a23cf96bd9ffbfa26",
+          "url": "https://github.com/airos-works/summit/commit/cc0e3fbb1ed27e51b090756a23cf96bd9ffbfa26",
+          "date": "2026-12-02T00:59:26Z",
+          "subject": "Engine: filter bounds compute the icon's clip afresh, not from the clip rects cache (Instagram)"
+        },
+        {
+          "sha": "1a39a84f4e30fa4c05ca8b8091595311e43d6347",
+          "url": "https://github.com/airos-works/summit/commit/1a39a84f4e30fa4c05ca8b8091595311e43d6347",
+          "date": "2026-12-02T00:28:04Z",
+          "subject": "Built-in ad and tracker blocker (#318)"
+        },
+        {
+          "sha": "945d32c9fda84b6582d7e5ce8aa3a75d8d57cd59",
+          "url": "https://github.com/airos-works/summit/commit/945d32c9fda84b6582d7e5ce8aa3a75d8d57cd59",
+          "date": "2026-12-01T23:10:47Z",
+          "subject": "Android: middle cores while the prime core is parked; WebKit trace points as trace sections"
+        },
+        {
+          "sha": "170a2d2deaeb7a0356fcd4c119debac0f02c361c",
+          "url": "https://github.com/airos-works/summit/commit/170a2d2deaeb7a0356fcd4c119debac0f02c361c",
+          "date": "2026-12-01T22:18:30Z",
+          "subject": "Android: the visible page's main thread runs on the prime core"
+        },
+        {
+          "sha": "7e86a2aca7f3249c99fcefba92964fde6c81da0c",
+          "url": "https://github.com/airos-works/summit/commit/7e86a2aca7f3249c99fcefba92964fde6c81da0c",
+          "date": "2026-12-01T17:15:38Z",
+          "subject": "docs/android: multi-window and split-screen sizes checked on the Find N2 [skip ci]"
+        },
+        {
+          "sha": "3e190317e2838968c0432474eed23cad47dfa6db",
+          "url": "https://github.com/airos-works/summit/commit/3e190317e2838968c0432474eed23cad47dfa6db",
+          "date": "2026-12-01T17:13:49Z",
+          "subject": "docs/android: video-layer step 1 also matches on the emulator's software decoder [skip ci]"
+        },
+        {
+          "sha": "6cb5bddd025ae5c3307439fa11c2a64e0d647ed7",
+          "url": "https://github.com/airos-works/summit/commit/6cb5bddd025ae5c3307439fa11c2a64e0d647ed7",
+          "date": "2026-12-01T17:10:07Z",
+          "subject": "docs/android: video-layer step 1 is on branch android-imagereader-decoder [skip ci]"
+        },
+        {
+          "sha": "44526721875f1c2999a980f99c82dcfeacb1716f",
+          "url": "https://github.com/airos-works/summit/commit/44526721875f1c2999a980f99c82dcfeacb1716f",
+          "date": "2026-12-01T16:55:13Z",
+          "subject": "docs/android: plan for video on its own SurfaceControl layer (#309) [skip ci]"
+        },
+        {
+          "sha": "3129e1d97b7cd97cf7f71156dca59538c1cdfc50",
+          "url": "https://github.com/airos-works/summit/commit/3129e1d97b7cd97cf7f71156dca59538c1cdfc50",
+          "date": "2026-12-01T16:53:27Z",
+          "subject": "docs/android: Speedometer thread placement, no ADPF or uclamp on ColorOS, nice -4 tried [skip ci]"
+        },
+        {
+          "sha": "155e995917ef96b1c77a71b8ad961887840f9784",
+          "url": "https://github.com/airos-works/summit/commit/155e995917ef96b1c77a71b8ad961887840f9784",
+          "date": "2026-12-01T16:02:48Z",
+          "subject": "docs/android: where Speedometer's gap is (JS kernels even, WebKit layout and queries slower) [skip ci]"
+        },
+        {
+          "sha": "de9657d59a7758f2818036137d152328d5cdc180",
+          "url": "https://github.com/airos-works/summit/commit/de9657d59a7758f2818036137d152328d5cdc180",
+          "date": "2026-12-01T15:17:37Z",
+          "subject": "Android: release a drawn video frame in one round trip to GStreamer's GL thread"
+        },
+        {
+          "sha": "351dd79f0b31f05feabb4d95e59506962c52ba47",
+          "url": "https://github.com/airos-works/summit/commit/351dd79f0b31f05feabb4d95e59506962c52ba47",
+          "date": "2026-12-01T14:29:40Z",
+          "subject": "docs/android: Interop 2024 on Android 99.87 % against air/OS 99.85 % after the from-font fix [skip ci]"
+        },
+        {
+          "sha": "f621b2aa19ca18ac7d46af8ea69d82c2242f95db",
+          "url": "https://github.com/airos-works/summit/commit/f621b2aa19ca18ac7d46af8ea69d82c2242f95db",
+          "date": "2026-12-01T13:22:38Z",
+          "subject": "font-size-adjust: resolve from-font in every copy of a font cascade"
+        },
+        {
+          "sha": "f3d3691b6aef45db950f49264f2fe64e2907bbd8",
+          "url": "https://github.com/airos-works/summit/commit/f3d3691b6aef45db950f49264f2fe64e2907bbd8",
+          "date": "2026-12-01T12:10:36Z",
+          "subject": "font-size-adjust: from-font resolves before any fallback font is made"
+        },
+        {
+          "sha": "75ab4a2cbbca33846d113ee156c0ff31ae986291",
+          "url": "https://github.com/airos-works/summit/commit/75ab4a2cbbca33846d113ee156c0ff31ae986291",
+          "date": "2026-12-01T11:54:01Z",
+          "subject": "docs/android: what font-size-adjust-014 does on Android [skip ci]"
+        },
+        {
+          "sha": "8a35abc020345b567f1fa6a52f2c416afb214dcd",
+          "url": "https://github.com/airos-works/summit/commit/8a35abc020345b567f1fa6a52f2c416afb214dcd",
+          "date": "2026-12-01T11:22:25Z",
+          "subject": "Android: tell the web process a frame was shown from SurfaceFlinger's callback thread"
+        },
+        {
+          "sha": "f72e5894c82c627a75b02eb6b1b929d71fe3abe9",
+          "url": "https://github.com/airos-works/summit/commit/f72e5894c82c627a75b02eb6b1b929d71fe3abe9",
+          "date": "2026-12-01T10:52:31Z",
+          "subject": "docs/android: Interop 2024 on the emulator fleet, 99.80 % against air/OS's 99.85 % [skip ci]"
+        },
+        {
+          "sha": "dc3c1ed448bd489f9c5be65226beb470dd95d59c",
+          "url": "https://github.com/airos-works/summit/commit/dc3c1ed448bd489f9c5be65226beb470dd95d59c",
+          "date": "2026-12-01T10:38:58Z",
+          "subject": "docs/android: Interop 2025+2026 on the emulator fleet with today's build, 99.69 % against air/OS's 99.45 % [skip ci]"
+        },
+        {
+          "sha": "7a1ad32c74a53828eb31bd527787e0554c9b4038",
+          "url": "https://github.com/airos-works/summit/commit/7a1ad32c74a53828eb31bd527787e0554c9b4038",
+          "date": "2026-12-01T10:34:37Z",
+          "subject": "Android: video frames wait for their GL fence on the GPU, not the compositor thread"
+        },
+        {
+          "sha": "e7b9519c83435c717491347827cac6fa61c9b844",
+          "url": "https://github.com/airos-works/summit/commit/e7b9519c83435c717491347827cac6fa61c9b844",
+          "date": "2026-12-01T05:23:54Z",
+          "subject": "Android CI: run on the build server at .97 (airos-android label moved there), 32 jobs [skip ci]"
+        },
+        {
+          "sha": "9fde2f4af7d50213ec82edbb5e1f301caf985090",
+          "url": "https://github.com/airos-works/summit/commit/9fde2f4af7d50213ec82edbb5e1f301caf985090",
+          "date": "2026-12-01T05:23:06Z",
+          "subject": "docs/android: the phone-only reftest failures are OPPO Sans's contextual spacing across inline elements [skip ci]"
+        },
+        {
+          "sha": "7cae78058c39498c07af04bdd308a3218bb84a39",
+          "url": "https://github.com/airos-works/summit/commit/7cae78058c39498c07af04bdd308a3218bb84a39",
+          "date": "2026-12-01T04:53:44Z",
+          "subject": "Android: looping media keeps its download instead of fetching the file again each loop"
+        },
+        {
+          "sha": "cc4d6e6b29b91a677e58a9c50f703b92095f90dd",
+          "url": "https://github.com/airos-works/summit/commit/cc4d6e6b29b91a677e58a9c50f703b92095f90dd",
+          "date": "2026-12-01T04:31:44Z",
+          "subject": "Draw a clear clockwise retry arrow in the downloads panel"
+        },
+        {
+          "sha": "266edc68698db9799e1182f2624d09cb6af95c13",
+          "url": "https://github.com/airos-works/summit/commit/266edc68698db9799e1182f2624d09cb6af95c13",
+          "date": "2026-12-01T04:22:17Z",
+          "subject": "Refresh the private browsing start page"
+        },
+        {
+          "sha": "819bd9a394b185d0a3dda0f44365f75a734c812e",
+          "url": "https://github.com/airos-works/summit/commit/819bd9a394b185d0a3dda0f44365f75a734c812e",
+          "date": "2026-12-01T02:41:55Z",
+          "subject": "docs/android: next steps after the 1 December speed and CPU work [skip ci]"
+        },
+        {
+          "sha": "8879412ed3878a0532cf870f5dcec12680646cfa",
+          "url": "https://github.com/airos-works/summit/commit/8879412ed3878a0532cf870f5dcec12680646cfa",
+          "date": "2026-12-01T02:41:38Z",
+          "subject": "Android: frames that change nothing on screen are not presented"
+        },
         {
           "sha": "d0185f7a71df11e7a1512b9428f5c6286543070d",
           "url": "https://github.com/airos-works/summit/commit/d0185f7a71df11e7a1512b9428f5c6286543070d",
@@ -42125,8 +42839,14 @@
       "branch": "main",
       "description": "A native movie player with a classic feel and hardware video decoding on supported devices.",
       "group": "Applications",
-      "head": "9b5724d7cbbcd33b03b2cb78a8fe7db11b83ac9d",
+      "head": "c16851ab13f59803b9be554db6e75bf50f85199c",
       "commits": [
+        {
+          "sha": "b869220530765fa060ebe69c98c473055c718303",
+          "url": "https://github.com/airos-works/airTime/commit/b869220530765fa060ebe69c98c473055c718303",
+          "date": "2026-12-02T00:40:04Z",
+          "subject": "airtime 1.0.0-40: VP9, AV1, MPEG-2 and VC-1 on the GPU (VA-API); H.264 and MPEG-2 fields"
+        },
         {
           "sha": "0c76319a871e5336da1369dc47b7d9f475a946ba",
           "url": "https://github.com/airos-works/airTime/commit/0c76319a871e5336da1369dc47b7d9f475a946ba",
@@ -47289,9 +48009,9 @@
       "base": "faa23f21fc677af5792825dc30cb1ccef4bf33a6",
       "group": "Libraries & firmware",
       "description": "arm64 images: libGL, libEGL, libGLESv2, libOpenGL, libGLdispatch and the Haiku GL kit",
-      "pinned": "62f62ef3b88375d25e7afecf1823b66f1644ad67",
+      "pinned": "64126357985783ee233a4eb035d37a8178635cce",
       "upstream": "https://github.com/NVIDIA/libglvnd.git",
-      "head": "62f62ef3b88375d25e7afecf1823b66f1644ad67",
+      "head": "64126357985783ee233a4eb035d37a8178635cce",
       "commits": [
         {
           "sha": "11239795992d0105cdd545911c48346a36f9eb0e",
@@ -47334,6 +48054,12 @@
           "url": "https://github.com/airos-works/libglvnd/commit/62f62ef3b88375d25e7afecf1823b66f1644ad67",
           "date": "2026-11-16T10:02:06Z",
           "subject": "Haiku: libGL opens its own libEGL, libEGL its own vendor (haiku#131)"
+        },
+        {
+          "sha": "64126357985783ee233a4eb035d37a8178635cce",
+          "url": "https://github.com/airos-works/libglvnd/commit/64126357985783ee233a4eb035d37a8178635cce",
+          "date": "2026-12-01T22:37:41Z",
+          "subject": "Haiku: GLView renders at the frame buffer's density on request (BGL_DEVICE_PIXELS)"
         }
       ],
       "url": "https://github.com/airos-works/libglvnd/tree/airos-1.7.0"
@@ -47949,10 +48675,16 @@
       "base": null,
       "group": "Libraries & firmware",
       "description": "x86_64 images: the amdgpu_drm kernel driver and its amdgpu_drm package (deps/build-amdgpu.sh; the amdgpu_kms accelerant is in haiku.hpkg)",
-      "pinned": "7d64beba4370d5b8ae331662fb36f0b70c6820e7",
+      "pinned": "84948404d31aef6a39af499802d3506a0818ce39",
       "upstream": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git",
-      "head": "7d64beba4370d5b8ae331662fb36f0b70c6820e7",
+      "head": "84948404d31aef6a39af499802d3506a0818ce39",
       "commits": [
+        {
+          "sha": "84948404d31aef6a39af499802d3506a0818ce39",
+          "url": "https://github.com/airos-works/linux-drm/commit/84948404d31aef6a39af499802d3506a0818ce39",
+          "date": "2026-12-01T22:37:41Z",
+          "subject": "i915_drm: Tiger Lake by default; no display state buffer"
+        },
         {
           "sha": "7d64beba4370d5b8ae331662fb36f0b70c6820e7",
           "url": "https://github.com/airos-works/linux-drm/commit/7d64beba4370d5b8ae331662fb36f0b70c6820e7",
@@ -48961,15 +49693,21 @@
       "base": "2.24.1",
       "group": "Libraries & firmware",
       "description": "x86_64 images: libva and libva-drm of the AMD GPU user land, and the amdgpu_va (amduvd) media add-on (deps/build-amdgpu-userland.sh)",
-      "pinned": "52562bdacb096b79a025b7d2ba6fba79c5a7b52f",
+      "pinned": "3aeda1a437561e07341db560b9de27b5e59958b0",
       "upstream": "https://github.com/intel/libva.git",
-      "head": "52562bdacb096b79a025b7d2ba6fba79c5a7b52f",
+      "head": "3aeda1a437561e07341db560b9de27b5e59958b0",
       "commits": [
         {
           "sha": "52562bdacb096b79a025b7d2ba6fba79c5a7b52f",
           "url": "https://github.com/airos-works/libva/commit/52562bdacb096b79a025b7d2ba6fba79c5a7b52f",
           "date": "2026-10-12T11:50:31Z",
           "subject": "Haiku: thread IDs for tracing"
+        },
+        {
+          "sha": "3aeda1a437561e07341db560b9de27b5e59958b0",
+          "url": "https://github.com/airos-works/libva/commit/3aeda1a437561e07341db560b9de27b5e59958b0",
+          "date": "2026-12-01T22:56:20Z",
+          "subject": "Haiku: i965 for the Intel GPUs it knows, iHD for the later ones"
         }
       ],
       "url": "https://github.com/airos-works/libva/tree/airos-2.24.1"
@@ -48980,7 +49718,7 @@
       "branch": "airos",
       "base": "fd727a4e9cb8b2878a1e93d4dddc8dd1c1a4e0ea",
       "group": "Libraries & firmware",
-      "description": "x86_64 images: i965, the VA-API driver of Intel GPUs (Gen 9 to Comet Lake) on i915_drm, in the GPU user land (deps/build-amdgpu-userland.sh)",
+      "description": "x86_64 images: i965, the VA-API driver of Intel GPUs (Gen 9: Skylake to Coffee Lake, Gemini Lake) on i915_drm, in the GPU user land (deps/build-amdgpu-userland.sh); libva takes it first for the GPUs in its PCI ID list",
       "pinned": "417ef6e56f61856480068b31e1106e0e8d564ab1",
       "upstream": "https://github.com/intel/intel-vaapi-driver.git",
       "head": "417ef6e56f61856480068b31e1106e0e8d564ab1",
@@ -48995,15 +49733,61 @@
       "url": "https://github.com/airos-works/intel-vaapi-driver/tree/airos"
     },
     {
+      "name": "gmmlib",
+      "repo": "airos-works/gmmlib",
+      "branch": "airos",
+      "base": "733c91a19baa65c40f4b1cf95a3991cc8c84d866",
+      "group": "Libraries & firmware",
+      "description": "x86_64 images: libigdgmm, the graphics memory library of iHD (media-driver), in the GPU user land (deps/build-amdgpu-userland.sh)",
+      "pinned": "a97ad92b1bd1027283c09b867909768092740dc5",
+      "upstream": "https://github.com/intel/gmmlib.git",
+      "head": "a97ad92b1bd1027283c09b867909768092740dc5",
+      "commits": [
+        {
+          "sha": "a97ad92b1bd1027283c09b867909768092740dc5",
+          "url": "https://github.com/airos-works/gmmlib/commit/a97ad92b1bd1027283c09b867909768092740dc5",
+          "date": "2026-12-01T22:55:53Z",
+          "subject": "Haiku: build as on Linux"
+        }
+      ],
+      "url": "https://github.com/airos-works/gmmlib/tree/airos"
+    },
+    {
+      "name": "media-driver",
+      "repo": "airos-works/media-driver",
+      "branch": "airos",
+      "base": "6c822931881668691f24713938a382bb7261a7d7",
+      "group": "Libraries & firmware",
+      "description": "x86_64 images: iHD, the VA-API driver of Intel GPUs from Ice Lake (Gen 11) on, on i915_drm, in the GPU user land (deps/build-amdgpu-userland.sh); libva takes i965 first for the GPUs i965 knows",
+      "pinned": "02d2ba8ca5f54b06b95f5c4781ef8af7be02f6df",
+      "upstream": "https://github.com/intel/media-driver.git",
+      "head": "02d2ba8ca5f54b06b95f5c4781ef8af7be02f6df",
+      "commits": [
+        {
+          "sha": "fedd096a54efbd9954ec63354b9e6b8cf805a4e5",
+          "url": "https://github.com/airos-works/media-driver/commit/fedd096a54efbd9954ec63354b9e6b8cf805a4e5",
+          "date": "2026-12-01T22:56:12Z",
+          "subject": "Haiku: iHD on i915_drm"
+        },
+        {
+          "sha": "02d2ba8ca5f54b06b95f5c4781ef8af7be02f6df",
+          "url": "https://github.com/airos-works/media-driver/commit/02d2ba8ca5f54b06b95f5c4781ef8af7be02f6df",
+          "date": "2026-12-01T23:23:39Z",
+          "subject": "Haiku: the AUX table in a buffer object of the driver's own"
+        }
+      ],
+      "url": "https://github.com/airos-works/media-driver/tree/airos"
+    },
+    {
       "name": "mesa-amdgpu",
       "repo": "airos-works/mesa",
       "branch": "airos-amdgpu",
       "base": "33656fb53639a447733ed926a00843db898e28c7",
       "group": "Libraries & firmware",
       "description": "x86_64 images: radeonsi, nouveau and iris (OpenGL, GLES, EGL), RADV, NVK and ANV (Vulkan) and the VA-API driver of the AMD GPU user land (deps/build-amdgpu-userland.sh)",
-      "pinned": "236dab66a36e8976c4774f49ebf828bec17f6df1",
+      "pinned": "552695b46c0f983b387ef8f588a41c04b7107955",
       "upstream": null,
-      "head": "236dab66a36e8976c4774f49ebf828bec17f6df1",
+      "head": "552695b46c0f983b387ef8f588a41c04b7107955",
       "commits": [
         {
           "sha": "9400afdf4da53d0e6618fc2d7df0ed0c53df4fcf",
@@ -49130,6 +49914,12 @@
           "url": "https://github.com/airos-works/mesa/commit/236dab66a36e8976c4774f49ebf828bec17f6df1",
           "date": "2026-11-21T00:15:46Z",
           "subject": "anv: run on i915_drm (Haiku)"
+        },
+        {
+          "sha": "552695b46c0f983b387ef8f588a41c04b7107955",
+          "url": "https://github.com/airos-works/mesa/commit/552695b46c0f983b387ef8f588a41c04b7107955",
+          "date": "2026-12-01T22:37:43Z",
+          "subject": "Haiku: iris presents straight into the screen too"
         }
       ],
       "url": "https://github.com/airos-works/mesa/tree/airos-amdgpu"
@@ -49763,43 +50553,43 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-01T01:42:16Z",
+      "published": "2026-12-02T02:26:05Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261201.0118-1-arm64.hpkg",
-          "size": 16109510,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261201.0118-1-arm64.hpkg",
-          "digest": "sha256:d5a4d8c25c27f35af3ddc508629eee35ae00a087408b6ef59487d17e45a967c5"
+          "name": "summit-0.1.0.git20261202.0059-1-arm64.hpkg",
+          "size": 17402746,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261202.0059-1-arm64.hpkg",
+          "digest": "sha256:03fcded0ed8f7f718b4a55513e9c74fb26ccb90d0060240c315f65c2746079f2"
         },
         {
-          "name": "summit-0.1.0.git20261201.0118-1-x86_64.hpkg",
-          "size": 16366575,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261201.0118-1-x86_64.hpkg",
-          "digest": "sha256:97cf09c37324e40a4fd50f230a82d8c9480a0b77d7c7ad080f8a7642e839265f"
+          "name": "summit-0.1.0.git20261202.0059-1-x86_64.hpkg",
+          "size": 17632350,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261202.0059-1-x86_64.hpkg",
+          "digest": "sha256:0997bf11ba9e23fca0a0fc4fe853241b079f23b5d680d3437c09caa93a55c690"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261201.0118-1-arm64.hpkg",
-          "size": 99304239,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261201.0118-1-arm64.hpkg",
-          "digest": "sha256:457375f0f2a600f340fe3d2b4c341d48e865507c8167012759655c68ccaa414e"
+          "name": "summit_webkit-1.10.1.git20261202.0059-1-arm64.hpkg",
+          "size": 99333055,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261202.0059-1-arm64.hpkg",
+          "digest": "sha256:96c5c8af2023ef4b4aacc0ed68699af450dd12e25c8474a2c83359793e66d7b3"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261201.0118-1-x86_64.hpkg",
-          "size": 99930732,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261201.0118-1-x86_64.hpkg",
-          "digest": "sha256:8c2d7e6ebea34f9e77348d6ee0a1f6a40c67f594d36029df2f8a4329bf30b30a"
+          "name": "summit_webkit-1.10.1.git20261202.0059-1-x86_64.hpkg",
+          "size": 99932544,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261202.0059-1-x86_64.hpkg",
+          "digest": "sha256:de14ce9e9c692b380ef438396d5a9785d0fd569da8a2b0c02e84b2b614ff4286"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261201.0118-1-arm64.hpkg",
-          "size": 825252,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261201.0118-1-arm64.hpkg",
-          "digest": "sha256:34c9b6415808525fa343f18cd4e0c6f5978e159da2830fc745d2c921f28eb8d2"
+          "name": "summit_webkitlegacy-1.10.1.git20261202.0059-1-arm64.hpkg",
+          "size": 825239,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261202.0059-1-arm64.hpkg",
+          "digest": "sha256:4966cf9bbe9f548c6e1d5689e6fb3630c83342fb8afb79f89dc600b4ad125df8"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261201.0118-1-x86_64.hpkg",
-          "size": 877077,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261201.0118-1-x86_64.hpkg",
-          "digest": "sha256:3a7971369c06b993d0e7703681827f6b26c6521bc1ec238c4f10097c385e60f7"
+          "name": "summit_webkitlegacy-1.10.1.git20261202.0059-1-x86_64.hpkg",
+          "size": 877073,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261202.0059-1-x86_64.hpkg",
+          "digest": "sha256:75a2356089851c7604e27125977409c7db4e1d4ab1b7ac3bfbc316b427de084c"
         }
       ]
     },
@@ -49829,19 +50619,19 @@
       "repo": "airTime",
       "description": "A native movie player with a classic feel and hardware video decoding on supported devices.",
       "release": "https://github.com/airos-works/airTime/releases/tag/latest",
-      "published": "2026-11-23T00:35:57Z",
+      "published": "2026-12-02T00:40:43Z",
       "assets": [
         {
-          "name": "airtime-1.0.0-39-arm64.hpkg",
-          "size": 632018,
-          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-39-arm64.hpkg",
-          "digest": "sha256:30955bb169766702e08866575ec05187038825bd4c90b3dda0d077e3c3f348e2"
+          "name": "airtime-1.0.0-40-arm64.hpkg",
+          "size": 632642,
+          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-40-arm64.hpkg",
+          "digest": "sha256:e52bab1fa8b72c310de7d0ac19e4c96cd38b3147ec6dd66885e604d01f08caba"
         },
         {
-          "name": "airtime-1.0.0-39-x86_64.hpkg",
-          "size": 674059,
-          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-39-x86_64.hpkg",
-          "digest": "sha256:3c9aaf45f0418a4285facedfa9f8cc8e5e51a89af883a1e02c48a3db87f624c8"
+          "name": "airtime-1.0.0-40-x86_64.hpkg",
+          "size": 673053,
+          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-40-x86_64.hpkg",
+          "digest": "sha256:fabf97dd3c72e67472a2064b549b0b052bff7cefd63e63b282c83f82b5359678"
         }
       ]
     },
