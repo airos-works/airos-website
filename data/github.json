@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T02:56:02+00:00",
-  "ci_head": "2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
+  "updated": "2026-12-03T07:45:22+00:00",
+  "ci_head": "386d9c576e8406bdbfb157aec994c44cfb6e32fc",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -9,7 +9,7 @@
       "base": "b42b90f5ec2839f8074400c849ee025b50d0f7f1",
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
-      "head": "12eb0bebef0262f52410fde9ab6db984747b3e80",
+      "head": "e66adb295045c176b4d4f7536cb3bbcda2812af5",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -17620,6 +17620,1230 @@
           "url": "https://github.com/airos-works/haiku/commit/12eb0bebef0262f52410fde9ab6db984747b3e80",
           "date": "2026-12-02T02:35:59Z",
           "subject": "Merge branch 'apple-silicon': panel brightness through the DCP (off by default)"
+        },
+        {
+          "sha": "c44044e26a70b273e38b8b3c9bd335db01ef1f47",
+          "url": "https://github.com/airos-works/haiku/commit/c44044e26a70b273e38b8b3c9bd335db01ef1f47",
+          "date": "2026-12-02T02:47:23Z",
+          "subject": "Terminal: no OpenGL in the process where it runs in software (#246)"
+        },
+        {
+          "sha": "d6e15811fbb3c38e4f9abfd72625d559f6737ee5",
+          "url": "https://github.com/airos-works/haiku/commit/d6e15811fbb3c38e4f9abfd72625d559f6737ee5",
+          "date": "2026-12-02T02:47:23Z",
+          "subject": "Terminal: gives back the bitmap it draws new glyphs in when idle (#246)"
+        },
+        {
+          "sha": "24d4477193795abc1bfe315aa0a41337bbb16b20",
+          "url": "https://github.com/airos-works/haiku/commit/24d4477193795abc1bfe315aa0a41337bbb16b20",
+          "date": "2026-12-02T02:47:23Z",
+          "subject": "Terminal: gives back the frames of hidden tabs and minimized windows (#246)"
+        },
+        {
+          "sha": "3b972709567c28425a9a3ae2be9902fd3d339057",
+          "url": "https://github.com/airos-works/haiku/commit/3b972709567c28425a9a3ae2be9902fd3d339057",
+          "date": "2026-12-02T02:47:23Z",
+          "subject": "Terminal: tabs and panes share their glyphs and render threads (#246)"
+        },
+        {
+          "sha": "4d5bc5a8e20fd8020c918e38d351a186f27d9112",
+          "url": "https://github.com/airos-works/haiku/commit/4d5bc5a8e20fd8020c918e38d351a186f27d9112",
+          "date": "2026-12-02T02:52:09Z",
+          "subject": "Terminal: the OpenGL check is not misled by what the GL libraries print (#246)"
+        },
+        {
+          "sha": "94c4ec78d62aec783fc5eacb3bf0675a82c17560",
+          "url": "https://github.com/airos-works/haiku/commit/94c4ec78d62aec783fc5eacb3bf0675a82c17560",
+          "date": "2026-12-02T03:14:50Z",
+          "subject": "arm64: idle Apple Silicon cores power down in deep WFI"
+        },
+        {
+          "sha": "c8074e9e83165ac510ddd7431220b67a1f0fc30a",
+          "url": "https://github.com/airos-works/haiku/commit/c8074e9e83165ac510ddd7431220b67a1f0fc30a",
+          "date": "2026-12-02T03:14:50Z",
+          "subject": "schedperf: idledetail and minidle for Apple's deep WFI"
+        },
+        {
+          "sha": "760e3c6a99fb25569449b2a711f40953c0984ca0",
+          "url": "https://github.com/airos-works/haiku/commit/760e3c6a99fb25569449b2a711f40953c0984ca0",
+          "date": "2026-12-02T03:56:27Z",
+          "subject": "wakelat: fair prints each thread's work"
+        },
+        {
+          "sha": "8568ba4d79b8c55ddd8ca37e15ce7874fc664792",
+          "url": "https://github.com/airos-works/haiku/commit/8568ba4d79b8c55ddd8ca37e15ce7874fc664792",
+          "date": "2026-12-02T03:56:28Z",
+          "subject": "docs/apple-silicon: idle cores in deep WFI"
+        },
+        {
+          "sha": "146d9630c891bc913c51ee4fd073181a0199f908",
+          "url": "https://github.com/airos-works/haiku/commit/146d9630c891bc913c51ee4fd073181a0199f908",
+          "date": "2026-12-02T03:57:05Z",
+          "subject": "Merge branch 'apple-hwtest': deep CPU idle on Apple Silicon"
+        },
+        {
+          "sha": "5792a31abacd68cb257f03d4c0480960f9f0de33",
+          "url": "https://github.com/airos-works/haiku/commit/5792a31abacd68cb257f03d4c0480960f9f0de33",
+          "date": "2026-12-02T03:57:44Z",
+          "subject": "Merge branch 'apple-silicon': deep CPU idle on Apple Silicon"
+        },
+        {
+          "sha": "ff5267fd499eda91a93c5d2857e295cfe9db1892",
+          "url": "https://github.com/airos-works/haiku/commit/ff5267fd499eda91a93c5d2857e295cfe9db1892",
+          "date": "2026-12-02T04:30:24Z",
+          "subject": "amdgpu_va: H.264 Baseline on the GPU; streams without a VA profile refused at once"
+        },
+        {
+          "sha": "8fa490117715bf90d898711542b50b233eda3178",
+          "url": "https://github.com/airos-works/haiku/commit/8fa490117715bf90d898711542b50b233eda3178",
+          "date": "2026-12-02T04:40:18Z",
+          "subject": "apple: AFK ring buffers and EPIC messages on an RTKit endpoint"
+        },
+        {
+          "sha": "97342aafd883e944bd05d3a7c0a8224303dba564",
+          "url": "https://github.com/airos-works/haiku/commit/97342aafd883e944bd05d3a7c0a8224303dba564",
+          "date": "2026-12-02T04:40:19Z",
+          "subject": "apple_aop: the built-in microphones through the always-on processor"
+        },
+        {
+          "sha": "a9a8f8457947c26eceab411a80f14b95931f9b32",
+          "url": "https://github.com/airos-works/haiku/commit/a9a8f8457947c26eceab411a80f14b95931f9b32",
+          "date": "2026-12-02T04:40:19Z",
+          "subject": "hmulti_record, media_client record: keep what was recorded"
+        },
+        {
+          "sha": "ec69907886ca6e999951a79a9b736a240483a288",
+          "url": "https://github.com/airos-works/haiku/commit/ec69907886ca6e999951a79a9b736a240483a288",
+          "date": "2026-12-02T04:55:40Z",
+          "subject": "multi_audio: a record-only device stops with its last consumer"
+        },
+        {
+          "sha": "9308899c5bbc63f382b502e1371e680cfba43883",
+          "url": "https://github.com/airos-works/haiku/commit/9308899c5bbc63f382b502e1371e680cfba43883",
+          "date": "2026-12-02T04:55:40Z",
+          "subject": "apple_aop: on by default"
+        },
+        {
+          "sha": "0b0619e87bcc2afc94ff2cd9977c5fc0cd95bb55",
+          "url": "https://github.com/airos-works/haiku/commit/0b0619e87bcc2afc94ff2cd9977c5fc0cd95bb55",
+          "date": "2026-12-02T04:56:48Z",
+          "subject": "Kernel: vm_page is 64 bytes, its cache_next a 32-bit page link (#243)"
+        },
+        {
+          "sha": "246d74b6745fbbddbb597ba34feecda03a4b985f",
+          "url": "https://github.com/airos-works/haiku/commit/246d74b6745fbbddbb597ba34feecda03a4b985f",
+          "date": "2026-12-02T04:56:49Z",
+          "subject": "Kernel: vm_page is 48 bytes, pages link each other by number (#243)"
+        },
+        {
+          "sha": "9d8c6fc29e77a6902a8fc684f7ace144d6030750",
+          "url": "https://github.com/airos-works/haiku/commit/9d8c6fc29e77a6902a8fc684f7ace144d6030750",
+          "date": "2026-12-02T05:00:51Z",
+          "subject": "docs/apple-silicon: the built-in microphones"
+        },
+        {
+          "sha": "d6f6a618e0520d69ee0a8456f41e389a732336ec",
+          "url": "https://github.com/airos-works/haiku/commit/d6f6a618e0520d69ee0a8456f41e389a732336ec",
+          "date": "2026-12-02T05:02:39Z",
+          "subject": "Merge branch 'apple-hwtest': the M1's built-in microphones through the AOP"
+        },
+        {
+          "sha": "919fb018682d16c30010074a4bbdcd004b71716b",
+          "url": "https://github.com/airos-works/haiku/commit/919fb018682d16c30010074a4bbdcd004b71716b",
+          "date": "2026-12-02T05:04:58Z",
+          "subject": "Merge branch 'apple-silicon': the M1's built-in microphones"
+        },
+        {
+          "sha": "b7b8fa3c6d1d9ceb75a001f01584a5a6fae60256",
+          "url": "https://github.com/airos-works/haiku/commit/b7b8fa3c6d1d9ceb75a001f01584a5a6fae60256",
+          "date": "2026-12-02T06:25:58Z",
+          "subject": "apple_firmware_import: the light sensor's calibration too"
+        },
+        {
+          "sha": "c7df63714912107a1eeb03388db6781be2636fb2",
+          "url": "https://github.com/airos-works/haiku/commit/c7df63714912107a1eeb03388db6781be2636fb2",
+          "date": "2026-12-02T06:26:07Z",
+          "subject": "apple_aop: a module shared by the microphones and the ambient light sensor"
+        },
+        {
+          "sha": "00188c2653c1ba9a4d7a193c897e2898a3ff717c",
+          "url": "https://github.com/airos-works/haiku/commit/00188c2653c1ba9a4d7a193c897e2898a3ff717c",
+          "date": "2026-12-02T06:31:45Z",
+          "subject": "docs/apple-silicon: the ambient light sensor"
+        },
+        {
+          "sha": "b6383238866e116c485b642dda5088abe7a171e1",
+          "url": "https://github.com/airos-works/haiku/commit/b6383238866e116c485b642dda5088abe7a171e1",
+          "date": "2026-12-02T06:32:38Z",
+          "subject": "Merge branch 'apple-hwtest': ambient light sensor; the AOP as a shared module"
+        },
+        {
+          "sha": "4c6bbbfd142cdb2f7a12352408cae63f42ad5a30",
+          "url": "https://github.com/airos-works/haiku/commit/4c6bbbfd142cdb2f7a12352408cae63f42ad5a30",
+          "date": "2026-12-02T06:39:37Z",
+          "subject": "Merge branch 'apple-silicon': the M1's ambient light sensor"
+        },
+        {
+          "sha": "d2257447b6eb28a3d6238d91a91aed96738d9b89",
+          "url": "https://github.com/airos-works/haiku/commit/d2257447b6eb28a3d6238d91a91aed96738d9b89",
+          "date": "2026-12-02T06:48:33Z",
+          "subject": "i2c_hid: devices with a plain interrupt (the X12 Detachable's touch screen)"
+        },
+        {
+          "sha": "9d8c37ef0db52934e91d0d2fa916871aa5bf7b64",
+          "url": "https://github.com/airos-works/haiku/commit/9d8c37ef0db52934e91d0d2fa916871aa5bf7b64",
+          "date": "2026-12-02T06:48:33Z",
+          "subject": "smbios: the chassis type"
+        },
+        {
+          "sha": "adb51fe4e6200ef1870340d3b7cb8c77c291aef4",
+          "url": "https://github.com/airos-works/haiku/commit/adb51fe4e6200ef1870340d3b7cb8c77c291aef4",
+          "date": "2026-12-02T06:48:34Z",
+          "subject": "intel_hid: tablet mode switch and volume buttons of Intel 2-in-1s"
+        },
+        {
+          "sha": "d77536de1d06fbfad3fc8e0d8d3380eaf34ffe7d",
+          "url": "https://github.com/airos-works/haiku/commit/d77536de1d06fbfad3fc8e0d8d3380eaf34ffe7d",
+          "date": "2026-12-02T06:48:47Z",
+          "subject": "Merge branch 'x12-touchscreen': the X12 Detachable's touch screen, keyboard detach and volume buttons"
+        },
+        {
+          "sha": "6e0ef5aaa1a3b3eedf2944edc2681a402884f8ff",
+          "url": "https://github.com/airos-works/haiku/commit/6e0ef5aaa1a3b3eedf2944edc2681a402884f8ff",
+          "date": "2026-12-02T07:12:35Z",
+          "subject": "write_overlay: unlink() of a directory fails with EISDIR, as on BFS (#258)"
+        },
+        {
+          "sha": "d8b2337dfba34b4f50f054b675ecda2513548f7e",
+          "url": "https://github.com/airos-works/haiku/commit/d8b2337dfba34b4f50f054b675ecda2513548f7e",
+          "date": "2026-12-02T07:12:35Z",
+          "subject": "write_overlay: a hole after truncation reads as zeros (#259)"
+        },
+        {
+          "sha": "992398668f030cb5e9aa0c19827025fe93633f15",
+          "url": "https://github.com/airos-works/haiku/commit/992398668f030cb5e9aa0c19827025fe93633f15",
+          "date": "2026-12-02T07:12:35Z",
+          "subject": "write_overlay: Unix sockets and FIFOs can be made in any directory (#258)"
+        },
+        {
+          "sha": "69d33fc640c2792041689cac1921bda41fabcb2e",
+          "url": "https://github.com/airos-works/haiku/commit/69d33fc640c2792041689cac1921bda41fabcb2e",
+          "date": "2026-12-02T07:12:36Z",
+          "subject": "write_overlay: removing entries while reading a directory skips none (#258)"
+        },
+        {
+          "sha": "6de5fc15e140fe576bd092d319006c5a468629aa",
+          "url": "https://github.com/airos-works/haiku/commit/6de5fc15e140fe576bd092d319006c5a468629aa",
+          "date": "2026-12-02T07:12:36Z",
+          "subject": "write_overlay_semantics_test: the overlay checked against BFS (#258, #259)"
+        },
+        {
+          "sha": "419f9a769d221173dea20692c6da48dc7cb819b8",
+          "url": "https://github.com/airos-works/haiku/commit/419f9a769d221173dea20692c6da48dc7cb819b8",
+          "date": "2026-12-02T07:38:12Z",
+          "subject": "I/O scheduler: run the operations that wait for their next phase when nothing else can start (#269)"
+        },
+        {
+          "sha": "84ae6edc7befe029359d8a275c315fc65ffae5b3",
+          "url": "https://github.com/airos-works/haiku/commit/84ae6edc7befe029359d8a275c315fc65ffae5b3",
+          "date": "2026-12-02T07:38:12Z",
+          "subject": "docs/apple-silicon: the cause of the SSD stall (#269), and its stress test"
+        },
+        {
+          "sha": "8351332d70d7373c60b6c5a0fbf7d67ac451d21c",
+          "url": "https://github.com/airos-works/haiku/commit/8351332d70d7373c60b6c5a0fbf7d67ac451d21c",
+          "date": "2026-12-02T07:44:54Z",
+          "subject": "kernel: resume_thread() right after suspend_thread() is no longer lost (#264)"
+        },
+        {
+          "sha": "aee73d397a5f2bcff983ecc97063cda14606aca5",
+          "url": "https://github.com/airos-works/haiku/commit/aee73d397a5f2bcff983ecc97063cda14606aca5",
+          "date": "2026-12-02T07:45:11Z",
+          "subject": "kernel: a process group that is being destroyed is no longer taken up again (#265)"
+        },
+        {
+          "sha": "45e145d4258d4fe18f93acebe9e4f6a9dd92a745",
+          "url": "https://github.com/airos-works/haiku/commit/45e145d4258d4fe18f93acebe9e4f6a9dd92a745",
+          "date": "2026-12-02T07:45:22Z",
+          "subject": "Terminal: closing a tab reaps its own shell, not any child (#266)"
+        },
+        {
+          "sha": "3c1098904f500e5d457d7954f808ad353a4aab8d",
+          "url": "https://github.com/airos-works/haiku/commit/3c1098904f500e5d457d7954f808ad353a4aab8d",
+          "date": "2026-12-02T07:45:22Z",
+          "subject": "kernel: stack traces deeper than 1 and page allocation tracking build (#267)"
+        },
+        {
+          "sha": "c7c683ed4cf1c30955fe5a6a3e07a841371f82f7",
+          "url": "https://github.com/airos-works/haiku/commit/c7c683ed4cf1c30955fe5a6a3e07a841371f82f7",
+          "date": "2026-12-02T07:57:34Z",
+          "subject": "arm64 kernel: 1.9 MiB less wired memory for interrupt vectors (#255)"
+        },
+        {
+          "sha": "a81afd593daf5fb691db2ce54ddf54253fb7fed5",
+          "url": "https://github.com/airos-works/haiku/commit/a81afd593daf5fb691db2ce54ddf54253fb7fed5",
+          "date": "2026-12-02T07:57:59Z",
+          "subject": "I/O scheduler: the stall report's operation total without a DMA resource (#269)"
+        },
+        {
+          "sha": "1c9642f11453a91d3d86f8edbf188a453b6fe8b8",
+          "url": "https://github.com/airos-works/haiku/commit/1c9642f11453a91d3d86f8edbf188a453b6fe8b8",
+          "date": "2026-12-02T07:58:05Z",
+          "subject": "Merge branch 'apple-hwtest': the I/O scheduler livelock behind the SSD stall (#269)"
+        },
+        {
+          "sha": "0a556a3993ca07e25565156fc2863bb7d99f3fad",
+          "url": "https://github.com/airos-works/haiku/commit/0a556a3993ca07e25565156fc2863bb7d99f3fad",
+          "date": "2026-12-02T07:58:19Z",
+          "subject": "Merge branch 'apple-silicon': the I/O scheduler livelock behind the M1 SSD stall (#269)"
+        },
+        {
+          "sha": "919d0ce45c7bfe81f8ef503c62815a7d802fdc70",
+          "url": "https://github.com/airos-works/haiku/commit/919d0ce45c7bfe81f8ef503c62815a7d802fdc70",
+          "date": "2026-12-02T07:59:47Z",
+          "subject": "docs/apple-silicon: the SSD stall (#269) is fixed"
+        },
+        {
+          "sha": "e21dc4298fd09ddb43133d94a90a2abfee2a60f0",
+          "url": "https://github.com/airos-works/haiku/commit/e21dc4298fd09ddb43133d94a90a2abfee2a60f0",
+          "date": "2026-12-02T07:59:55Z",
+          "subject": "Merge branch 'apple-silicon': STATUS for the SSD stall fix"
+        },
+        {
+          "sha": "7a15e7fdae1ac3eff119a1b71a99fbf254a08434",
+          "url": "https://github.com/airos-works/haiku/commit/7a15e7fdae1ac3eff119a1b71a99fbf254a08434",
+          "date": "2026-12-02T08:10:16Z",
+          "subject": "libroot: calloc() after fork() no longer returns old data (#252)"
+        },
+        {
+          "sha": "89325b71477752b6facac95da3e5df88403edde9",
+          "url": "https://github.com/airos-works/haiku/commit/89325b71477752b6facac95da3e5df88403edde9",
+          "date": "2026-12-02T08:11:23Z",
+          "subject": "Package Kit: reading a package's info no longer parses its file list (#253)"
+        },
+        {
+          "sha": "90d4ce884fbde6e4f277fbe7b2a9db17bc145522",
+          "url": "https://github.com/airos-works/haiku/commit/90d4ce884fbde6e4f277fbe7b2a9db17bc145522",
+          "date": "2026-12-02T08:11:23Z",
+          "subject": "package_daemon: verify the packages at boot only when they changed (#253)"
+        },
+        {
+          "sha": "2711eb8140f6548bd4aad4a8a47ba53540e4c4df",
+          "url": "https://github.com/airos-works/haiku/commit/2711eb8140f6548bd4aad4a8a47ba53540e4c4df",
+          "date": "2026-12-02T08:21:32Z",
+          "subject": "packagefs: index queries find every entry with an equal key (#244)"
+        },
+        {
+          "sha": "0e9006e51abd3cae3ef178b57b6baf0ffc553784",
+          "url": "https://github.com/airos-works/haiku/commit/0e9006e51abd3cae3ef178b57b6baf0ffc553784",
+          "date": "2026-12-02T08:21:32Z",
+          "subject": "packagefs: read an application's private directories on first use (#244)"
+        },
+        {
+          "sha": "d90c0b5da8aac5c2dc401f10fb9a3d0d8eca0f8f",
+          "url": "https://github.com/airos-works/haiku/commit/d90c0b5da8aac5c2dc401f10fb9a3d0d8eca0f8f",
+          "date": "2026-12-02T08:21:41Z",
+          "subject": "packagefs: read all of a package's left-out directories in one pass (#244)"
+        },
+        {
+          "sha": "f26bcc3afe40a461be565b329d25618c16eee51c",
+          "url": "https://github.com/airos-works/haiku/commit/f26bcc3afe40a461be565b329d25618c16eee51c",
+          "date": "2026-12-02T08:31:41Z",
+          "subject": "libroot: freed heap memory leaves the team's resident memory (#252)"
+        },
+        {
+          "sha": "9402f3bc0a88fb2ab88054cc0588226adde2099c",
+          "url": "https://github.com/airos-works/haiku/commit/9402f3bc0a88fb2ab88054cc0588226adde2099c",
+          "date": "2026-12-02T09:01:21Z",
+          "subject": "Apple DART: one table for several DARTs, scattered mappings, detach; PMGR: a domain off again"
+        },
+        {
+          "sha": "6c092a3c7f3b88e4a062632fc86b07543b9d79f0",
+          "url": "https://github.com/airos-works/haiku/commit/6c092a3c7f3b88e4a062632fc86b07543b9d79f0",
+          "date": "2026-12-02T09:01:21Z",
+          "subject": "apple_isp: the built-in camera of Apple Silicon Macs (image signal processor)"
+        },
+        {
+          "sha": "432353333a90511f086db20957a9217f8eef645f",
+          "url": "https://github.com/airos-works/haiku/commit/432353333a90511f086db20957a9217f8eef645f",
+          "date": "2026-12-02T09:01:21Z",
+          "subject": "apple_firmware_import: the camera modules' calibration files"
+        },
+        {
+          "sha": "4cd4dfa3d01e3bbb2b2629adbf058aac221b5f23",
+          "url": "https://github.com/airos-works/haiku/commit/4cd4dfa3d01e3bbb2b2629adbf058aac221b5f23",
+          "date": "2026-12-02T09:01:21Z",
+          "subject": "usb_webcam: the built-in camera of Apple Silicon Macs, as \"Built-in camera\""
+        },
+        {
+          "sha": "49b1d0f591f2a52b1eeafc514c824353a1aef6ac",
+          "url": "https://github.com/airos-works/haiku/commit/49b1d0f591f2a52b1eeafc514c824353a1aef6ac",
+          "date": "2026-12-02T09:09:33Z",
+          "subject": "docs/apple-silicon: the built-in camera works"
+        },
+        {
+          "sha": "2191975aa0fa4a9ee351a233679455c1e2a5463e",
+          "url": "https://github.com/airos-works/haiku/commit/2191975aa0fa4a9ee351a233679455c1e2a5463e",
+          "date": "2026-12-02T09:10:36Z",
+          "subject": "Merge branch 'apple-hwtest': the built-in camera (ISP)"
+        },
+        {
+          "sha": "09733011a45e79435ba1bf98b0f7441e548262ae",
+          "url": "https://github.com/airos-works/haiku/commit/09733011a45e79435ba1bf98b0f7441e548262ae",
+          "date": "2026-12-02T09:11:40Z",
+          "subject": "Merge branch 'apple-silicon': the M1's built-in camera (ISP)"
+        },
+        {
+          "sha": "2637d24a9726e0e8d72add7b8f7a9726d75475d9",
+          "url": "https://github.com/airos-works/haiku/commit/2637d24a9726e0e8d72add7b8f7a9726d75475d9",
+          "date": "2026-12-02T09:17:20Z",
+          "subject": "libroot: malloc keeps far fewer freed pages for reuse (#252)"
+        },
+        {
+          "sha": "40a177af828be00449c16e277e5b30920dae24a4",
+          "url": "https://github.com/airos-works/haiku/commit/40a177af828be00449c16e277e5b30920dae24a4",
+          "date": "2026-12-02T09:17:20Z",
+          "subject": "Add a test that libroot's malloc gives freed memory back (#252)"
+        },
+        {
+          "sha": "b35b4f26ad8d33a25989b2bcb5271836320e34b4",
+          "url": "https://github.com/airos-works/haiku/commit/b35b4f26ad8d33a25989b2bcb5271836320e34b4",
+          "date": "2026-12-02T09:41:21Z",
+          "subject": "Merge branch 'fix-1202b-kernel': lost resume_thread() (#264), process group race (#265), Terminal's wait (#266), tracking build (#267)"
+        },
+        {
+          "sha": "7aaa75b1fe5d259b219edfa92209475d39e0f958",
+          "url": "https://github.com/airos-works/haiku/commit/7aaa75b1fe5d259b219edfa92209475d39e0f958",
+          "date": "2026-12-02T09:41:21Z",
+          "subject": "Merge branch 'fix-1202b-overlay': write_overlay unlink/rmdir/rename kinds, sockets and FIFOs, directory reads (#258), truncation (#259)"
+        },
+        {
+          "sha": "92b55fd7e92f7efa3930a869c4d858131acc96b4",
+          "url": "https://github.com/airos-works/haiku/commit/92b55fd7e92f7efa3930a869c4d858131acc96b4",
+          "date": "2026-12-02T09:41:21Z",
+          "subject": "Merge branch 'fix-1202b-lpi': arm64 LPI vector state allocated on demand, 1.9 MiB less wired memory (#255)"
+        },
+        {
+          "sha": "94f5201ce0a2dcd2ac4f11396c54f762792892f7",
+          "url": "https://github.com/airos-works/haiku/commit/94f5201ce0a2dcd2ac4f11396c54f762792892f7",
+          "date": "2026-12-02T09:41:21Z",
+          "subject": "Merge branch 'fix-1202b-pkgd': package_daemon reads package info without the file lists and skips an unchanged boot check (#253)"
+        },
+        {
+          "sha": "3b078d84e87060c014c041202a93dcd210375d0b",
+          "url": "https://github.com/airos-works/haiku/commit/3b078d84e87060c014c041202a93dcd210375d0b",
+          "date": "2026-12-02T09:41:22Z",
+          "subject": "Merge branch 'fix-1202b-malloc': libroot's malloc gives freed memory back (#252)"
+        },
+        {
+          "sha": "e393191b575aacd82240c742706252b6267a771b",
+          "url": "https://github.com/airos-works/haiku/commit/e393191b575aacd82240c742706252b6267a771b",
+          "date": "2026-12-02T09:43:30Z",
+          "subject": "arm64: suspend to idle, with the platform driver's wake sources"
+        },
+        {
+          "sha": "3f4f34044a2366013856f01caf14f3c7d0ba9ad1",
+          "url": "https://github.com/airos-works/haiku/commit/3f4f34044a2366013856f01caf14f3c7d0ba9ad1",
+          "date": "2026-12-02T09:43:30Z",
+          "subject": "apple_smc: the power button wakes a sleep, through the mailbox's interrupt"
+        },
+        {
+          "sha": "b75b9a41222002379381697ea758bd4922db52fe",
+          "url": "https://github.com/airos-works/haiku/commit/b75b9a41222002379381697ea758bd4922db52fe",
+          "date": "2026-12-02T09:43:30Z",
+          "subject": "xhci: suspend to idle for controllers from the device tree"
+        },
+        {
+          "sha": "8701ac4702e6b17dada743e9b8519f048b32420c",
+          "url": "https://github.com/airos-works/haiku/commit/8701ac4702e6b17dada743e9b8519f048b32420c",
+          "date": "2026-12-02T09:43:30Z",
+          "subject": "power_daemon, Deskbar, systemsleep: sleep on request (arm64)"
+        },
+        {
+          "sha": "98b54c2ec5db985b656ddcb9542226d834486bf6",
+          "url": "https://github.com/airos-works/haiku/commit/98b54c2ec5db985b656ddcb9542226d834486bf6",
+          "date": "2026-12-02T10:35:14Z",
+          "subject": "arm64 s2idle: which interrupts woke the sleep, timer wake-ups, the first power reading later"
+        },
+        {
+          "sha": "6de8aa77600be4a2f1b02c2260c3ab37f8b1ff91",
+          "url": "https://github.com/airos-works/haiku/commit/6de8aa77600be4a2f1b02c2260c3ab37f8b1ff91",
+          "date": "2026-12-02T10:52:18Z",
+          "subject": "docs/apple-silicon: sleep (suspend to idle) works on request"
+        },
+        {
+          "sha": "457efe09b0d846d25c67f29c888babf214dd6a1c",
+          "url": "https://github.com/airos-works/haiku/commit/457efe09b0d846d25c67f29c888babf214dd6a1c",
+          "date": "2026-12-02T10:55:01Z",
+          "subject": "Merge branch 'apple-hwtest': sleep (suspend to idle) on request"
+        },
+        {
+          "sha": "70ff78c8be439e2cfd04a508ecfcd647ace2c165",
+          "url": "https://github.com/airos-works/haiku/commit/70ff78c8be439e2cfd04a508ecfcd647ace2c165",
+          "date": "2026-12-02T10:56:28Z",
+          "subject": "Merge branch 'apple-silicon': sleep (suspend to idle) on request on the M1"
+        },
+        {
+          "sha": "11316e58f97d197220070f90c29b241e6a477bd5",
+          "url": "https://github.com/airos-works/haiku/commit/11316e58f97d197220070f90c29b241e6a477bd5",
+          "date": "2026-12-02T11:32:58Z",
+          "subject": "packagefs: last_modified queries find every entry again (#261)"
+        },
+        {
+          "sha": "2ad3e276c8c5dfb7905e186c55ad5c6dbfa955f9",
+          "url": "https://github.com/airos-works/haiku/commit/2ad3e276c8c5dfb7905e186c55ad5c6dbfa955f9",
+          "date": "2026-12-02T11:32:59Z",
+          "subject": "ramfs: last_modified queries find every entry again (#261)"
+        },
+        {
+          "sha": "8d1ca6e9b55e4b6addcb649e3b8a30b89915b8b9",
+          "url": "https://github.com/airos-works/haiku/commit/8d1ca6e9b55e4b6addcb649e3b8a30b89915b8b9",
+          "date": "2026-12-02T11:32:59Z",
+          "subject": "packagefs: fstat() of an open file works after a package change replaced it (#262)"
+        },
+        {
+          "sha": "beae149fff1d3d981fe3ca86dfaf484f9d99fae0",
+          "url": "https://github.com/airos-works/haiku/commit/beae149fff1d3d981fe3ca86dfaf484f9d99fae0",
+          "date": "2026-12-02T11:32:59Z",
+          "subject": "packagefs: a deactivated package's memory is freed again (#263)"
+        },
+        {
+          "sha": "3a71be7ddb85d25cc82c45cb6ac893cb29c170fd",
+          "url": "https://github.com/airos-works/haiku/commit/3a71be7ddb85d25cc82c45cb6ac893cb29c170fd",
+          "date": "2026-12-02T11:33:06Z",
+          "subject": "Merge branch 'fix-1202c-pkgfs': packagefs last_modified queries, fstat() after a package change, a deactivated package's leak (#261, #262, #263)"
+        },
+        {
+          "sha": "3ab595aa54bb03b315388f98a4c795421656cfab",
+          "url": "https://github.com/airos-works/haiku/commit/3ab595aa54bb03b315388f98a4c795421656cfab",
+          "date": "2026-12-02T11:48:40Z",
+          "subject": "efi loader, arm64: an Apple Silicon Mac's reserved memory is not RAM"
+        },
+        {
+          "sha": "f02737614e57887892b1ab69a2478ff546e1153f",
+          "url": "https://github.com/airos-works/haiku/commit/f02737614e57887892b1ab69a2478ff546e1153f",
+          "date": "2026-12-02T11:48:41Z",
+          "subject": "apple_rtkit: BootStarted() for a coprocessor the owner started, a trace, 44 bit buffer addresses"
+        },
+        {
+          "sha": "fa5508d888116b32f15e7fbe17399133a23ea5d9",
+          "url": "https://github.com/airos-works/haiku/commit/fa5508d888116b32f15e7fbe17399133a23ea5d9",
+          "date": "2026-12-02T11:49:55Z",
+          "subject": "apple_agx: the M1's GPU (AGX G13G, firmware 13.5) up to the firmware's init"
+        },
+        {
+          "sha": "f9e9ede8ae03c1d16d1b5a8148d5691046159a22",
+          "url": "https://github.com/airos-works/haiku/commit/f9e9ede8ae03c1d16d1b5a8148d5691046159a22",
+          "date": "2026-12-02T12:43:07Z",
+          "subject": "docs/apple-silicon: the GPU's firmware starts (bring-up, off by default)"
+        },
+        {
+          "sha": "35ca76075a97857d0b1a3472f2417dda6150dd02",
+          "url": "https://github.com/airos-works/haiku/commit/35ca76075a97857d0b1a3472f2417dda6150dd02",
+          "date": "2026-12-02T12:45:31Z",
+          "subject": "Merge branch 'apple-hwtest': the GPU's firmware starts (AGX, off by default); reserved memory is not RAM"
+        },
+        {
+          "sha": "80a97770e24e39e4b6d0c873d9383b31de34ad39",
+          "url": "https://github.com/airos-works/haiku/commit/80a97770e24e39e4b6d0c873d9383b31de34ad39",
+          "date": "2026-12-02T12:46:39Z",
+          "subject": "Merge branch 'apple-silicon': the M1's GPU firmware starts (AGX bring-up, off by default); Apple reserved memory kept out of RAM"
+        },
+        {
+          "sha": "c7ee00740047bcaf4e8197e65e1db32e59a042de",
+          "url": "https://github.com/airos-works/haiku/commit/c7ee00740047bcaf4e8197e65e1db32e59a042de",
+          "date": "2026-12-02T13:33:15Z",
+          "subject": "apple_agx: one triangle from a kernel test: a user VM, work queues, the tiler heap"
+        },
+        {
+          "sha": "4d5e2598c13bb7777dc4bac7ff7b90f3eda0977e",
+          "url": "https://github.com/airos-works/haiku/commit/4d5e2598c13bb7777dc4bac7ff7b90f3eda0977e",
+          "date": "2026-12-02T13:38:02Z",
+          "subject": "docs/apple-silicon: the GPU renders a triangle from a kernel test (milestone 2)"
+        },
+        {
+          "sha": "afaac15c4c8890796cf9bdb575e943044f46579f",
+          "url": "https://github.com/airos-works/haiku/commit/afaac15c4c8890796cf9bdb575e943044f46579f",
+          "date": "2026-12-02T13:43:12Z",
+          "subject": "Merge branch 'apple-hwtest': the GPU renders a triangle from a kernel test (milestone 2)"
+        },
+        {
+          "sha": "6cebfd106e95ef3b4398c713d66bfb724e057d5b",
+          "url": "https://github.com/airos-works/haiku/commit/6cebfd106e95ef3b4398c713d66bfb724e057d5b",
+          "date": "2026-12-02T13:43:36Z",
+          "subject": "Merge branch 'apple-silicon': the M1's GPU renders a triangle from a kernel test (AGX milestone 2, off by default)"
+        },
+        {
+          "sha": "2dee243eb0113d7a99ce89a02f2ca286bf16a3f9",
+          "url": "https://github.com/airos-works/haiku/commit/2dee243eb0113d7a99ce89a02f2ca286bf16a3f9",
+          "date": "2026-12-02T14:26:07Z",
+          "subject": "apple_agx: the asahi UAPI for Mesa: buffers, VMs, queues, sync objects, compute"
+        },
+        {
+          "sha": "8551b4dda23713901ea6075bf417b36b51d4babb",
+          "url": "https://github.com/airos-works/haiku/commit/8551b4dda23713901ea6075bf417b36b51d4babb",
+          "date": "2026-12-02T14:26:17Z",
+          "subject": "tools/apple-silicon/mesa: Mesa's asahi driver for air/OS, a GL test"
+        },
+        {
+          "sha": "c3c95d672373d985238e24afa511277339bb7875",
+          "url": "https://github.com/airos-works/haiku/commit/c3c95d672373d985238e24afa511277339bb7875",
+          "date": "2026-12-02T14:48:49Z",
+          "subject": "docs/apple-silicon: OpenGL ES on the M1's GPU through Mesa's asahi driver (milestone 3)"
+        },
+        {
+          "sha": "68f866798af1d24887f5b9386d4edf742e5a92f9",
+          "url": "https://github.com/airos-works/haiku/commit/68f866798af1d24887f5b9386d4edf742e5a92f9",
+          "date": "2026-12-02T14:49:54Z",
+          "subject": "apple_agx: refuse an out_sync_count that wraps the sync count"
+        },
+        {
+          "sha": "21e386a95f49719659442fe0da4e55f0acb695c5",
+          "url": "https://github.com/airos-works/haiku/commit/21e386a95f49719659442fe0da4e55f0acb695c5",
+          "date": "2026-12-02T14:50:08Z",
+          "subject": "Merge apple-hwtest: GPU milestone 3, the asahi UAPI and Mesa's asahi driver off screen"
+        },
+        {
+          "sha": "41feacc1e1a8207abcd65838167db28668b9179a",
+          "url": "https://github.com/airos-works/haiku/commit/41feacc1e1a8207abcd65838167db28668b9179a",
+          "date": "2026-12-02T14:50:48Z",
+          "subject": "Merge apple-silicon: M1 GPU milestone 3 (asahi UAPI, Mesa off screen, driver off by default)"
+        },
+        {
+          "sha": "5a718020aa5c11622904b2092278182cb745a33e",
+          "url": "https://github.com/airos-works/haiku/commit/5a718020aa5c11622904b2092278182cb745a33e",
+          "date": "2026-12-02T16:41:17Z",
+          "subject": "apple_agx: GPU milestone 4, OpenGL in windows on the M1's GPU"
+        },
+        {
+          "sha": "3869d1f7eefa3006fa5678fa12cb1b6c368e7d05",
+          "url": "https://github.com/airos-works/haiku/commit/3869d1f7eefa3006fa5678fa12cb1b6c368e7d05",
+          "date": "2026-12-02T16:42:14Z",
+          "subject": "Merge apple-hwtest: GPU milestone 4, OpenGL in windows on the M1's GPU (opt-in)"
+        },
+        {
+          "sha": "00eec1bf6617b8fce676e8060078e5bf1eee3649",
+          "url": "https://github.com/airos-works/haiku/commit/00eec1bf6617b8fce676e8060078e5bf1eee3649",
+          "date": "2026-12-02T16:42:37Z",
+          "subject": "Merge apple-silicon: M1 GPU milestone 4 (GLTeapot on the GPU, opt-in)"
+        },
+        {
+          "sha": "a5aeaa8f72e360984121db1014d755622b215010",
+          "url": "https://github.com/airos-works/haiku/commit/a5aeaa8f72e360984121db1014d755622b215010",
+          "date": "2026-12-02T17:42:50Z",
+          "subject": "apple_agx: the boot frame buffer as a buffer object (ABI 2)"
+        },
+        {
+          "sha": "d387dfa3f4fd7623e83639298e2d471b15260abd",
+          "url": "https://github.com/airos-works/haiku/commit/d387dfa3f4fd7623e83639298e2d471b15260abd",
+          "date": "2026-12-02T17:42:50Z",
+          "subject": "app_server: direct windows on a B_RGB30 frame buffer"
+        },
+        {
+          "sha": "c0633bd283bafb71af9072ccccf4342ed928a42a",
+          "url": "https://github.com/airos-works/haiku/commit/c0633bd283bafb71af9072ccccf4342ed928a42a",
+          "date": "2026-12-02T17:42:59Z",
+          "subject": "apple-silicon Mesa: frames straight into the screen, Summit's present, shader cache"
+        },
+        {
+          "sha": "c10c36acc76acf6a5c2f5fb49af19e55b661c70d",
+          "url": "https://github.com/airos-works/haiku/commit/c10c36acc76acf6a5c2f5fb49af19e55b661c70d",
+          "date": "2026-12-02T19:08:38Z",
+          "subject": "apple_agx: the UAT's page tables grow in chunks as they are needed"
+        },
+        {
+          "sha": "edfb26e77bf076f87a86c32544f36352f9df4f36",
+          "url": "https://github.com/airos-works/haiku/commit/edfb26e77bf076f87a86c32544f36352f9df4f36",
+          "date": "2026-12-02T19:08:38Z",
+          "subject": "docs/apple-silicon: GPU milestone 5, into the screen and Summit on the M1's GPU"
+        },
+        {
+          "sha": "6695dfb837b7d129754c2d4447bef0a0ae7823d2",
+          "url": "https://github.com/airos-works/haiku/commit/6695dfb837b7d129754c2d4447bef0a0ae7823d2",
+          "date": "2026-12-02T19:12:20Z",
+          "subject": "Merge apple-hwtest: GPU milestone 5, direct present into the frame buffer and Summit on the M1's GPU"
+        },
+        {
+          "sha": "8a6218eef1eada1fc4c91be71a815800f2bc742f",
+          "url": "https://github.com/airos-works/haiku/commit/8a6218eef1eada1fc4c91be71a815800f2bc742f",
+          "date": "2026-12-02T19:13:02Z",
+          "subject": "Merge apple-silicon: M1 GPU milestone 5 (direct present, Summit on the GPU; opt-in)"
+        },
+        {
+          "sha": "82a879aac602a823acc5614403e8dd1d6467231f",
+          "url": "https://github.com/airos-works/haiku/commit/82a879aac602a823acc5614403e8dd1d6467231f",
+          "date": "2026-12-02T19:25:43Z",
+          "subject": "apple-silicon: the Apple image takes the M1's Mesa from airos-ci; apple_agx checks the device tree first"
+        },
+        {
+          "sha": "82b6eb7ce591983d691c7394120de3d166b3c9a1",
+          "url": "https://github.com/airos-works/haiku/commit/82b6eb7ce591983d691c7394120de3d166b3c9a1",
+          "date": "2026-12-02T22:10:34Z",
+          "subject": "apple_agx: on by default (GPU milestone 6); docs: shipping the M1's GPU stack"
+        },
+        {
+          "sha": "1665dce7aa519144957e285f41b78a1bd1f78c99",
+          "url": "https://github.com/airos-works/haiku/commit/1665dce7aa519144957e285f41b78a1bd1f78c99",
+          "date": "2026-12-02T22:11:52Z",
+          "subject": "Merge apple-hwtest: GPU milestone 6, the M1's GPU stack in the Apple image, apple_agx on by default"
+        },
+        {
+          "sha": "53c1bfcc7cd7b17304065675eed46840ce63c410",
+          "url": "https://github.com/airos-works/haiku/commit/53c1bfcc7cd7b17304065675eed46840ce63c410",
+          "date": "2026-12-02T22:14:43Z",
+          "subject": "Merge apple-silicon: M1 GPU milestone 6 (Mesa asahi from airos-ci in the Apple image; apple_agx on by default)"
+        },
+        {
+          "sha": "d3b3882b7ee517c59f72e4bc919ae03ac1128cb8",
+          "url": "https://github.com/airos-works/haiku/commit/d3b3882b7ee517c59f72e4bc919ae03ac1128cb8",
+          "date": "2026-12-02T23:44:55Z",
+          "subject": "kernel: a hardware watchdog interface and a restart safety net; the M1's watchdog as one"
+        },
+        {
+          "sha": "da629b3c7634e03e42abe35b2fc174e331690830",
+          "url": "https://github.com/airos-works/haiku/commit/da629b3c7634e03e42abe35b2fc174e331690830",
+          "date": "2026-12-03T00:14:33Z",
+          "subject": "MobileShell: list panels and applications from the non-packaged preferences folders"
+        },
+        {
+          "sha": "4a48ca9404c76123d50ee416fd00561672be75c4",
+          "url": "https://github.com/airos-works/haiku/commit/4a48ca9404c76123d50ee416fd00561672be75c4",
+          "date": "2026-12-03T00:27:45Z",
+          "subject": "shared: add MobilePrefsKit.h, helpers for touch preferences panels"
+        },
+        {
+          "sha": "acf739865f9e1a2bc4707fa405fc5c160d856d55",
+          "url": "https://github.com/airos-works/haiku/commit/acf739865f9e1a2bc4707fa405fc5c160d856d55",
+          "date": "2026-12-03T00:27:45Z",
+          "subject": "VirtualMemory: add a Mobile Kit touch view"
+        },
+        {
+          "sha": "610010f56cb8944d02665dce3c183755787bdaa5",
+          "url": "https://github.com/airos-works/haiku/commit/610010f56cb8944d02665dce3c183755787bdaa5",
+          "date": "2026-12-03T00:33:05Z",
+          "subject": "Mobile Kit: a press on a TableView row no longer sends its message"
+        },
+        {
+          "sha": "941d5e520a8e0962ee84a589f7731278b8cf48d8",
+          "url": "https://github.com/airos-works/haiku/commit/941d5e520a8e0962ee84a589f7731278b8cf48d8",
+          "date": "2026-12-03T00:33:05Z",
+          "subject": "MobileShell: the preferences panels in a Preferences folder"
+        },
+        {
+          "sha": "904a162c60dad8d15e99625754af6cac61ab944e",
+          "url": "https://github.com/airos-works/haiku/commit/904a162c60dad8d15e99625754af6cac61ab944e",
+          "date": "2026-12-03T00:33:06Z",
+          "subject": "preferences: MobilePreferences.h, the touch layout panels share"
+        },
+        {
+          "sha": "f1a7cd4732529a0282061bf920ec91457184e682",
+          "url": "https://github.com/airos-works/haiku/commit/f1a7cd4732529a0282061bf920ec91457184e682",
+          "date": "2026-12-03T00:33:06Z",
+          "subject": "Power: a touch layout for air/OS Mobile"
+        },
+        {
+          "sha": "0a13852424d8f0297e1449f536291bb6c10a9bdc",
+          "url": "https://github.com/airos-works/haiku/commit/0a13852424d8f0297e1449f536291bb6c10a9bdc",
+          "date": "2026-12-03T00:33:07Z",
+          "subject": "Notifications: a touch layout for air/OS Mobile"
+        },
+        {
+          "sha": "226e5d429506615dbfb7b5d7bfdc41f0ba837a6e",
+          "url": "https://github.com/airos-works/haiku/commit/226e5d429506615dbfb7b5d7bfdc41f0ba837a6e",
+          "date": "2026-12-03T00:40:46Z",
+          "subject": "usb_raw, USB Kit: bulk and interrupt transfers with a timeout"
+        },
+        {
+          "sha": "435dd9d7fb47b80e5368fa5eb9ccb8f572abb983",
+          "url": "https://github.com/airos-works/haiku/commit/435dd9d7fb47b80e5368fa5eb9ccb8f572abb983",
+          "date": "2026-12-03T00:40:46Z",
+          "subject": "fingerprint_server: the fingerprint reader as a system service"
+        },
+        {
+          "sha": "24e1b948cc0acab25ac43f04653ca0a7290d86d1",
+          "url": "https://github.com/airos-works/haiku/commit/24e1b948cc0acab25ac43f04653ca0a7290d86d1",
+          "date": "2026-12-03T00:41:03Z",
+          "subject": "Merge fingerprint: the fingerprint reader as a system service (fingerprint_server, the fingerprint command, Fingerprint preferences; usb_raw timed transfers)"
+        },
+        {
+          "sha": "ffaed6a1bddd890873d3748a46c51c60b297e30d",
+          "url": "https://github.com/airos-works/haiku/commit/ffaed6a1bddd890873d3748a46c51c60b297e30d",
+          "date": "2026-12-03T00:41:08Z",
+          "subject": "preferences: MobilePreferences.h: menu choices, two columns from 18 targets"
+        },
+        {
+          "sha": "4a3dce6a669f22f1ce50d3dd9e823babf0117341",
+          "url": "https://github.com/airos-works/haiku/commit/4a3dce6a669f22f1ce50d3dd9e823babf0117341",
+          "date": "2026-12-03T00:41:08Z",
+          "subject": "Appearance: a touch layout for air/OS Mobile"
+        },
+        {
+          "sha": "5bd2ebb6e127de70880d4f1d9ee34967bc1a4f56",
+          "url": "https://github.com/airos-works/haiku/commit/5bd2ebb6e127de70880d4f1d9ee34967bc1a4f56",
+          "date": "2026-12-03T00:43:01Z",
+          "subject": "registrar: a restart no longer waits for a crashed team that was killed (#270)"
+        },
+        {
+          "sha": "6e07aa6b28cfcd67596b18dc17e0586349525866",
+          "url": "https://github.com/airos-works/haiku/commit/6e07aa6b28cfcd67596b18dc17e0586349525866",
+          "date": "2026-12-03T00:45:17Z",
+          "subject": "MobilePreferences: skip disabled menu items, remember the desktop frame"
+        },
+        {
+          "sha": "ed030e855bfdfce468289768a7f4439b332627f2",
+          "url": "https://github.com/airos-works/haiku/commit/ed030e855bfdfce468289768a7f4439b332627f2",
+          "date": "2026-12-03T00:45:17Z",
+          "subject": "Screen: touch layout for air/OS Mobile"
+        },
+        {
+          "sha": "0ed766cd93222e88d7dc6a845bb139351349d658",
+          "url": "https://github.com/airos-works/haiku/commit/0ed766cd93222e88d7dc6a845bb139351349d658",
+          "date": "2026-12-03T00:46:26Z",
+          "subject": "shared: MobilePrefsKit: scroll pane, page replacement, phone width"
+        },
+        {
+          "sha": "f2b3108a01b070bbabd4affec238fc5bc66394d6",
+          "url": "https://github.com/airos-works/haiku/commit/f2b3108a01b070bbabd4affec238fc5bc66394d6",
+          "date": "2026-12-03T00:46:26Z",
+          "subject": "DataTranslations: add a Mobile Kit touch view"
+        },
+        {
+          "sha": "57c497e81a0036c0173e7aaed1d6a221870aa229",
+          "url": "https://github.com/airos-works/haiku/commit/57c497e81a0036c0173e7aaed1d6a221870aa229",
+          "date": "2026-12-03T00:50:22Z",
+          "subject": "shared: add MobileSettingsPanel.h, a touch settings layout for preference panels"
+        },
+        {
+          "sha": "2b8b7a49ebed5dad99bf263468729b3ffdcfdcbb",
+          "url": "https://github.com/airos-works/haiku/commit/2b8b7a49ebed5dad99bf263468729b3ffdcfdcbb",
+          "date": "2026-12-03T00:50:22Z",
+          "subject": "Time: add a mobile view"
+        },
+        {
+          "sha": "c83117835715edb451dfa850f697275ac62483e1",
+          "url": "https://github.com/airos-works/haiku/commit/c83117835715edb451dfa850f697275ac62483e1",
+          "date": "2026-12-03T00:50:23Z",
+          "subject": "Sounds: add a mobile view"
+        },
+        {
+          "sha": "698c3d9d60835822e2a1b48de988406290bfdc55",
+          "url": "https://github.com/airos-works/haiku/commit/698c3d9d60835822e2a1b48de988406290bfdc55",
+          "date": "2026-12-03T00:51:10Z",
+          "subject": "docs: FINGERPRINT.md, the preferences panel, and what was checked through autofill"
+        },
+        {
+          "sha": "8f6ca1ed5f804148a278bd15b27c8f94e9ca2521",
+          "url": "https://github.com/airos-works/haiku/commit/8f6ca1ed5f804148a278bd15b27c8f94e9ca2521",
+          "date": "2026-12-03T00:54:05Z",
+          "subject": "MobilePreferences: share the colour palette and swatch"
+        },
+        {
+          "sha": "8dcadfd899b4d2fb70d6b9aa956b2e28bc9e4ff7",
+          "url": "https://github.com/airos-works/haiku/commit/8dcadfd899b4d2fb70d6b9aa956b2e28bc9e4ff7",
+          "date": "2026-12-03T00:54:06Z",
+          "subject": "Backgrounds: touch layout for air/OS Mobile"
+        },
+        {
+          "sha": "b9b1d6b1ae5566829633350541db2d16fefc12e4",
+          "url": "https://github.com/airos-works/haiku/commit/b9b1d6b1ae5566829633350541db2d16fefc12e4",
+          "date": "2026-12-03T00:57:28Z",
+          "subject": "Input: add a mobile view"
+        },
+        {
+          "sha": "7dff24c36c7260cfc1f6b1ec9ad972a60d35d62b",
+          "url": "https://github.com/airos-works/haiku/commit/7dff24c36c7260cfc1f6b1ec9ad972a60d35d62b",
+          "date": "2026-12-03T00:57:40Z",
+          "subject": "Screen: Apply to in the touch layout; Apply once in the bar"
+        },
+        {
+          "sha": "a7463a6c17cf9eb7df7f6c3713d710d4e5d4cda3",
+          "url": "https://github.com/airos-works/haiku/commit/a7463a6c17cf9eb7df7f6c3713d710d4e5d4cda3",
+          "date": "2026-12-03T00:58:30Z",
+          "subject": "docs: Apple Silicon: the restart safety net and #270"
+        },
+        {
+          "sha": "0da0bf14b06b2a74847bf489fc1d83bd89bd03eb",
+          "url": "https://github.com/airos-works/haiku/commit/0da0bf14b06b2a74847bf489fc1d83bd89bd03eb",
+          "date": "2026-12-03T00:59:00Z",
+          "subject": "shared: MobilePrefsKit: lay replaced roots out, light rows without a tap"
+        },
+        {
+          "sha": "816bf63c248abf9e6d671bb209bdcd10b5a01eac",
+          "url": "https://github.com/airos-works/haiku/commit/816bf63c248abf9e6d671bb209bdcd10b5a01eac",
+          "date": "2026-12-03T00:59:01Z",
+          "subject": "Tracker: add a Mobile Kit touch view to the Tracker preferences"
+        },
+        {
+          "sha": "8d580ff7cb9b3730bb65ab4b2de836af5d79fbc2",
+          "url": "https://github.com/airos-works/haiku/commit/8d580ff7cb9b3730bb65ab4b2de836af5d79fbc2",
+          "date": "2026-12-03T00:59:56Z",
+          "subject": "Merge apple-hwtest: a hardware watchdog interface, the restart safety net, the registrar fix for #270"
+        },
+        {
+          "sha": "dbf68450199146365fa55a52062745c4803f529a",
+          "url": "https://github.com/airos-works/haiku/commit/dbf68450199146365fa55a52062745c4803f529a",
+          "date": "2026-12-03T01:00:01Z",
+          "subject": "docs: the Preferences folder and the panels' touch layout"
+        },
+        {
+          "sha": "b5b2fa24a6e6e92b6ba0965e58e5879d8497131c",
+          "url": "https://github.com/airos-works/haiku/commit/b5b2fa24a6e6e92b6ba0965e58e5879d8497131c",
+          "date": "2026-12-03T01:00:27Z",
+          "subject": "Backgrounds: name every picture in the grid without its extension"
+        },
+        {
+          "sha": "10b7bf584f12ff2f9c2515744f466ebcf583fe0f",
+          "url": "https://github.com/airos-works/haiku/commit/10b7bf584f12ff2f9c2515744f466ebcf583fe0f",
+          "date": "2026-12-03T01:01:23Z",
+          "subject": "Merge remote-tracking branch 'origin/master' into apple-silicon"
+        },
+        {
+          "sha": "c097035eb60715599b815bd52003035bb4b6cab0",
+          "url": "https://github.com/airos-works/haiku/commit/c097035eb60715599b815bd52003035bb4b6cab0",
+          "date": "2026-12-03T01:02:32Z",
+          "subject": "Merge apple-silicon: hardware watchdog + restart safety net (M1), registrar fix for #270"
+        },
+        {
+          "sha": "8c6daf3006ba95f0afed64f1a059ab967b3f6950",
+          "url": "https://github.com/airos-works/haiku/commit/8c6daf3006ba95f0afed64f1a059ab967b3f6950",
+          "date": "2026-12-03T01:02:34Z",
+          "subject": "Mobile Kit: a press on a TableView row no longer sends its message"
+        },
+        {
+          "sha": "1957e8c6c1bc87cf92c708bbb8fc3898f8d05efa",
+          "url": "https://github.com/airos-works/haiku/commit/1957e8c6c1bc87cf92c708bbb8fc3898f8d05efa",
+          "date": "2026-12-03T01:02:57Z",
+          "subject": "Mobile Kit: a press on a TableView row no longer sends its message"
+        },
+        {
+          "sha": "339d2c59b020095808edbc9076a0ace9cc6e5ace",
+          "url": "https://github.com/airos-works/haiku/commit/339d2c59b020095808edbc9076a0ace9cc6e5ace",
+          "date": "2026-12-03T01:03:08Z",
+          "subject": "Mobile Kit: a press on a TableView row no longer sends its message"
+        },
+        {
+          "sha": "07f47b9c52cc71984d6dbe47a1e499651a4549eb",
+          "url": "https://github.com/airos-works/haiku/commit/07f47b9c52cc71984d6dbe47a1e499651a4549eb",
+          "date": "2026-12-03T01:07:30Z",
+          "subject": "shared: MobileSettingsView, pages for the preferences' mobile views"
+        },
+        {
+          "sha": "1d78d3039d103a7c6141178e8eb44e5f867128d1",
+          "url": "https://github.com/airos-works/haiku/commit/1d78d3039d103a7c6141178e8eb44e5f867128d1",
+          "date": "2026-12-03T01:07:30Z",
+          "subject": "MCP: mobile view"
+        },
+        {
+          "sha": "70b0a6c5a28525a248f2dce983a424ab8f71633e",
+          "url": "https://github.com/airos-works/haiku/commit/70b0a6c5a28525a248f2dce983a424ab8f71633e",
+          "date": "2026-12-03T01:07:30Z",
+          "subject": "WiFi: mobile view"
+        },
+        {
+          "sha": "52189c2cd1bceb65b965bf4d671386d9b061846b",
+          "url": "https://github.com/airos-works/haiku/commit/52189c2cd1bceb65b965bf4d671386d9b061846b",
+          "date": "2026-12-03T01:07:31Z",
+          "subject": "Network: mobile view"
+        },
+        {
+          "sha": "c460a7890db60eb6997189c70b9225ecdc86ae97",
+          "url": "https://github.com/airos-works/haiku/commit/c460a7890db60eb6997189c70b9225ecdc86ae97",
+          "date": "2026-12-03T01:07:31Z",
+          "subject": "E-mail: mobile view"
+        },
+        {
+          "sha": "29a7ce3e8fa52c45410329e3ee3f3cbe23218c7e",
+          "url": "https://github.com/airos-works/haiku/commit/29a7ce3e8fa52c45410329e3ee3f3cbe23218c7e",
+          "date": "2026-12-03T01:11:02Z",
+          "subject": "shared: MobileSettingsPanel: wrapped paragraphs, resized master column, focus"
+        },
+        {
+          "sha": "c3d8d3e2c2451f59e3ff9b9fb50cc4855bb25498",
+          "url": "https://github.com/airos-works/haiku/commit/c3d8d3e2c2451f59e3ff9b9fb50cc4855bb25498",
+          "date": "2026-12-03T01:11:02Z",
+          "subject": "ScreenSaver: add a Mobile Kit touch view"
+        },
+        {
+          "sha": "913c657ad9da5e817b587a407b8af40a4a7ded0a",
+          "url": "https://github.com/airos-works/haiku/commit/913c657ad9da5e817b587a407b8af40a4a7ded0a",
+          "date": "2026-12-03T01:11:03Z",
+          "subject": "Keymap: add a mobile view"
+        },
+        {
+          "sha": "e963c9523b9ed04512734bb40b685019d85cf777",
+          "url": "https://github.com/airos-works/haiku/commit/e963c9523b9ed04512734bb40b685019d85cf777",
+          "date": "2026-12-03T01:18:40Z",
+          "subject": "Locale: add a mobile view"
+        },
+        {
+          "sha": "4885ebea1362f9741d066a4ea3cd2610d35d8bb0",
+          "url": "https://github.com/airos-works/haiku/commit/4885ebea1362f9741d066a4ea3cd2610d35d8bb0",
+          "date": "2026-12-03T01:19:19Z",
+          "subject": "Printers: add a Mobile Kit touch view"
+        },
+        {
+          "sha": "c7a3271e2bf8c48d69d4d4a9b5c89802320dedb2",
+          "url": "https://github.com/airos-works/haiku/commit/c7a3271e2bf8c48d69d4d4a9b5c89802320dedb2",
+          "date": "2026-12-03T01:24:53Z",
+          "subject": "shared: MobilePrefsKit: a page's content fills its column"
+        },
+        {
+          "sha": "2f353b5e8aeda830ae1f38ca08974c70063bbb44",
+          "url": "https://github.com/airos-works/haiku/commit/2f353b5e8aeda830ae1f38ca08974c70063bbb44",
+          "date": "2026-12-03T01:24:53Z",
+          "subject": "Repositories: add a Mobile Kit touch view"
+        },
+        {
+          "sha": "f895955d6c19d53559a6c36f4ceba6e75c3e29aa",
+          "url": "https://github.com/airos-works/haiku/commit/f895955d6c19d53559a6c36f4ceba6e75c3e29aa",
+          "date": "2026-12-03T01:28:10Z",
+          "subject": "shared: MobileSettingsPanel: RebuildSoon(), no chosen row after Back on a phone"
+        },
+        {
+          "sha": "b280fd7be0834c48eae1e149ed22f83d268b7b11",
+          "url": "https://github.com/airos-works/haiku/commit/b280fd7be0834c48eae1e149ed22f83d268b7b11",
+          "date": "2026-12-03T01:28:10Z",
+          "subject": "Shortcuts: add a mobile view"
+        },
+        {
+          "sha": "1c2877ea713001ead79c71a3db7f5d21a9495144",
+          "url": "https://github.com/airos-works/haiku/commit/1c2877ea713001ead79c71a3db7f5d21a9495144",
+          "date": "2026-12-03T01:32:27Z",
+          "subject": "FileTypes: add a Mobile Kit touch view"
+        },
+        {
+          "sha": "fe3a41c7bf781ee631592cc4b218c5a984f181d4",
+          "url": "https://github.com/airos-works/haiku/commit/fe3a41c7bf781ee631592cc4b218c5a984f181d4",
+          "date": "2026-12-03T01:36:21Z",
+          "subject": "docs: touch layouts of seven preferences panels"
+        },
+        {
+          "sha": "fb9bbbaf6aaecb94e9d769ae92c36292b2d29920",
+          "url": "https://github.com/airos-works/haiku/commit/fb9bbbaf6aaecb94e9d769ae92c36292b2d29920",
+          "date": "2026-12-03T01:45:43Z",
+          "subject": "shared: MobileSettingsPanel: pages a view fills, a hook when a page comes on top"
+        },
+        {
+          "sha": "c7902f8950c364a80e367f16d04b3b2315dd1d44",
+          "url": "https://github.com/airos-works/haiku/commit/c7902f8950c364a80e367f16d04b3b2315dd1d44",
+          "date": "2026-12-03T01:45:44Z",
+          "subject": "Media: add a mobile view"
+        },
+        {
+          "sha": "52d60c62de598a6cf4d7307ca9e6c29db73c6c43",
+          "url": "https://github.com/airos-works/haiku/commit/52d60c62de598a6cf4d7307ca9e6c29db73c6c43",
+          "date": "2026-12-03T01:59:48Z",
+          "subject": "shared: split control, default detail and form switches for mobile views"
+        },
+        {
+          "sha": "09ca8819cf35c3843bb321ec61d3f36a1fcea535",
+          "url": "https://github.com/airos-works/haiku/commit/09ca8819cf35c3843bb321ec61d3f36a1fcea535",
+          "date": "2026-12-03T01:59:50Z",
+          "subject": "MCP: keep the mobile view in one column on tablets"
+        },
+        {
+          "sha": "799620176fef0d477ba083bb8fec212dbff60cdc",
+          "url": "https://github.com/airos-works/haiku/commit/799620176fef0d477ba083bb8fec212dbff60cdc",
+          "date": "2026-12-03T01:59:51Z",
+          "subject": "WiFi: single column on tablets, switches in the join forms"
+        },
+        {
+          "sha": "7ce4b2fbe393393e1a970cb20963f1142350b20e",
+          "url": "https://github.com/airos-works/haiku/commit/7ce4b2fbe393393e1a970cb20963f1142350b20e",
+          "date": "2026-12-03T01:59:53Z",
+          "subject": "Network: show the first interface next to the list on tablets"
+        },
+        {
+          "sha": "33a758761b68f68bbd774bd31a77318d1a5c328f",
+          "url": "https://github.com/airos-works/haiku/commit/33a758761b68f68bbd774bd31a77318d1a5c328f",
+          "date": "2026-12-03T01:59:53Z",
+          "subject": "E-mail: show the first account next to the list on tablets"
+        },
+        {
+          "sha": "77480d91f6caffa96c3d15373aea0ee08ad00e3c",
+          "url": "https://github.com/airos-works/haiku/commit/77480d91f6caffa96c3d15373aea0ee08ad00e3c",
+          "date": "2026-12-03T02:00:03Z",
+          "subject": "Bluetooth: mobile view"
+        },
+        {
+          "sha": "9bbfe57c6ad892dda5dab6befd63fc4ecba7202d",
+          "url": "https://github.com/airos-works/haiku/commit/9bbfe57c6ad892dda5dab6befd63fc4ecba7202d",
+          "date": "2026-12-03T02:00:03Z",
+          "subject": "Cloud Storage: mobile view"
+        },
+        {
+          "sha": "fd6760ec84510e306821b638fffeb90de5fc1ca6",
+          "url": "https://github.com/airos-works/haiku/commit/fd6760ec84510e306821b638fffeb90de5fc1ca6",
+          "date": "2026-12-03T02:00:23Z",
+          "subject": "Mobile Kit: the window skin in a TLS slot, not a thread_local"
+        },
+        {
+          "sha": "d6750bc9e485c53bfa64c38ef3384de995c4262a",
+          "url": "https://github.com/airos-works/haiku/commit/d6750bc9e485c53bfa64c38ef3384de995c4262a",
+          "date": "2026-12-03T02:02:18Z",
+          "subject": "Merge remote-tracking branch 'origin/master' into mobile-views"
+        },
+        {
+          "sha": "16bdff76015dadf82dffddec7688b5848564fc95",
+          "url": "https://github.com/airos-works/haiku/commit/16bdff76015dadf82dffddec7688b5848564fc95",
+          "date": "2026-12-03T02:02:19Z",
+          "subject": "Merge mobile-shell-prefs-a: Mobile Kit views for preferences panels"
+        },
+        {
+          "sha": "68c1ec410a78a8bca74308a3736d07a50f61d0ad",
+          "url": "https://github.com/airos-works/haiku/commit/68c1ec410a78a8bca74308a3736d07a50f61d0ad",
+          "date": "2026-12-03T02:02:21Z",
+          "subject": "Merge mobile-prefs-b: Mobile Kit views for preferences panels"
+        },
+        {
+          "sha": "15dcbf2ae6234a5ef9b76972e9ddc54d2aa50f9e",
+          "url": "https://github.com/airos-works/haiku/commit/15dcbf2ae6234a5ef9b76972e9ddc54d2aa50f9e",
+          "date": "2026-12-03T02:02:22Z",
+          "subject": "Merge mobile-prefs-c: Mobile Kit views for preferences panels"
+        },
+        {
+          "sha": "83c3ee8d82fbde434160b4a20276880e5814edce",
+          "url": "https://github.com/airos-works/haiku/commit/83c3ee8d82fbde434160b4a20276880e5814edce",
+          "date": "2026-12-03T02:02:23Z",
+          "subject": "Merge mobile-prefs-d: Mobile Kit views for preferences panels"
+        },
+        {
+          "sha": "96e351c9518cfac1d763da72ce9bfe14e8c661a4",
+          "url": "https://github.com/airos-works/haiku/commit/96e351c9518cfac1d763da72ce9bfe14e8c661a4",
+          "date": "2026-12-03T02:25:45Z",
+          "subject": "apple_dcp: the display pipe off and on again for a system sleep (sleep_power_off)"
+        },
+        {
+          "sha": "c421d5a354a988e37bf1a471a85be840d603503d",
+          "url": "https://github.com/airos-works/haiku/commit/c421d5a354a988e37bf1a471a85be840d603503d",
+          "date": "2026-12-03T02:25:45Z",
+          "subject": "apple_nvme: suspend and resume for a system sleep (sleep_suspend, off by default)"
+        },
+        {
+          "sha": "c2be62bb835c7a01798ba7fd5d625104ec1605c5",
+          "url": "https://github.com/airos-works/haiku/commit/c2be62bb835c7a01798ba7fd5d625104ec1605c5",
+          "date": "2026-12-03T02:25:46Z",
+          "subject": "apple_smc: unused SoC power domains off in a sleep, and the domains still on in the log"
+        },
+        {
+          "sha": "c8ccdb982be77753431407b19fd032933eac434b",
+          "url": "https://github.com/airos-works/haiku/commit/c8ccdb982be77753431407b19fd032933eac434b",
+          "date": "2026-12-03T02:25:46Z",
+          "subject": "systemsleep: -u/--until <time> (HH:MM[:SS], +seconds, Unix time)"
+        },
+        {
+          "sha": "34e5fdb35e6f4d7094fd4c9e10c914e074ce6b80",
+          "url": "https://github.com/airos-works/haiku/commit/34e5fdb35e6f4d7094fd4c9e10c914e074ce6b80",
+          "date": "2026-12-03T03:11:00Z",
+          "subject": "xhci: idle_suspend_disks, a bus with a disk suspended to idle too; on for Apple Silicon"
+        },
+        {
+          "sha": "b54a6339c725f88eba6fd6d21b6a51bbd1dbd016",
+          "url": "https://github.com/airos-works/haiku/commit/b54a6339c725f88eba6fd6d21b6a51bbd1dbd016",
+          "date": "2026-12-03T03:31:52Z",
+          "subject": "docs/apple-silicon: the deeper sleep, step by step, with Linux beside it"
+        },
+        {
+          "sha": "10b3acb117002ab00116fcfd64ecab3ebcadee43",
+          "url": "https://github.com/airos-works/haiku/commit/10b3acb117002ab00116fcfd64ecab3ebcadee43",
+          "date": "2026-12-03T03:32:57Z",
+          "subject": "xhci: SetIdleSuspendDisksDefault() above SetKeepAwake()'s comment"
+        },
+        {
+          "sha": "fec930e716534862c278a01d8a1cda42378bc1fd",
+          "url": "https://github.com/airos-works/haiku/commit/fec930e716534862c278a01d8a1cda42378bc1fd",
+          "date": "2026-12-03T03:33:15Z",
+          "subject": "Merge apple-hwtest: deeper sleep on the M1 (USB with disks, SoC domains, wake timer; display pipe and SSD sleep opt-in)"
+        },
+        {
+          "sha": "e9f04cee30cbad69aef273468978a960c52e3d6a",
+          "url": "https://github.com/airos-works/haiku/commit/e9f04cee30cbad69aef273468978a960c52e3d6a",
+          "date": "2026-12-03T03:34:27Z",
+          "subject": "Merge apple-silicon: M1 deeper sleep (10.9 W, 2.9 W with the display pipe off opt-in), systemsleep -u"
+        },
+        {
+          "sha": "9468435e9e15961a61304e215cda2971b3f5802d",
+          "url": "https://github.com/airos-works/haiku/commit/9468435e9e15961a61304e215cda2971b3f5802d",
+          "date": "2026-12-03T05:45:32Z",
+          "subject": "MobileShell: list a preferences launcher that declares Mobile Kit support"
+        },
+        {
+          "sha": "767d441cc149106a832700957be5df8509337283",
+          "url": "https://github.com/airos-works/haiku/commit/767d441cc149106a832700957be5df8509337283",
+          "date": "2026-12-03T05:46:52Z",
+          "subject": "Fingerprint: a Mobile Kit touch layout, and renaming a print"
+        },
+        {
+          "sha": "064542e1795c1a7534c130e3c6ce57d2001749e5",
+          "url": "https://github.com/airos-works/haiku/commit/064542e1795c1a7534c130e3c6ce57d2001749e5",
+          "date": "2026-12-03T05:47:37Z",
+          "subject": "Merge remote-tracking branch 'origin/master' into mobile-views"
+        },
+        {
+          "sha": "05e83ebf657a44632f4fe29bfa46a3f4104b6a47",
+          "url": "https://github.com/airos-works/haiku/commit/05e83ebf657a44632f4fe29bfa46a3f4104b6a47",
+          "date": "2026-12-03T05:47:38Z",
+          "subject": "Merge mobile-prefs-fingerprint: a Mobile Kit view for Fingerprint"
+        },
+        {
+          "sha": "60522fdaf0b08016a951d71ec4749451d2cbc09e",
+          "url": "https://github.com/airos-works/haiku/commit/60522fdaf0b08016a951d71ec4749451d2cbc09e",
+          "date": "2026-12-03T05:49:09Z",
+          "subject": "docs/airos/FINGERPRINT.md: a rename needs a reader plugged in, as a delete does"
+        },
+        {
+          "sha": "b6375a8a33b9dc5141a2f46cae82c0684b970c6d",
+          "url": "https://github.com/airos-works/haiku/commit/b6375a8a33b9dc5141a2f46cae82c0684b970c6d",
+          "date": "2026-12-03T06:15:29Z",
+          "subject": "MobileShell: lay out again properly when the screen changes"
+        },
+        {
+          "sha": "95a0bd37ea764c06c1f47e27edb5c5b2473abbf8",
+          "url": "https://github.com/airos-works/haiku/commit/95a0bd37ea764c06c1f47e27edb5c5b2473abbf8",
+          "date": "2026-12-03T06:15:29Z",
+          "subject": "MobileShell: fit restored windows to the screen as it is now"
+        },
+        {
+          "sha": "d0bde6725a5c14d17a48677e6561d9e614dc0d48",
+          "url": "https://github.com/airos-works/haiku/commit/d0bde6725a5c14d17a48677e6561d9e614dc0d48",
+          "date": "2026-12-03T06:15:29Z",
+          "subject": "Mobile Kit: keep an ActionSheet on its owner's bottom edge"
+        },
+        {
+          "sha": "8ba1a9adbc6cbdf6e45380e303dc9329902e9058",
+          "url": "https://github.com/airos-works/haiku/commit/8ba1a9adbc6cbdf6e45380e303dc9329902e9058",
+          "date": "2026-12-03T06:15:30Z",
+          "subject": "Mobile Kit, MobileShell: adopt prepared dialogs open before the shell"
+        },
+        {
+          "sha": "0f7172b2e8f8434d9415c6bd3735ce4bbfdf4374",
+          "url": "https://github.com/airos-works/haiku/commit/0f7172b2e8f8434d9415c6bd3735ce4bbfdf4374",
+          "date": "2026-12-03T06:16:58Z",
+          "subject": "Merge mobile-shell-fixes: MobileShell re-layout on screen changes, restored frames fitted, ActionSheet anchoring, prepared dialogs adopted"
+        },
+        {
+          "sha": "74658cc751f6b9feec99316f4e721c578d140be2",
+          "url": "https://github.com/airos-works/haiku/commit/74658cc751f6b9feec99316f4e721c578d140be2",
+          "date": "2026-12-03T06:34:04Z",
+          "subject": "MobileShell, mobile_touch: direct touch rectangles"
+        },
+        {
+          "sha": "717b2060a4186c1a0f8f8f217252ee0f8e0e1a5b",
+          "url": "https://github.com/airos-works/haiku/commit/717b2060a4186c1a0f8f8f217252ee0f8e0e1a5b",
+          "date": "2026-12-03T06:34:04Z",
+          "subject": "Mobile Kit 4: SetDirectTouch for drawing canvases"
+        },
+        {
+          "sha": "08c047cd1eaa5c1d196104a61136c13edab63c45",
+          "url": "https://github.com/airos-works/haiku/commit/08c047cd1eaa5c1d196104a61136c13edab63c45",
+          "date": "2026-12-03T06:43:32Z",
+          "subject": "Mobile Kit: SetDirectTouch refuses an unlocked window"
+        },
+        {
+          "sha": "e66adb295045c176b4d4f7536cb3bbcda2812af5",
+          "url": "https://github.com/airos-works/haiku/commit/e66adb295045c176b4d4f7536cb3bbcda2812af5",
+          "date": "2026-12-03T07:25:25Z",
+          "subject": "Merge mobile-direct-touch: Mobile Kit 4 SetDirectTouch, finger drags as mouse drags on drawing canvases"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -17630,8 +18854,38 @@
       "branch": "main",
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
-      "head": "2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
+      "head": "386d9c576e8406bdbfb157aec994c44cfb6e32fc",
       "commits": [
+        {
+          "sha": "386d9c576e8406bdbfb157aec994c44cfb6e32fc",
+          "url": "https://github.com/airos-works/airos-ci/commit/386d9c576e8406bdbfb157aec994c44cfb6e32fc",
+          "date": "2026-12-03T07:25:38Z",
+          "subject": "media: PhotoCraft 861308f1 (0.20.1~airos1-9), VectorCraft 43a15a39 (0.21.0~airos1-5): finger drawing in air/OS Mobile"
+        },
+        {
+          "sha": "582c368c02f33c3e53a459e470b8d476c729edeb",
+          "url": "https://github.com/airos-works/airos-ci/commit/582c368c02f33c3e53a459e470b8d476c729edeb",
+          "date": "2026-12-03T06:19:06Z",
+          "subject": "apps: pins with the air/OS Mobile touch layouts (Mobile Kit)"
+        },
+        {
+          "sha": "e4beccdae6b5bb2553badab71828c02a32170a32",
+          "url": "https://github.com/airos-works/airos-ci/commit/e4beccdae6b5bb2553badab71828c02a32170a32",
+          "date": "2026-12-02T19:57:09Z",
+          "subject": "deps/build-gl.sh: Mesa asahi for Apple's M1 (mesa-asahi, airos-25.3.6-asahi)"
+        },
+        {
+          "sha": "bacd3666ed0394427d7c91de8832dea1a175bdc4",
+          "url": "https://github.com/airos-works/airos-ci/commit/bacd3666ed0394427d7c91de8832dea1a175bdc4",
+          "date": "2026-12-02T19:12:07Z",
+          "subject": "forks: libglvnd b202d11: GLView presents into the M1's B_RGB30 frame buffer when the driver asks (opt-in, API version 2)"
+        },
+        {
+          "sha": "d3b1678519c265c1883e6aa003df16a77f6713ec",
+          "url": "https://github.com/airos-works/airos-ci/commit/d3b1678519c265c1883e6aa003df16a77f6713ec",
+          "date": "2026-12-02T10:30:16Z",
+          "subject": "office: msga aa26df3 (phone and tablet view in air/OS Mobile)"
+        },
         {
           "sha": "2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
           "url": "https://github.com/airos-works/airos-ci/commit/2a0c6491f5eb2a3eb84263e67a0c50601b1d8a09",
@@ -32107,8 +33361,152 @@
       "branch": "main",
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
-      "head": "d288a5ab08abf939c8dfa615134f2ba2c315f469",
+      "head": "0d7d9905e939c6f9f564e7a6429dab6848b72245",
       "commits": [
+        {
+          "sha": "0d7d9905e939c6f9f564e7a6429dab6848b72245",
+          "url": "https://github.com/airos-works/summit/commit/0d7d9905e939c6f9f564e7a6429dab6848b72245",
+          "date": "2026-12-03T07:26:14Z",
+          "subject": "Android: engine builds take the build servers' engine lock"
+        },
+        {
+          "sha": "46f2555526152622b620fa3860a03e2a888e0da8",
+          "url": "https://github.com/airos-works/summit/commit/46f2555526152622b620fa3860a03e2a888e0da8",
+          "date": "2026-12-03T07:02:06Z",
+          "subject": "Link and network privacy: page-load cost of partitioning and per-partition connection limits in the doc (#327)"
+        },
+        {
+          "sha": "f4a2df3af82ef7f7a654157646856b96df219112",
+          "url": "https://github.com/airos-works/summit/commit/f4a2df3af82ef7f7a654157646856b96df219112",
+          "date": "2026-12-03T05:35:48Z",
+          "subject": "Link and network privacy: results of the X399 checks in the doc"
+        },
+        {
+          "sha": "dacc80e1a68cbcf599b6ca37843920be5844f082",
+          "url": "https://github.com/airos-works/summit/commit/dacc80e1a68cbcf599b6ca37843920be5844f082",
+          "date": "2026-12-03T05:35:48Z",
+          "subject": "Link and network privacy: tracking parameters, GPC, debouncing, partitioning, forgetting sites, proxy, secure DNS (#324-#329, #338)"
+        },
+        {
+          "sha": "403170a665e27161e2d3be64d07224dadf2a8c65",
+          "url": "https://github.com/airos-works/summit/commit/403170a665e27161e2d3be64d07224dadf2a8c65",
+          "date": "2026-12-03T04:59:00Z",
+          "subject": "Android engine: whole-program devirtualization with ThinLTO (#308)"
+        },
+        {
+          "sha": "d48b1657c98941a56e76fd1cab93dd03b5e0833e",
+          "url": "https://github.com/airos-works/summit/commit/d48b1657c98941a56e76fd1cab93dd03b5e0833e",
+          "date": "2026-12-03T00:39:57Z",
+          "subject": "Passkeys: a fingerprint confirms them, where air/OS has a reader"
+        },
+        {
+          "sha": "61beac8e92949fb17cb853778d77aa77dd343dbb",
+          "url": "https://github.com/airos-works/summit/commit/61beac8e92949fb17cb853778d77aa77dd343dbb",
+          "date": "2026-12-02T23:13:20Z",
+          "subject": "Android: pin the page's main thread back to the prime core sooner (#308)"
+        },
+        {
+          "sha": "95a041d4dfee57f5c32e824d306d59db1eb61df9",
+          "url": "https://github.com/airos-works/summit/commit/95a041d4dfee57f5c32e824d306d59db1eb61df9",
+          "date": "2026-12-02T21:09:31Z",
+          "subject": "Engine: include DocumentPage.h in the content blocker (Android build)"
+        },
+        {
+          "sha": "fb163301575f99becb40164b314ab22a80335af2",
+          "url": "https://github.com/airos-works/summit/commit/fb163301575f99becb40164b314ab22a80335af2",
+          "date": "2026-12-02T20:12:43Z",
+          "subject": "Android doc: code-generation options that gained nothing (#308)"
+        },
+        {
+          "sha": "8a713b5fcff738766615a0632641e998587fc105",
+          "url": "https://github.com/airos-works/summit/commit/8a713b5fcff738766615a0632641e998587fc105",
+          "date": "2026-12-02T18:19:43Z",
+          "subject": "Android: split the cold blocks of hot functions out of the engine's hot code (#308)"
+        },
+        {
+          "sha": "6ff9df60cdfe805a0eeae95e5bfec6c9d57ae526",
+          "url": "https://github.com/airos-works/summit/commit/6ff9df60cdfe805a0eeae95e5bfec6c9d57ae526",
+          "date": "2026-12-02T16:57:44Z",
+          "subject": "Android: build the arm64 engine with ThinLTO (#308)"
+        },
+        {
+          "sha": "23a6d65a41e57c4d148ab7f29e11c98ed18ee887",
+          "url": "https://github.com/airos-works/summit/commit/23a6d65a41e57c4d148ab7f29e11c98ed18ee887",
+          "date": "2026-12-02T14:09:44Z",
+          "subject": "Android: link the engine's hot code together (#308)"
+        },
+        {
+          "sha": "a9dc3dcd5e110b8118877d93d1a53f518fd564e2",
+          "url": "https://github.com/airos-works/summit/commit/a9dc3dcd5e110b8118877d93d1a53f518fd564e2",
+          "date": "2026-12-02T13:07:00Z",
+          "subject": "Fingerprinting doc: arm64 and Cover Your Tracks before/after, page checks (#322, #323)"
+        },
+        {
+          "sha": "b2346e81cc75aa7d90917bad0690188e39448017",
+          "url": "https://github.com/airos-works/summit/commit/b2346e81cc75aa7d90917bad0690188e39448017",
+          "date": "2026-12-02T12:44:34Z",
+          "subject": "Shields: per-site panel, filter lists, cosmetic filtering, cookie notices, CNAME uncloaking, privacy statistics (#319 #320 #321 #337 #341 #342)"
+        },
+        {
+          "sha": "68cb75b093c7b0bd66b46ff37d8023f2868b0656",
+          "url": "https://github.com/airos-works/summit/commit/68cb75b093c7b0bd66b46ff37d8023f2868b0656",
+          "date": "2026-12-02T12:28:47Z",
+          "subject": "Android: libpas keeps empty pages 10 s before returning them (#308)"
+        },
+        {
+          "sha": "e36d4bf49951242830eef99da1831d33c3900239",
+          "url": "https://github.com/airos-works/summit/commit/e36d4bf49951242830eef99da1831d33c3900239",
+          "date": "2026-12-02T11:20:15Z",
+          "subject": "Claude in Chrome's side panel shows on its first open (#305)"
+        },
+        {
+          "sha": "2d79b5bbacfa55834530d62e5bbf26ac7e34dfb9",
+          "url": "https://github.com/airos-works/summit/commit/2d79b5bbacfa55834530d62e5bbf26ac7e34dfb9",
+          "date": "2026-12-02T10:11:11Z",
+          "subject": "Fingerprinting protection: noise per site and session, reduced values (#322, #323)"
+        },
+        {
+          "sha": "6d0c0697fde79deb7718ea2b004a6c3cc9bbd577",
+          "url": "https://github.com/airos-works/summit/commit/6d0c0697fde79deb7718ea2b004a6c3cc9bbd577",
+          "date": "2026-12-02T08:17:39Z",
+          "subject": "Claude in Chrome signs itself in again and runs its agent (#305)"
+        },
+        {
+          "sha": "5d1f4667eb21d2abf7adf23aa63f461fe1dcbaf3",
+          "url": "https://github.com/airos-works/summit/commit/5d1f4667eb21d2abf7adf23aa63f461fe1dcbaf3",
+          "date": "2026-12-02T06:41:10Z",
+          "subject": "Android: the compositor and tile painters on the middle cores too"
+        },
+        {
+          "sha": "9fe219bbd2b792ba98a1c87f8a286ea43278fda8",
+          "url": "https://github.com/airos-works/summit/commit/9fe219bbd2b792ba98a1c87f8a286ea43278fda8",
+          "date": "2026-12-02T06:03:32Z",
+          "subject": "Engine lock: the patch's digest after d288a5ab"
+        },
+        {
+          "sha": "04ce4a56659fb1db22056b9bd17f07d4ae99608f",
+          "url": "https://github.com/airos-works/summit/commit/04ce4a56659fb1db22056b9bd17f07d4ae99608f",
+          "date": "2026-12-02T05:05:17Z",
+          "subject": "Android: the collector's marking helpers on the middle cores too"
+        },
+        {
+          "sha": "7f59a409d7f1e5d7d32acbc8a424e36f6461e0fe",
+          "url": "https://github.com/airos-works/summit/commit/7f59a409d7f1e5d7d32acbc8a424e36f6461e0fe",
+          "date": "2026-12-02T04:50:44Z",
+          "subject": "docs/content-blocker: first compile on the Raspberry Pi 4 after 7affdc77 (#318) [skip ci]"
+        },
+        {
+          "sha": "3f441769ed21e5642fe1367b3033bb59a8927ea3",
+          "url": "https://github.com/airos-works/summit/commit/3f441769ed21e5642fe1367b3033bb59a8927ea3",
+          "date": "2026-12-02T04:16:43Z",
+          "subject": "Android: the canvas raster thread on the middle cores too"
+        },
+        {
+          "sha": "bc121358f29a929df92726aa80b7b72c04a27602",
+          "url": "https://github.com/airos-works/summit/commit/bc121358f29a929df92726aa80b7b72c04a27602",
+          "date": "2026-12-02T03:42:06Z",
+          "subject": "Android: JavaScriptCore's compiler threads on the middle cores while the page is on screen"
+        },
         {
           "sha": "d288a5ab08abf939c8dfa615134f2ba2c315f469",
           "url": "https://github.com/airos-works/summit/commit/d288a5ab08abf939c8dfa615134f2ba2c315f469",
@@ -42738,8 +44136,20 @@
       "branch": "main",
       "description": "Capture a screen, window or region. Add arrows, labels and markup, then save or copy.",
       "group": "Applications",
-      "head": "7550c54a9baaeb7e2eee4c7e5ede2b5ece0d3ffc",
+      "head": "fdf7e17a136c59447154676e27a548de933d4fa1",
       "commits": [
+        {
+          "sha": "fdf7e17a136c59447154676e27a548de933d4fa1",
+          "url": "https://github.com/airos-works/airShot/commit/fdf7e17a136c59447154676e27a548de933d4fa1",
+          "date": "2026-12-03T06:39:54Z",
+          "subject": "Mobile view: direct touch on the markup canvas"
+        },
+        {
+          "sha": "e8d95f144da84294b9a740cefd46a0914c862ce4",
+          "url": "https://github.com/airos-works/airShot/commit/e8d95f144da84294b9a740cefd46a0914c862ce4",
+          "date": "2026-12-03T05:57:21Z",
+          "subject": "Mobile view: capture screen and touch markup editor under air/OS Mobile"
+        },
         {
           "sha": "f74c18b9da0af8f5665f2b5bba38b680d266f8ec",
           "url": "https://github.com/airos-works/airShot/commit/f74c18b9da0af8f5665f2b5bba38b680d266f8ec",
@@ -43837,8 +45247,14 @@
       "branch": "main",
       "description": "Run Android apps in their own desktop windows: a full LineageOS Android, installed from .apk files and app bundles, with GPU acceleration.",
       "group": "Applications",
-      "head": "1eb0f9fda1f643db835eef933d2c9c8e2665409f",
+      "head": "71dbcca858fd06d70796d99770dd0649a9431e3e",
       "commits": [
+        {
+          "sha": "6bbc13a2b841c9eaf5d820d6d11ad6af90265a9f",
+          "url": "https://github.com/airos-works/airDroid/commit/6bbc13a2b841c9eaf5d820d6d11ad6af90265a9f",
+          "date": "2026-12-03T02:14:58Z",
+          "subject": "Mobile view for air/OS Mobile"
+        },
         {
           "sha": "b1c3ad0b1fd07039d9263c5da5a6fb4b8988cc38",
           "url": "https://github.com/airos-works/airDroid/commit/b1c3ad0b1fd07039d9263c5da5a6fb4b8988cc38",
@@ -44824,8 +46240,26 @@
       "branch": "main",
       "description": "An unofficial native port of Proton\u2019s VPN app: WireGuard or OpenVPN, Secure Core, NetShield, kill switch and port forwarding.",
       "group": "Applications",
-      "head": "9b8186f207a88565b0e3a14fa677e4cbba3f5f65",
+      "head": "0f7c7f870b1257302bc0a452dbd5a8405ae8dae1",
       "commits": [
+        {
+          "sha": "dc08c4e6755043d4a13ac3b9aed7d019c7904220",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/dc08c4e6755043d4a13ac3b9aed7d019c7904220",
+          "date": "2026-12-03T01:39:13Z",
+          "subject": "Mobile view: phone below 18 x TargetSize(), package 0.1.0~alpha-6"
+        },
+        {
+          "sha": "06f9b67cf12d081038223b2e703480ca7528e758",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/06f9b67cf12d081038223b2e703480ca7528e758",
+          "date": "2026-12-03T01:05:57Z",
+          "subject": "Package 0.1.0~alpha-5"
+        },
+        {
+          "sha": "154cf01c0159052490003a903559a68f4c0ec503",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/154cf01c0159052490003a903559a68f4c0ec503",
+          "date": "2026-12-03T01:05:57Z",
+          "subject": "Mobile view for air/OS Mobile"
+        },
         {
           "sha": "9b8186f207a88565b0e3a14fa677e4cbba3f5f65",
           "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/9b8186f207a88565b0e3a14fa677e4cbba3f5f65",
@@ -45098,8 +46532,14 @@
       "branch": "main",
       "description": "Write and lay out documents, work with DOCX, review changes and export to PDF.",
       "group": "Applications",
-      "head": "0bbf345e47b2cdf1d5f6f49b38d3a7477970fb2c",
+      "head": "e056914e0fb2e9577f0fc4943b4f90216b9aa36a",
       "commits": [
+        {
+          "sha": "e056914e0fb2e9577f0fc4943b4f90216b9aa36a",
+          "url": "https://github.com/airos-works/wordcraft/commit/e056914e0fb2e9577f0fc4943b4f90216b9aa36a",
+          "date": "2026-12-03T05:52:34Z",
+          "subject": "air/OS: a touch layout for air/OS Mobile, 0.15.0~airos1-6"
+        },
         {
           "sha": "5a4f1963eb3a5a1c55f27b11dbf5f6d130f85900",
           "url": "https://github.com/airos-works/wordcraft/commit/5a4f1963eb3a5a1c55f27b11dbf5f6d130f85900",
@@ -45319,8 +46759,14 @@
       "branch": "main",
       "description": "Work with spreadsheets, formulas, charts and XLSX workbooks.",
       "group": "Applications",
-      "head": "00365d219eee5e332fbee164d0af630360769804",
+      "head": "3f3c9a19e18b71a460a2c50b1b3094a55f7c3a2a",
       "commits": [
+        {
+          "sha": "3f3c9a19e18b71a460a2c50b1b3094a55f7c3a2a",
+          "url": "https://github.com/airos-works/gridcraft/commit/3f3c9a19e18b71a460a2c50b1b3094a55f7c3a2a",
+          "date": "2026-12-03T05:52:34Z",
+          "subject": "air/OS: a touch layout for air/OS Mobile, 0.16.0~airos1-6"
+        },
         {
           "sha": "4027a5ee5750e32785c4e9eed0c1784dbe4615d8",
           "url": "https://github.com/airos-works/gridcraft/commit/4027a5ee5750e32785c4e9eed0c1784dbe4615d8",
@@ -45402,8 +46848,14 @@
       "branch": "main",
       "description": "Create PPTX presentations with slides, notes, transitions and a native fullscreen slide show.",
       "group": "Applications",
-      "head": "4d4a07d145e7854f315b08796d159fdf7b8b8381",
+      "head": "14a52bcce4b7e58e68a2a24df18ebcac7152e725",
       "commits": [
+        {
+          "sha": "9cdbe27a18d3d2401eba2efda16f496b242216ce",
+          "url": "https://github.com/airos-works/deckcraft/commit/9cdbe27a18d3d2401eba2efda16f496b242216ce",
+          "date": "2026-12-03T05:57:45Z",
+          "subject": "air/OS Mobile: touch layout for phones and tablets, 0.15.0~airos1-4"
+        },
         {
           "sha": "7bc0a01d92ec7f41e83c85083b8a393db44114f0",
           "url": "https://github.com/airos-works/deckcraft/commit/7bc0a01d92ec7f41e83c85083b8a393db44114f0",
@@ -45587,8 +47039,14 @@
       "branch": "main",
       "description": "Read, annotate and edit PDFs, organize pages and fill forms; includes a command-line tool.",
       "group": "Applications",
-      "head": "23b409917edcff7c8f870dd04ca7da37dec85ebb",
+      "head": "962749bb571fa4331c16f4db54cd2cec830f5212",
       "commits": [
+        {
+          "sha": "962749bb571fa4331c16f4db54cd2cec830f5212",
+          "url": "https://github.com/airos-works/pdfcraft/commit/962749bb571fa4331c16f4db54cd2cec830f5212",
+          "date": "2026-12-03T05:57:45Z",
+          "subject": "air/OS Mobile: touch reader for phones and tablets, 0.18.0~airos1-4"
+        },
         {
           "sha": "24f26718f1959561e1886d1b32fe0792140a44ff",
           "url": "https://github.com/airos-works/pdfcraft/commit/24f26718f1959561e1886d1b32fe0792140a44ff",
@@ -45748,8 +47206,26 @@
       "branch": "main",
       "description": "Edit layered images with brushes, masks and adjustments, in 8, 16 or 32 bits per channel, and open PSD files.",
       "group": "Applications",
-      "head": "c08f01d8d8268bbe1d285c27e3fb952cad5ecad3",
+      "head": "861308f19f32639aa194dcfff92452827fa31eb8",
       "commits": [
+        {
+          "sha": "861308f19f32639aa194dcfff92452827fa31eb8",
+          "url": "https://github.com/airos-works/photocraft/commit/861308f19f32639aa194dcfff92452827fa31eb8",
+          "date": "2026-12-03T07:24:31Z",
+          "subject": "HAIKU: mobile: small floating areas keep direct touch on"
+        },
+        {
+          "sha": "f0c066382e319a0a0d475dcc46d818f9cdc98398",
+          "url": "https://github.com/airos-works/photocraft/commit/f0c066382e319a0a0d475dcc46d818f9cdc98398",
+          "date": "2026-12-03T07:03:19Z",
+          "subject": "HAIKU: paint with a finger under air/OS Mobile (direct touch), 0.20.1~airos1-8"
+        },
+        {
+          "sha": "909889212be0e32b11733bb32eeddb058a2af9ae",
+          "url": "https://github.com/airos-works/photocraft/commit/909889212be0e32b11733bb32eeddb058a2af9ae",
+          "date": "2026-12-03T06:03:51Z",
+          "subject": "HAIKU: air/OS Mobile touch layout after iPhoto for iPad, 0.20.1~airos1-7"
+        },
         {
           "sha": "c08f01d8d8268bbe1d285c27e3fb952cad5ecad3",
           "url": "https://github.com/airos-works/photocraft/commit/c08f01d8d8268bbe1d285c27e3fb952cad5ecad3",
@@ -45963,8 +47439,14 @@
       "branch": "main",
       "description": "Organize a photo library and develop RAW files non-destructively, with presets, masks and history; hands photos to PhotoCraft.",
       "group": "Applications",
-      "head": "8fb1f41f96558761cc9217f63f76c29e405f9cc8",
+      "head": "929a88a2c927929ba40ad51956e9266058b2e0a6",
       "commits": [
+        {
+          "sha": "dc9a90c65c0d53c7b1a2998761512da45843d7ba",
+          "url": "https://github.com/airos-works/lightcraft/commit/dc9a90c65c0d53c7b1a2998761512da45843d7ba",
+          "date": "2026-12-03T06:04:14Z",
+          "subject": "HAIKU9: air/OS Mobile touch layout after Lightroom mobile, 0.18.0~airos1-5"
+        },
         {
           "sha": "8fb1f41f96558761cc9217f63f76c29e405f9cc8",
           "url": "https://github.com/airos-works/lightcraft/commit/8fb1f41f96558761cc9217f63f76c29e405f9cc8",
@@ -46130,8 +47612,32 @@
       "branch": "main",
       "description": "Draw vector illustrations with paths, type, gradients and artboards; import and export SVG and PDF, and print through the Be print kit.",
       "group": "Applications",
-      "head": "f5eb1ad0ff985d659fd924240640ac002da9173c",
+      "head": "43a15a397d13781e3abaaf3d46fc78bff70fd386",
       "commits": [
+        {
+          "sha": "43a15a397d13781e3abaaf3d46fc78bff70fd386",
+          "url": "https://github.com/airos-works/vectorcraft/commit/43a15a397d13781e3abaaf3d46fc78bff70fd386",
+          "date": "2026-12-03T07:22:32Z",
+          "subject": "HAIKU: mobile: direct touch for the drawing tools (Mobile Kit 4)"
+        },
+        {
+          "sha": "983c8a8eabc529dcbc7180f62809ba958c69d520",
+          "url": "https://github.com/airos-works/vectorcraft/commit/983c8a8eabc529dcbc7180f62809ba958c69d520",
+          "date": "2026-12-03T05:56:52Z",
+          "subject": "HAIKU: print test: build its page with the engine's own parameters"
+        },
+        {
+          "sha": "1047d5ca8332c09854612514fc2dea826a1b4834",
+          "url": "https://github.com/airos-works/vectorcraft/commit/1047d5ca8332c09854612514fc2dea826a1b4834",
+          "date": "2026-12-03T05:56:52Z",
+          "subject": "HAIKU: Mobile Kit header at fd6760ec84: the skin in a TLS slot"
+        },
+        {
+          "sha": "09357bea9d0f9f61e1c7e7a49d92379b1b8ad7d6",
+          "url": "https://github.com/airos-works/vectorcraft/commit/09357bea9d0f9f61e1c7e7a49d92379b1b8ad7d6",
+          "date": "2026-12-03T01:50:33Z",
+          "subject": "HAIKU: mobile view (air/OS Mobile), 0.21.0~airos1-4"
+        },
         {
           "sha": "f5eb1ad0ff985d659fd924240640ac002da9173c",
           "url": "https://github.com/airos-works/vectorcraft/commit/f5eb1ad0ff985d659fd924240640ac002da9173c",
@@ -46195,8 +47701,20 @@
       "branch": "main",
       "description": "Animate titles and composite motion graphics with layers, keyframes, expressions, about 280 GPU effects and Roto Brush.",
       "group": "Applications",
-      "head": "c5154fdac3445a20462460c5ec5e6e7288883879",
+      "head": "a289517d4d07931dfaa95befe5562f2af91358a3",
       "commits": [
+        {
+          "sha": "a289517d4d07931dfaa95befe5562f2af91358a3",
+          "url": "https://github.com/airos-works/effectcraft/commit/a289517d4d07931dfaa95befe5562f2af91358a3",
+          "date": "2026-12-03T05:56:41Z",
+          "subject": "HAIKU: Mobile Kit header at fd6760ec84: the skin in a TLS slot"
+        },
+        {
+          "sha": "a58fbf62623ef140e2f50b90bfeaabe67f1c0cd9",
+          "url": "https://github.com/airos-works/effectcraft/commit/a58fbf62623ef140e2f50b90bfeaabe67f1c0cd9",
+          "date": "2026-12-03T01:50:40Z",
+          "subject": "HAIKU: mobile view (air/OS Mobile), 0.21.0~airos1-3"
+        },
         {
           "sha": "0215df40c39b3f530018c9689af4af35db8a2416",
           "url": "https://github.com/airos-works/effectcraft/commit/0215df40c39b3f530018c9689af4af35db8a2416",
@@ -46242,8 +47760,14 @@
       "branch": "main",
       "description": "Edit video on a multitrack timeline with effects, colour, an audio mixer, captions and voice-over, and export finished films.",
       "group": "Applications",
-      "head": "1baaba9410ab677acfa7830540c1db8300fd6ae4",
+      "head": "5a5de55c070c18348fdb514958e3b7d5a90f0d87",
       "commits": [
+        {
+          "sha": "5a5de55c070c18348fdb514958e3b7d5a90f0d87",
+          "url": "https://github.com/airos-works/filmcraft/commit/5a5de55c070c18348fdb514958e3b7d5a90f0d87",
+          "date": "2026-12-03T06:04:00Z",
+          "subject": "HAIKU7: air/OS Mobile touch layout after iMovie for iPad, 0.17.0~airos1-4"
+        },
         {
           "sha": "1baaba9410ab677acfa7830540c1db8300fd6ae4",
           "url": "https://github.com/airos-works/filmcraft/commit/1baaba9410ab677acfa7830540c1db8300fd6ae4",
@@ -46301,8 +47825,14 @@
       "branch": "main",
       "description": "Native email client that replaces Haiku\u2019s Mail in x86-64 images.",
       "group": "Applications",
-      "head": "69ee41ab7d07a229abf35d869c80f67b57095c9e",
+      "head": "91ae23282e6a8ef21c6b7bcf028a77d2880328fc",
       "commits": [
+        {
+          "sha": "91ae23282e6a8ef21c6b7bcf028a77d2880328fc",
+          "url": "https://github.com/airos-works/mail/commit/91ae23282e6a8ef21c6b7bcf028a77d2880328fc",
+          "date": "2026-12-03T01:18:51Z",
+          "subject": "Touch layout for air/OS Mobile"
+        },
         {
           "sha": "69ee41ab7d07a229abf35d869c80f67b57095c9e",
           "url": "https://github.com/airos-works/mail/commit/69ee41ab7d07a229abf35d869c80f67b57095c9e",
@@ -46408,8 +47938,20 @@
       "branch": "main",
       "description": "Native code editor, Git tools and terminal.",
       "group": "Applications",
-      "head": "012c0c41bf75c5ea4f79ed9850d4316a094f19be",
+      "head": "34e37e698d0cad6b2ab8ef5267db609def9b14df",
       "commits": [
+        {
+          "sha": "c88f4aaea1d478ac0e61ed92fd791548ae2715f0",
+          "url": "https://github.com/airos-works/kiri/commit/c88f4aaea1d478ac0e61ed92fd791548ae2715f0",
+          "date": "2026-12-03T05:54:18Z",
+          "subject": "Mobile view: phones are narrower than 18 touch targets"
+        },
+        {
+          "sha": "1517e9e1a19ea70197f3870dadc5c91ac495e3af",
+          "url": "https://github.com/airos-works/kiri/commit/1517e9e1a19ea70197f3870dadc5c91ac495e3af",
+          "date": "2026-12-03T01:18:55Z",
+          "subject": "Mobile view: a touch code editor under air/OS Mobile"
+        },
         {
           "sha": "4512e992c9d9f97b44173aa9bcfe3892917941c0",
           "url": "https://github.com/airos-works/kiri/commit/4512e992c9d9f97b44173aa9bcfe3892917941c0",
@@ -47893,6 +49435,68 @@
       "url": "https://github.com/airos-works/mesa/tree/airos-25.3.6-rpi4"
     },
     {
+      "name": "mesa-asahi",
+      "repo": "airos-works/mesa",
+      "branch": "airos-25.3.6-asahi",
+      "base": "16b169b6994828b56ddb260985020fc0ddea15ed",
+      "group": "Libraries & firmware",
+      "description": "Apple M1 (the Haiku tree's @apple-airos image): libEGL_mesa_asahi.so.0 and 05_mesa_asahi.json (deps/build-gl.sh, image-inputs/arm64/apple-agx); no CI image carries it",
+      "pinned": "2d1b4d5075715cdccbcad8e88d968d099287091a",
+      "upstream": null,
+      "head": "2d1b4d5075715cdccbcad8e88d968d099287091a",
+      "commits": [
+        {
+          "sha": "567a4bb21548d80ddbb4ffbdb4fd3c68bca97893",
+          "url": "https://github.com/airos-works/mesa/commit/567a4bb21548d80ddbb4ffbdb4fd3c68bca97893",
+          "date": "2026-12-02T19:17:08Z",
+          "subject": "hgl: depend on the generated format header (parallel build race)"
+        },
+        {
+          "sha": "4b52fcd101495def508e95390e29c15a5e33a162",
+          "url": "https://github.com/airos-works/mesa/commit/4b52fcd101495def508e95390e29c15a5e33a162",
+          "date": "2026-12-02T19:17:08Z",
+          "subject": "util: find the Haiku program name from the application image"
+        },
+        {
+          "sha": "74a9121b201627e7713fdc8d95cf967dec961a87",
+          "url": "https://github.com/airos-works/mesa/commit/74a9121b201627e7713fdc8d95cf967dec961a87",
+          "date": "2026-12-02T19:17:22Z",
+          "subject": "asahi (Haiku): the asahi Gallium driver on the apple_agx kernel driver"
+        },
+        {
+          "sha": "f8ce760e262160727194c547fe4f43607aaf1b76",
+          "url": "https://github.com/airos-works/mesa/commit/f8ce760e262160727194c547fe4f43607aaf1b76",
+          "date": "2026-12-02T19:17:22Z",
+          "subject": "egl_haiku: probe the device's version first, present without the per-frame memset"
+        },
+        {
+          "sha": "523b7d85707558ab3b318c2fee08f0ba06268253",
+          "url": "https://github.com/airos-works/mesa/commit/523b7d85707558ab3b318c2fee08f0ba06268253",
+          "date": "2026-12-02T19:17:23Z",
+          "subject": "egl: the asahi vendor offers a display only where the M1's device answers"
+        },
+        {
+          "sha": "d2a40da0eb4a5a31c6e9fd03f42b10321d236a06",
+          "url": "https://github.com/airos-works/mesa/commit/d2a40da0eb4a5a31c6e9fd03f42b10321d236a06",
+          "date": "2026-12-02T19:17:23Z",
+          "subject": "asahi, EGL Haiku: present into the screen, shader disk cache"
+        },
+        {
+          "sha": "6b69e5270e280adf74bfc4b12eb9223efa2f66b0",
+          "url": "https://github.com/airos-works/mesa/commit/6b69e5270e280adf74bfc4b12eb9223efa2f66b0",
+          "date": "2026-12-02T19:17:23Z",
+          "subject": "asahi: inter-context waits without sync files (Summit's WebGL)"
+        },
+        {
+          "sha": "2d1b4d5075715cdccbcad8e88d968d099287091a",
+          "url": "https://github.com/airos-works/mesa/commit/2d1b4d5075715cdccbcad8e88d968d099287091a",
+          "date": "2026-12-02T19:17:33Z",
+          "subject": "include: apple_agx_haiku.h, the apple_agx driver's interface (ABI 2)"
+        }
+      ],
+      "url": "https://github.com/airos-works/mesa/tree/airos-25.3.6-asahi"
+    },
+    {
       "name": "mesa-x86_64",
       "repo": "airos-works/mesa",
       "branch": "airos-25.3.6-x86_64",
@@ -48009,9 +49613,9 @@
       "base": "faa23f21fc677af5792825dc30cb1ccef4bf33a6",
       "group": "Libraries & firmware",
       "description": "arm64 images: libGL, libEGL, libGLESv2, libOpenGL, libGLdispatch and the Haiku GL kit",
-      "pinned": "64126357985783ee233a4eb035d37a8178635cce",
+      "pinned": "b202d11502d1b61ee73ca533513b39fafffd501f",
       "upstream": "https://github.com/NVIDIA/libglvnd.git",
-      "head": "64126357985783ee233a4eb035d37a8178635cce",
+      "head": "b202d11502d1b61ee73ca533513b39fafffd501f",
       "commits": [
         {
           "sha": "11239795992d0105cdd545911c48346a36f9eb0e",
@@ -48060,6 +49664,18 @@
           "url": "https://github.com/airos-works/libglvnd/commit/64126357985783ee233a4eb035d37a8178635cce",
           "date": "2026-12-01T22:37:41Z",
           "subject": "Haiku: GLView renders at the frame buffer's density on request (BGL_DEVICE_PIXELS)"
+        },
+        {
+          "sha": "d5f7bd2b6ea0b2b81a015ee42ec520f4c6a4a714",
+          "url": "https://github.com/airos-works/libglvnd/commit/d5f7bd2b6ea0b2b81a015ee42ec520f4c6a4a714",
+          "date": "2026-12-02T17:43:03Z",
+          "subject": "Haiku: GLView presents into a B_RGB30 frame buffer when the EGL driver accepts it"
+        },
+        {
+          "sha": "b202d11502d1b61ee73ca533513b39fafffd501f",
+          "url": "https://github.com/airos-works/libglvnd/commit/b202d11502d1b61ee73ca533513b39fafffd501f",
+          "date": "2026-12-02T19:11:59Z",
+          "subject": "Merge apple-m1-rgb30: GLView presents into a B_RGB30 frame buffer when the driver accepts it (M1 iMac)"
         }
       ],
       "url": "https://github.com/airos-works/libglvnd/tree/airos-1.7.0"
@@ -50553,43 +52169,43 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-02T02:26:05Z",
+      "published": "2026-12-03T05:31:31Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261202.0059-1-arm64.hpkg",
-          "size": 17402746,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261202.0059-1-arm64.hpkg",
-          "digest": "sha256:03fcded0ed8f7f718b4a55513e9c74fb26ccb90d0060240c315f65c2746079f2"
+          "name": "summit-0.1.0.git20261203.0459-1-arm64.hpkg",
+          "size": 18923944,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261203.0459-1-arm64.hpkg",
+          "digest": "sha256:2e4fbec7cd2019bfa5a641f86c127785fc406b28048d82eb71b2d77b78ba56f0"
         },
         {
-          "name": "summit-0.1.0.git20261202.0059-1-x86_64.hpkg",
-          "size": 17632350,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261202.0059-1-x86_64.hpkg",
-          "digest": "sha256:0997bf11ba9e23fca0a0fc4fe853241b079f23b5d680d3437c09caa93a55c690"
+          "name": "summit-0.1.0.git20261203.0459-1-x86_64.hpkg",
+          "size": 19205343,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261203.0459-1-x86_64.hpkg",
+          "digest": "sha256:ce5f0374cf6b8721cbf701c37fc53c691eebcaff86fdb06b4254829dc27e8018"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261202.0059-1-arm64.hpkg",
-          "size": 99333055,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261202.0059-1-arm64.hpkg",
-          "digest": "sha256:96c5c8af2023ef4b4aacc0ed68699af450dd12e25c8474a2c83359793e66d7b3"
+          "name": "summit_webkit-1.10.1.git20261203.0459-1-arm64.hpkg",
+          "size": 99407652,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261203.0459-1-arm64.hpkg",
+          "digest": "sha256:667c044081af682e434fe2fc1fb524db15b24a8bbd2ce9702e9487a7b54dbfe5"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261202.0059-1-x86_64.hpkg",
-          "size": 99932544,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261202.0059-1-x86_64.hpkg",
-          "digest": "sha256:de14ce9e9c692b380ef438396d5a9785d0fd569da8a2b0c02e84b2b614ff4286"
+          "name": "summit_webkit-1.10.1.git20261203.0459-1-x86_64.hpkg",
+          "size": 100040851,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261203.0459-1-x86_64.hpkg",
+          "digest": "sha256:97fb9f578e085d83090718ac777333e12cf664c130dad5534e60e30734575545"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261202.0059-1-arm64.hpkg",
-          "size": 825239,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261202.0059-1-arm64.hpkg",
-          "digest": "sha256:4966cf9bbe9f548c6e1d5689e6fb3630c83342fb8afb79f89dc600b4ad125df8"
+          "name": "summit_webkitlegacy-1.10.1.git20261203.0459-1-arm64.hpkg",
+          "size": 825248,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261203.0459-1-arm64.hpkg",
+          "digest": "sha256:cae78980b4b42bef4ae991dc466fce0de69af55735140017aff104434a6fc3a0"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261202.0059-1-x86_64.hpkg",
-          "size": 877073,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261202.0059-1-x86_64.hpkg",
-          "digest": "sha256:75a2356089851c7604e27125977409c7db4e1d4ab1b7ac3bfbc316b427de084c"
+          "name": "summit_webkitlegacy-1.10.1.git20261203.0459-1-x86_64.hpkg",
+          "size": 877084,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261203.0459-1-x86_64.hpkg",
+          "digest": "sha256:134882a26e211e53d0acf3fceaedcc56edfdbde122c8d7409b47969504261f5a"
         }
       ]
     },
@@ -50598,19 +52214,19 @@
       "repo": "airShot",
       "description": "Capture a screen, window or region. Add arrows, labels and markup, then save or copy.",
       "release": "https://github.com/airos-works/airShot/releases/tag/latest",
-      "published": "2026-11-05T04:56:57Z",
+      "published": "2026-12-03T06:04:47Z",
       "assets": [
         {
-          "name": "airshot-0.1.0.beta-10-arm64.hpkg",
-          "size": 167861,
-          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-10-arm64.hpkg",
-          "digest": "sha256:d97d2b85ee740f229f9e8e56db1e59753ba2f48536d5eaee0b67f0e11a9d30ad"
+          "name": "airshot-0.1.0.beta-11-arm64.hpkg",
+          "size": 488179,
+          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-11-arm64.hpkg",
+          "digest": "sha256:266e2af732bd45f2f21f10cf4988d2c6062ab81b5b08c34166d71e42432ec26f"
         },
         {
-          "name": "airshot-0.1.0.beta-10-x86_64.hpkg",
-          "size": 176528,
-          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-10-x86_64.hpkg",
-          "digest": "sha256:0928f4002a1d6207f333fb246f6d87611c746725c2c04a6062ee2b7c15521559"
+          "name": "airshot-0.1.0.beta-11-x86_64.hpkg",
+          "size": 510590,
+          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-11-x86_64.hpkg",
+          "digest": "sha256:f456bfd08fad49886e0ab81bee73a348a3da2cd0379f4fce873de241e3092773"
         }
       ]
     },
@@ -50705,13 +52321,13 @@
       "description": "Run Android apps in their own desktop windows: a full LineageOS Android, installed from .apk files and app bundles, with GPU acceleration.",
       "note": "Included in x86-64 airOS system images. Needs a processor with hardware virtualization (Intel VT-x or AMD-V). The first start downloads Android (about 800 MB). Apps must include x86-64 code: ARM-only apps are refused.",
       "release": "https://github.com/airos-works/airDroid/releases/tag/latest",
-      "published": "2026-11-24T23:52:07Z",
+      "published": "2026-12-03T05:13:12Z",
       "assets": [
         {
-          "name": "airdroid-0.1.0-202-x86_64.hpkg",
-          "size": 22021041,
-          "browser_download_url": "https://github.com/airos-works/airDroid/releases/download/latest/airdroid-0.1.0-202-x86_64.hpkg",
-          "digest": "sha256:da8aa714b46c1e91cdb769a88855217a6d63643da96e43ff0611adacdd9f00e1"
+          "name": "airdroid-0.1.0-204-x86_64.hpkg",
+          "size": 22081790,
+          "browser_download_url": "https://github.com/airos-works/airDroid/releases/download/latest/airdroid-0.1.0-204-x86_64.hpkg",
+          "digest": "sha256:4e8800c7aa5f5122a6d19e53da5fb1b6bb54933ca03b589bdaaf852a8dee157f"
         }
       ]
     },
@@ -50764,19 +52380,19 @@
       "description": "An unofficial native port of Proton\u2019s VPN app: WireGuard or OpenVPN, Secure Core, NetShield, kill switch and port forwarding.",
       "note": "Alpha community port, not supported by Proton AG. Requires a Proton account.",
       "release": "https://github.com/airos-works/proton-vpn-airos-app/releases/tag/latest",
-      "published": "2026-11-03T20:54:31Z",
+      "published": "2026-12-03T06:06:48Z",
       "assets": [
         {
-          "name": "proton_vpn-0.1.0.alpha-4-arm64.hpkg",
-          "size": 4501938,
-          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-4-arm64.hpkg",
-          "digest": "sha256:037c1c2cb277d9443ce6b6f59d890dde54186509dd97097d26a0d19c3e18dc21"
+          "name": "proton_vpn-0.1.0.alpha-6-arm64.hpkg",
+          "size": 4601324,
+          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-6-arm64.hpkg",
+          "digest": "sha256:2f5cf88815ae11cefac09220afa93bdddfddcd32d699e1eae7744f5bb57b8fa9"
         },
         {
-          "name": "proton_vpn-0.1.0.alpha-4-x86_64.hpkg",
-          "size": 2136680,
-          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-4-x86_64.hpkg",
-          "digest": "sha256:91f5e254fe5f88c6470693c60d5660193c47ee8a0a33af52248c990411bc5451"
+          "name": "proton_vpn-0.1.0.alpha-6-x86_64.hpkg",
+          "size": 2246009,
+          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-6-x86_64.hpkg",
+          "digest": "sha256:ab5cbb2cae554552a5411985a54f58eda6c9d0bc5293aa902d609c59ad344fea"
         }
       ]
     },
@@ -50859,19 +52475,19 @@
       "description": "Create PPTX presentations with slides, notes, transitions and a native fullscreen slide show.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/deckcraft/releases/tag/latest",
-      "published": "2026-11-07T03:57:03Z",
+      "published": "2026-12-03T06:10:17Z",
       "assets": [
         {
-          "name": "deckcraft-0.15.0.airos1-2-arm64.hpkg",
-          "size": 23003666,
-          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-2-arm64.hpkg",
-          "digest": "sha256:d9c7369a0264a66c004c0e9a8c6c1eedd3232d43eac84cb3efbf6769cfd28e22"
+          "name": "deckcraft-0.15.0.airos1-4-arm64.hpkg",
+          "size": 23112102,
+          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-4-arm64.hpkg",
+          "digest": "sha256:753b110ec85b4b0e0597dba918e404c3a1233c3f867ea6d421a7b91532633e62"
         },
         {
-          "name": "deckcraft-0.15.0.airos1-2-x86_64.hpkg",
-          "size": 24450727,
-          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-2-x86_64.hpkg",
-          "digest": "sha256:859a9dc705168ba6993822b772f96db788ddfe8b26c7fe4946d6ac9cbdd25541"
+          "name": "deckcraft-0.15.0.airos1-4-x86_64.hpkg",
+          "size": 24535867,
+          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-4-x86_64.hpkg",
+          "digest": "sha256:dbc996c91588fd176d7cb961920f295c24e77e43b942e8780f8461beadaddf6b"
         }
       ]
     },
@@ -50925,19 +52541,19 @@
       "description": "Organize a photo library and develop RAW files non-destructively, with presets, masks and history; hands photos to PhotoCraft.",
       "note": "Early port using Vulkan compute on a hardware driver, falling back to the CPU. AI models are not bundled. Also included in airOS system images.",
       "release": "https://github.com/airos-works/lightcraft/releases/tag/latest",
-      "published": "2026-11-04T02:48:58Z",
+      "published": "2026-12-03T06:33:07Z",
       "assets": [
         {
-          "name": "lightcraft-0.18.0.airos1-1-arm64.hpkg",
-          "size": 56967497,
-          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-1-arm64.hpkg",
-          "digest": "sha256:4ef1d5514463ae5843a8bb625f053639e07587f1f9f4c8b92e7e08229e3eb7b8"
+          "name": "lightcraft-0.18.0.airos1-5-arm64.hpkg",
+          "size": 56955652,
+          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-5-arm64.hpkg",
+          "digest": "sha256:0c1de7b93718ee729ec42ffd997b16fc20dde157e348e911b601c026eb0257f1"
         },
         {
-          "name": "lightcraft-0.18.0.airos1-1-x86_64.hpkg",
-          "size": 58913066,
-          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-1-x86_64.hpkg",
-          "digest": "sha256:53781de0869c79bbbd2c0bdd18ce4ffacccc607aa2ccca4940bdf181e03cb8ea"
+          "name": "lightcraft-0.18.0.airos1-5-x86_64.hpkg",
+          "size": 59037977,
+          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-5-x86_64.hpkg",
+          "digest": "sha256:ab861b0348350886872837fd169b08da4adc593df049cdb545936a8298612883"
         }
       ]
     },
@@ -50997,101 +52613,101 @@
   "images": [
     {
       "target": "x86_64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261201010406-88e21c58a4",
-      "published": "2026-12-01T01:13:06Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261203051032-e9f04cee30",
+      "published": "2026-12-03T05:20:37Z",
       "assets": [
         {
           "name": "airos-x86_64.iso.xz",
-          "size": 2121916264,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261201010406-88e21c58a4/airos-x86_64.iso.xz",
-          "digest": "sha256:3a7c65f00067b91235cbbddfad6d0f6237fdbda4c004be5aa74484b8cfcc3ab9"
+          "size": 2135063320,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261203051032-e9f04cee30/airos-x86_64.iso.xz",
+          "digest": "sha256:b80c75f6a930712b7cd7c0c61d97111f71bc1168631c43d6768c38283a98455b"
         },
         {
           "name": "airos-x86_64.iso.xz.sha256",
           "size": 86,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261201010406-88e21c58a4/airos-x86_64.iso.xz.sha256",
-          "digest": "sha256:d8ee147fd46a81bb80a03b8be0a8291437764b0d841ece056a1bdca85ff27553"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261203051032-e9f04cee30/airos-x86_64.iso.xz.sha256",
+          "digest": "sha256:8194194d9417e4ff4c842c03868f3280fe9e6a996313dc5dce1240dd096c2041"
         },
         {
           "name": "manifest.json",
-          "size": 21418,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261201010406-88e21c58a4/manifest.json",
-          "digest": "sha256:9de1f6ff1dcd9a446727eaa47a590540749aed3037d04ccb83b27e6aefd49731"
+          "size": 21538,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261203051032-e9f04cee30/manifest.json",
+          "digest": "sha256:3eb78eb2d2e77e305980d0efaca720d8101ca73a2d5cbd66ceb4b86a44a5b4c6"
         }
       ]
     },
     {
       "target": "arm64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261130221518-88e21c58a4",
-      "published": "2026-11-30T22:21:11Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261203060341-e9f04cee30",
+      "published": "2026-12-03T06:14:24Z",
       "assets": [
         {
           "name": "airos-arm64.iso.xz",
-          "size": 1550800504,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261130221518-88e21c58a4/airos-arm64.iso.xz",
-          "digest": "sha256:bf82c07cffa2e1b77db9203998cbdf41adfca19e555177ddc333b209d623edab"
+          "size": 1555176112,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261203060341-e9f04cee30/airos-arm64.iso.xz",
+          "digest": "sha256:efaf43088d5c67bffdc1c3da2c525012d8e7e5fa8b6c4038df93487b3e1a8be9"
         },
         {
           "name": "airos-arm64.iso.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261130221518-88e21c58a4/airos-arm64.iso.xz.sha256",
-          "digest": "sha256:d191421428ff98666e38af81f93ea4985fc843cc13fb2700b2c4475c9ea0259c"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261203060341-e9f04cee30/airos-arm64.iso.xz.sha256",
+          "digest": "sha256:0bca408c47af52fdcc83f927da7612f7ec494f0b202b9de90a0cf1839c0ffd02"
         },
         {
           "name": "manifest.json",
           "size": 21150,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261130221518-88e21c58a4/manifest.json",
-          "digest": "sha256:092668b035ff56515ae6cb08c8e75da047b689ba213b65e377a130e1bb53fe0b"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261203060341-e9f04cee30/manifest.json",
+          "digest": "sha256:a9ceebf6a5db34ba0e8595c22ab049ec9b7f351b432523ce6a7b8136dd2cde72"
         }
       ]
     },
     {
       "target": "rpi4",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261201005416-88e21c58a4",
-      "published": "2026-12-01T00:57:07Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261203062452-e9f04cee30",
+      "published": "2026-12-03T06:28:31Z",
       "assets": [
         {
           "name": "airos-rpi4.img.xz",
-          "size": 1542102800,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261201005416-88e21c58a4/airos-rpi4.img.xz",
-          "digest": "sha256:e3bfcd2f18fb047fb769de20fcade9cb67eb785524046ad3d019cab4bfe27816"
+          "size": 1546972236,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261203062452-e9f04cee30/airos-rpi4.img.xz",
+          "digest": "sha256:f0cdbacb48372e17688bcea09cc63944e80dc2632942aceb25db75a5c50238fd"
         },
         {
           "name": "airos-rpi4.img.xz.sha256",
           "size": 84,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261201005416-88e21c58a4/airos-rpi4.img.xz.sha256",
-          "digest": "sha256:3b348d43e0f2bcf3684d51920cb1c4485f7206d066639b44b6e6f0684e14c4fb"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261203062452-e9f04cee30/airos-rpi4.img.xz.sha256",
+          "digest": "sha256:2a3e7656ca8b22b5c0bdd7e0b2e88deb9ddd952da270464f3572bb05e02b08c8"
         },
         {
           "name": "manifest.json",
           "size": 19000,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261201005416-88e21c58a4/manifest.json",
-          "digest": "sha256:ece08b5f37a9f52e8f6fd82fb6e3acb5c7700c2c146bb7eeacb3de76c37dd7ac"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261203062452-e9f04cee30/manifest.json",
+          "digest": "sha256:060a74b1661a176808b3d039b7734770f828bd0438517c4dda236fe91de3acab"
         }
       ]
     },
     {
       "target": "cubie",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261201011723-88e21c58a4",
-      "published": "2026-12-01T01:22:55Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261203054847-e9f04cee30",
+      "published": "2026-12-03T05:57:56Z",
       "assets": [
         {
           "name": "airos-cubie.img.xz",
-          "size": 1540612580,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261201011723-88e21c58a4/airos-cubie.img.xz",
-          "digest": "sha256:d21a0d78819b68e85267e44ee4b3386450ab658d3debb153208d2c3ecd9d17b9"
+          "size": 1544860464,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261203054847-e9f04cee30/airos-cubie.img.xz",
+          "digest": "sha256:166316cee96d08f0de5ef857b4dffbde16e5bb487aaeb49cde62a6d3210d847b"
         },
         {
           "name": "airos-cubie.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261201011723-88e21c58a4/airos-cubie.img.xz.sha256",
-          "digest": "sha256:7cc03519bb19636e0311bede9149bf48975ec91538dcb1a93bb18fa4d470b401"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261203054847-e9f04cee30/airos-cubie.img.xz.sha256",
+          "digest": "sha256:7b9bb090c083aec3e3ff3a1648dcbfb4213140a7004daf505230a8df5dfccbcf"
         },
         {
           "name": "manifest.json",
           "size": 22573,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261201011723-88e21c58a4/manifest.json",
-          "digest": "sha256:28ad4475b67f3040399d11474378cd93208a77169eaaedbf48ca416d65e8dace"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261203054847-e9f04cee30/manifest.json",
+          "digest": "sha256:04852a5b0f7db4498922a1cfa20fbe64f0924d6f5ad758bb442bd9f657ae2e4b"
         }
       ]
     }
