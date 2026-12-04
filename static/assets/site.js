@@ -172,7 +172,13 @@ if (imageCards.length || imageLinks.length) {
       const meta = document.createElement('p'); meta.className='meta';
       meta.textContent = `${(image.size/1048576).toFixed(1)} MB compressed · ${release.published_at.slice(0,10)}`;
       const extras = document.createElement('div'); extras.className='asset-extras';
-      extras.append(anchor(urls[1], 'SHA-256'), anchor(urls[2], 'Build manifest'), anchor(urls[3], 'Release notes ↗'));
+      extras.append(anchor(urls[1], 'SHA-256'), anchor(urls[2], 'Build manifest'));
+      // The Apple Silicon release also has its EFI loader.
+      const loader = assets.find(a => a.name === `airos-${target}-loader.efi`);
+      const loaderSum = loader && assets.find(a => a.name === loader.name+'.sha256');
+      if (loader && new URL(loader.browser_download_url).origin === 'https://github.com') extras.append(anchor(loader.browser_download_url, 'EFI loader'));
+      if (loaderSum && new URL(loaderSum.browser_download_url).origin === 'https://github.com') extras.append(anchor(loaderSum.browser_download_url, 'Loader SHA-256'));
+      extras.append(anchor(urls[3], 'Release notes ↗'));
       card.querySelector('.image-download').replaceChildren(button,meta,extras);
     }
   })().catch(() => {});

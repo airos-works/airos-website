@@ -372,7 +372,7 @@
     "status": "Tested on hardware",
     "summary": "air/OS on Apple silicon: the M1 iMac starts it from its own partition on the internal SSD, beside macOS, with the GPU, hardware video decoding, Wi-Fi, Bluetooth, the camera and sleep. Experimental.",
     "features": [
-      "Starts from its own partition on the internal SSD, through the boot loaders the Asahi installer puts on the Mac and an entry in Fedora Asahi Remix’s boot menu; macOS and Fedora stay as they are",
+      "Starts from its own partition on the internal SSD, through the boot loaders the Asahi installer puts on the Mac; air/OS writes only inside that partition, and macOS and the other systems stay as they are",
       "All eight cores, with the processor’s speed following the load (up to about 3 GHz) and idle cores powered down",
       "The built-in 4.5K panel at 200 %, 10 bits per colour, with brightness from the Screen preferences and the keyboard’s brightness keys",
       "The M1’s GPU through Mesa’s Asahi drivers: OpenGL 4.6, OpenGL ES 3.2 and Vulkan 1.4; Summit composites and runs WebGL on it",
@@ -382,39 +382,46 @@
       "The headphone jack, the three built-in microphones and the built-in 1080p camera",
       "Sleep, waking with the power button or a USB keyboard (about 3 W asleep), restart, shut down and the power button"
     ],
-    "limits": "This is one iMac21,2 (two ports, 16 GB), checked in the first days of December 2026 with an image built in the lab: there is no published Apple Silicon image yet. The built-in speakers are switched off on purpose, because driving them without a model of how hot their coils get can damage them. Not tried yet: Ethernet, Thunderbolt devices and displays, external displays and the 4-port model’s extra USB-C ports. The display runs at the one resolution the Mac set up.",
+    "limits": "This is one iMac21,2 (two ports, 16 GB), checked in the first days of December 2026, last with the product image installed from Fedora Asahi Remix. The built-in speakers are never used, because driving them without a model of how hot their coils get can damage them. Not working yet: external displays and Thunderbolt devices. Ethernet starts but has not had a cable plugged in. The display runs at the one resolution the Mac set up. Installing from macOS alone, with the Asahi installer’s UEFI environment, has not been done on a Mac yet.",
     "source_path": "docs/install/#apple-silicon",
     "source_label": "Install on an Apple Silicon Mac, and what to expect",
     "links": [
+      {
+        "label": "Which Macs, and what works on each",
+        "path": "docs/apple-silicon/MACHINES.md"
+      },
       {
         "label": "What works, part by part, with the evidence",
         "path": "docs/apple-silicon/STATUS.md"
       },
       {
-        "label": "How the Mac starts air/OS",
-        "path": "docs/apple-silicon/BOOT.md"
-      },
-      {
-        "label": "About the port",
-        "path": "docs/apple-silicon/README.md"
+        "label": "Installing, step by step",
+        "path": "docs/apple-silicon/INSTALL.md"
       }
     ],
     "download": "apple"
   },
   {
     "id": "m1-macs",
-    "name": "Mac mini, MacBook Air and MacBook Pro (M1, 2020)",
+    "name": "Mac mini, MacBook Air and MacBook Pro (M1, 2020), iMac (M1, four ports)",
     "chip": "ARM64 · Apple M1",
     "status": "Not tested yet",
-    "summary": "The same M1 chip as the tested iMac, so air/OS should start on them the same way. Nobody has run it on one yet.",
+    "summary": "The same M1 chip as the tested iMac. air/OS’s drivers read each Mac’s hardware description, so these are expected to work, with the gaps below. Nobody has run air/OS on one yet.",
     "features_title": "What to expect (untested)",
     "features": [
-      "The same processor, GPU, video decoder, SSD controller and USB-C ports as the M1 iMac, and Wi-Fi and Bluetooth from the same Broadcom family",
-      "Installation as on the iMac, from Fedora Asahi Remix into a partition of the internal SSD"
+      "The same processor, GPU, video decoder, SSD controller and Thunderbolt ports as the M1 iMac, and Wi-Fi and Bluetooth from the same Broadcom chip",
+      "The headphone jack, sleep and CPU frequency scaling, as on the iMac",
+      "Installation as on the iMac, into a partition of the internal SSD beside macOS"
     ],
-    "limits": "Untested on every one of these Macs. On the MacBook Air and 13-inch MacBook Pro the built-in keyboard and trackpad don’t work yet (use USB ones), air/OS doesn’t show the battery’s charge, and the Touch Bar stays dark. The Mac mini’s HDMI port, USB-A ports and Ethernet haven’t been tried. Macs with the M1 Pro, M1 Max, M1 Ultra, M2 or a later chip aren’t supported.",
+    "limits": "Untested on every one of these Macs. MacBook Air and 13-inch MacBook Pro: the built-in keyboard and trackpad, battery gauge, lid and keyboard backlight don’t work yet (use a USB keyboard and mouse), the Touch Bar stays dark, and the 720p camera’s colours are uncalibrated. Mac mini: the USB-A ports don’t work yet, and the HDMI display must be on when the Mac starts. Four-port iMac: the two USB-C ports without Thunderbolt don’t work yet. Macs with the M1 Pro, M1 Max, M1 Ultra, M2 or a later chip aren’t supported: air/OS’s loader says so on the screen and returns to the firmware after 30 seconds.",
     "source_path": "docs/install/#apple-check",
     "source_label": "What to expect on each M1 Mac",
-    "download": "apple"
+    "download": "apple",
+    "links": [
+      {
+        "label": "Which Macs, and what works on each",
+        "path": "docs/apple-silicon/MACHINES.md"
+      }
+    ]
   }
 ]
