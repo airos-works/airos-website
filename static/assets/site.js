@@ -138,13 +138,15 @@ if (imageCards.length || imageLinks.length) {
       releases.push(...batch);
       if (batch.length < 100) break;
     }
-    // SD card boards get .img.xz images; UEFI targets get .iso.xz.
+    // Each target's image is airos-<target>.img.xz (SD cards, partitions) or
+    // airos-<target>.iso.xz (UEFI USB sticks): take whichever the release has.
     const latest = target => {
       const release = releases.filter(r => !r.draft && r.tag_name.startsWith(`image-${target}-`))
         .sort((a,b) => b.published_at.localeCompare(a.published_at))[0];
       if (!release) return null;
-      const filename = ['rpi4', 'cubie'].includes(target) ? `airos-${target}.img.xz` : `airos-${target}.iso.xz`;
-      return {release, filename, assets: release.assets.filter(a => a.state === 'uploaded')};
+      const assets = release.assets.filter(a => a.state === 'uploaded');
+      const image = assets.find(a => a.name === `airos-${target}.img.xz` || a.name === `airos-${target}.iso.xz`);
+      return {release, filename: image ? image.name : null, assets};
     };
     for (const link of imageLinks) {
       const found = latest(link.dataset.imageLink);

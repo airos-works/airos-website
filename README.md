@@ -82,7 +82,7 @@ both from the repository's actual Pages configuration.
   QEMU's own qemu-vdagent; UTM's channels are its defaults, read from its source.
 - Installation (`docs/install/`, under Documentation in the header menu): a platform selector
   (the apps page's tabs) with a guide for each: x86-64 PC, ARM64 with UEFI (ROCK 5 ITX,
-  Dragon Q8B), Raspberry Pi 4 and 5, Cubie A7S and Intel Mac. Each covers the download (direct
+  Dragon Q8B), Raspberry Pi 4 and 5, Cubie A7S, Intel Mac and Apple Silicon Mac. Each covers the download (direct
   links from the image snapshot), writing the USB stick or SD card, starting from it and
   installing: the Installer's whole-disk UEFI install, a partition install beside another
   system (DriveSetup, then Tools → Install EFI loader), or First-Boot Setup on the SD images.
@@ -95,6 +95,21 @@ both from the repository's actual Pages configuration.
   other Intel Macs from 2011 on is inferred from the drivers' coverage (broadcomfmac's PCI IDs,
   nvme_disk's class probe, i915_drm from Gen 9, amdgpu_drm from Tonga, nouveau_drm before
   Maxwell, bge, ixgbe) and says so; correct a row when another Mac is tried.
+  The Apple Silicon guide (`apple_silicon()` in `scripts/docs.py`, added 4 December 2026)
+  comes from airos-works/haiku's `docs/apple-silicon/` (README, STATUS, BOOT, LAB) and the
+  lab's M1 iMac (iMac21,2): Fedora Asahi Remix from the Asahi installer, a partition made in
+  the free space with sgdisk, the image written into it with dd, and a GRUB entry in
+  `/etc/grub.d/40_custom` that chainloads `/EFI/airos/haiku_loader.efi` from Fedora's EFI
+  partition. Steps are marked as verified on that iMac; other M1 Macs are marked untested.
+  The page says plainly that air/OS is not affiliated with Asahi Linux and that questions
+  about air/OS come to us. There is no Apple Silicon image yet: the guide says a download is
+  coming. When CI publishes `image-apple-*` releases, adding `'apple'` to the target list in
+  `scripts/sync.py` is the only change needed: `build.py` already has the downloads card's
+  title and the hardware button's label for it, the hardware page's two M1 entries already
+  name `"download": "apple"` (no button until the snapshot has the target), `site.js` takes
+  `airos-<target>.img.xz` or `.iso.xz`, and the guide's download step switches from the
+  notice to the download card by itself. When the haiku repository's
+  `docs/apple-silicon/INSTALL.md` lands, reconcile the steps with it.
 - Downloads: actual public `.hpkg` release assets, plus immutable OS images.
 - Package repositories (`repo/<arch>/`): HaikuPorts has no arm64 repository, so the site
   serves one at `repo/arm64/` (`repo`, `repo.info`, `repo.sha256`, `packages/*.hpkg`): the
