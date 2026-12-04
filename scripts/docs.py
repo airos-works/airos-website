@@ -717,7 +717,7 @@ mouse.vusb.useBasicMouse = "FALSE"
 # ---------------------------------------------------------------- installation
 
 def installation(s):
-    """Installing air/OS, platform by platform: a selector of five guides.
+    """Installing air/OS, platform by platform: a selector of six guides.
 
     Sources, all in airos-works/haiku: the Installer (src/apps/installer and
     docs/airos/INSTALLER.md: whole-disk UEFI installs, partition installs,
@@ -728,7 +728,8 @@ def installation(s):
     image (tools/cubie-a7s/build-sd-image.sh). The EFI loader opens its menu
     on Space or Esc (platform/efi/console.cpp). The Intel Mac guide was
     tried on a 2017 iMac (iMac18,1) with the 21 November 2026 release; its
-    expectations for other Macs follow from the drivers' coverage."""
+    expectations for other Macs follow from the drivers' coverage. The Apple
+    Silicon guide is apple_silicon() below."""
     images = {im['target']: im for im in json.loads((s.root / 'data/github.json').read_text())['images']}
     downloads = s.url('downloads/#system')
     write = s.url('downloads/write/')
@@ -742,7 +743,7 @@ def installation(s):
         asset, im = image_name(target)
         if not asset:
             return f'<div class="install-download">{s.link(downloads, "Get the " + label + " from the downloads page →", "button primary")}</div>'
-        extras = ''.join(s.link(a['browser_download_url'], 'SHA-256' if a['name'].endswith('.sha256') else 'Build manifest')
+        extras = ''.join(s.link(a['browser_download_url'], 'Build manifest' if a['name'] == 'manifest.json' else 'Loader SHA-256' if a['name'].endswith('-loader.efi.sha256') else 'SHA-256')
                          for a in sorted(im['assets'], key=lambda a: a['name'] == 'manifest.json')
                          if a['name'].endswith('.sha256') or a['name'] == 'manifest.json')
         return (f'<div class="install-download">{s.link(asset["browser_download_url"], "Download the " + label + " ↓", "button primary")}'
@@ -802,7 +803,7 @@ sync"""
                '<li>A USB stick of 8 GB or more.</li>'
                '<li>A disk for air/OS of 32 GB or more: an NVMe or SATA drive, or an external USB disk. Installing onto a whole disk erases it.</li>'
                '<li>A wired keyboard and mouse, at least for the first start: Bluetooth ones work only once paired in air/OS.</li>'
-               f'<li>A look at the {s.link(s.url("hardware/"), "hardware notes")}. Graphics acceleration is for the tested AMD and NVIDIA cards; elsewhere the desktop uses the frame buffer the firmware set up.</li></ul>')
+               f'<li>A look at the {s.link(s.url("hardware/"), "hardware notes")}. Graphics acceleration is for the tested AMD and NVIDIA cards and Intel graphics from the 6th-generation Core (Skylake) on; elsewhere the desktop uses the frame buffer the firmware set up.</li></ul>')
     pc += step('pc-write', 2, 'Download the ISO and write the USB stick', download('x86_64', 'x86-64 ISO') + write_commands(x86, 'USB stick'))
     pc += step('pc-start', 3, 'Start from the stick', '<ol>'
                '<li>Open the firmware settings (usually <kbd>F2</kbd> or <kbd>Del</kbd> as the PC starts) and turn off <strong>Secure Boot</strong>: the air/OS loader isn’t signed. If the SATA mode is RAID or Intel RST, set it to <strong>AHCI</strong> so air/OS sees the drive (Windows on that drive may need its own preparation first).</li>'
@@ -824,7 +825,7 @@ sync"""
     # ---- ARM64 with UEFI
     arm = name('arm64', 'airos-arm64.iso.xz')
     a64 = '<div class="section-heading"><h2>An ARM64 machine with UEFI.</h2><span>ARM64 ISO · USB stick</span></div>'
-    a64 += '<p class="section-lead">The ARM64 ISO starts on ARM64 boards and computers with UEFI firmware. It is installed and tested on the Radxa ROCK 5 ITX and the Radxa Dragon Q8B. It doesn’t start the Raspberry Pi or the Cubie A7S, which have SD card images of their own.</p>'
+    a64 += '<p class="section-lead">The ARM64 ISO starts on ARM64 boards and computers with UEFI firmware. It is installed and tested on the Radxa ROCK 5 ITX and the Radxa Dragon Q8B. It doesn’t start the Raspberry Pi or the Cubie A7S, which have SD card images of their own, or a Mac with Apple silicon, which has its own guide.</p>'
     a64 += step('arm64-need', 1, 'What you need', '<ul class="checks">'
                 '<li>The board, with UEFI firmware (step 2).</li>'
                 '<li>A USB stick of 8 GB or more.</li>'
@@ -883,7 +884,7 @@ sync"""
     cubie += step('cubie-trouble', 5, 'If something goes wrong', '<ul class="checks">'
                   '<li><strong>Nothing on the screen.</strong> Check the copy and write the card again with <code>dd</code> or Rufus in DD mode: the boot chain sits in the first 16 MB of the card, and a tool that copies files instead of the raw image leaves it out.</li>'
                   '<li><strong>The system slows down under load.</strong> Check the cooling.</li>'
-                  f'<li>Bluetooth pairing and audio over Bluetooth aren’t verified yet; see the {s.link(s.url("hardware/#cubie"), "hardware notes")}.</li></ul>')
+                  f'<li><strong>A Bluetooth device that was paired before won’t connect</strong>, after the card was written again: the device still holds the old pairing. Put it into pairing mode (a speaker usually by holding its Bluetooth button) and pair it again in the Bluetooth preferences. Keyboards, mice and speakers have been paired on the Cubie; see the {s.link(s.url("hardware/#cubie"), "hardware notes")}.</li></ul>')
 
     # ---- Intel Mac
     # What was tested comes from the 2017 iMac (iMac18,1) in the lab, on the
@@ -939,7 +940,7 @@ sync"""
         ['<strong>The first Intel Macs (2006–2007)</strong>', '—',
          'Many have 32-bit EFI and can’t start the 64-bit loader.'],
         ['<strong>Macs with Apple silicon</strong> (M1 and later)', '—',
-         'Can’t start air/OS: run it in ' + s.link(s.url('docs/virtualization/#utm'), 'UTM') + ' instead.'],
+         'Not this guide: Macs with the M1 chip have their own, ' + s.link('#apple-silicon', 'Apple Silicon Mac') + '. On later chips, run air/OS in ' + s.link(s.url('docs/virtualization/#utm'), 'UTM') + '.'],
     ]) + '<p><strong>Which parts are in yours.</strong> <strong>Apple menu → About This Mac → More Info → System Report</strong> gives the model identifier and the graphics; note them for a report. In Terminal, <code>ioreg -l -p IODeviceTree | grep firmware-abi</code> should print <code>EFI64</code>, and <code>ioreg -r -n ARPT | grep device-id</code> names the Wi-Fi chip on most Intel Macs: <code>&lt;ba430000&gt;</code> is the tested BCM43602; <code>&lt;a3430000&gt;</code> (BCM4350) and <code>&lt;ec430000&gt;</code> (BCM4356) are in the driver but untried; others, such as <code>&lt;a0430000&gt;</code> (BCM4360) and <code>&lt;31430000&gt;</code> (BCM4331), aren’t supported.</p>'
        '<p><strong>Graphics without a driver</strong> still work: air/OS shows the desktop on the frame buffer the firmware set up, at the screen’s resolution, without acceleration. On a 15-inch MacBook Pro with two GPUs, the built-in screen stays on the GPU the firmware chose, and air/OS doesn’t switch between them.</p>')
     mac += step('mac-need', 2, 'What you need', '<ul class="checks">'
@@ -976,12 +977,15 @@ sync"""
                 '<li><strong>No network.</strong> Use Ethernet, unless the Mac’s Wi-Fi chip is one that works (step 1).</li>'
                 '<li><strong>Whatever happens, please tell us.</strong> ' + s.link(s.url('report/'), 'Report an issue') + ' with the model identifier, the graphics, how far it got and, if it reached the desktop, <code>/var/log/syslog</code>.</li></ul>')
 
+    apple = apple_silicon(s, image_name, download, step)
+
     platforms = [
         ('pc', 'x86-64 PC', 'Intel and AMD desktops and laptops, UEFI or BIOS.', pc),
         ('arm64', 'ARM64 with UEFI', 'Radxa ROCK 5 ITX, Dragon Q8B and other UEFI machines.', a64),
         ('raspberry-pi', 'Raspberry Pi', 'Pi 4 and Pi 5, from one SD card.', pi),
         ('cubie-a7s', 'Cubie A7S', 'Radxa’s Allwinner A733 board, from an SD card.', cubie),
         ('intel-mac', 'Intel Mac', 'iMac, Mac mini, MacBook and Mac Pro with an Intel processor. Tested on a 2017 iMac.', mac),
+        ('apple-silicon', 'Apple Silicon Mac', 'Macs with the M1 chip, next to macOS. Experimental; tested on a 2021 iMac.', apple),
     ]
     # Without JavaScript these are jump links and every guide is shown; site.js
     # turns them into tabs, as on the apps page.
@@ -989,11 +993,199 @@ sync"""
     tabs += ''.join(f'<a href="#{id}" data-tab="{id}"><strong>{label}</strong><span>{summary}</span></a>' for id, label, summary, _ in platforms)
     tabs += '</nav>'
     panels = ''.join(f'<section id="{id}" class="tab-panel install-panel">{body}</section>' for id, _, _, body in platforms)
-    lead = 'Choose the computer you’re installing on. Each guide goes from the download to a system that starts on its own: writing the USB stick or SD card, starting from it, and installing.'
+    lead = 'Choose the computer you’re installing on. Each guide goes from the download to a system that starts on its own: writing the USB stick or SD card (or, on an Apple Silicon Mac, a partition), starting from it, and installing.'
     html = s.intro('Documentation · Installation', 'Install air/OS.', lead, wide=True)
-    html += '<aside class="note"><strong>Before you start.</strong> air/OS is a development build: back up anything on the disk you install onto. Every image can be tried live before installing, and you can also run air/OS in a ' + s.link(s.url('docs/virtualization/'), 'virtual machine') + ' without touching a disk.</aside>'
+    html += '<aside class="note"><strong>Before you start.</strong> air/OS is a development build: back up anything on the disk you install onto. Every image but the Apple Silicon one can be tried live before installing, and you can also run air/OS in a ' + s.link(s.url('docs/virtualization/'), 'virtual machine') + ' without touching a disk.</aside>'
     html += tabs + f'<div class="doc-layout no-toc"><div class="doc-body install-body">{panels}</div></div>'
-    s.page('docs/install/', 'Installation', 'Install air/OS on an x86-64 PC, an ARM64 machine with UEFI, a Raspberry Pi 4 or 5, a Radxa Cubie A7S or an Intel Mac: writing the USB stick or SD card, starting from it and installing.', html)
+    s.page('docs/install/', 'Installation', 'Install air/OS on an x86-64 PC, an ARM64 machine with UEFI, a Raspberry Pi 4 or 5, a Radxa Cubie A7S, an Intel Mac or an M1 Mac: writing the USB stick, SD card or partition, starting from it and installing.', html)
+
+
+# ---------------------------------------------------------------- Apple silicon
+
+# The image target CI publishes for Apple Silicon Macs (image-apple-* releases:
+# airos-apple.img.xz, airos-apple-loader.efi and their .sha256 files). Until
+# scripts/sync.py lists it, the snapshot has no such image and the guide says
+# a download is coming; once it does, the download card appears by itself.
+APPLE_TARGET = 'apple'
+APPLE_LOADER = 'airos-apple-loader.efi'
+
+
+def apple_silicon(s, image_name, download, step):
+    """The Apple Silicon (M1) guide.
+
+    Follows airos-works/haiku docs/apple-silicon/INSTALL.md and MACHINES.md
+    (branch apple-generic, 25ba6db860, merging to master 2026-12-05); what
+    works on the lab's iMac21,2 is STATUS.md's. Two routes: from macOS with the
+    Asahi installer's "UEFI environment only" (untested on a Mac), and from
+    Fedora Asahi Remix with a GRUB entry (how the lab iMac was installed, with
+    the product image on 2026-12-04). Every step says which it is. Other M1
+    Macs are "expected" in MACHINES.md, not run; later chips are declined by
+    the loader."""
+    tested = '<p class="step-state verified">Tested on the M1 iMac</p>'
+    untested = '<p class="step-state untested">Untested: not yet done on a Mac</p>'
+    report = s.link(s.url('report/'), 'report an issue')
+    doc = lambda name, label: s.link(f'{s.github}/haiku/blob/master/docs/apple-silicon/{name}', label)
+    utm = s.link(s.url('docs/virtualization/#utm'), 'UTM')
+
+    def part(id, title, body):
+        return f'<section class="guide" id="{id}"><h3>{title}</h3>{body}</section>'
+
+    mac = ('<aside class="note caution"><strong>Experimental, and tested on one Mac.</strong> air/OS runs on a 24-inch iMac with the M1 chip from 2021, '
+           'installed beside macOS on its internal SSD. macOS stays as it is, but the steps change the disk’s partitions: '
+           '<strong>back up the Mac first</strong> (Time Machine), and never delete, resize or format the macOS partitions or the small ones beside them. '
+           'Each step says whether it was tested on that iMac. air/OS uses the Asahi Linux project’s installer as any user does, but it is not an Asahi Linux product '
+           'and they don’t support it: please ask us, not them, about anything to do with air/OS.</aside>')
+    mac += '<div class="section-heading"><h2>A Mac with Apple silicon.</h2><span>M1 · beside macOS</span></div>'
+    mac += ('<p class="section-lead">An Apple Silicon Mac starts only what Apple’s own boot loader accepts. The ' + s.link('https://asahilinux.org/', 'Asahi Linux ↗') + ' project’s installer '
+            'sets that up from macOS: boot loaders (m1n1 and U-Boot) on a small partition of their own, which start air/OS’s loader, which starts air/OS from its partition. '
+            'You can install air/OS from macOS alone, or from Fedora Asahi Remix if you have it. Only Macs with the M1 chip are supported so far.</p>')
+
+    mac += ('<section class="guide" id="apple-tested"><h3>Tested: iMac (24-inch, M1, 2021)</h3>'
+            '<p>The lab’s iMac21,2 has the M1 chip (four performance and four efficiency cores), 16 GB of memory, a 500 GB SSD and two Thunderbolt ports. '
+            'air/OS starts on it by itself from its partition on the internal SSD, with every driver from the system image. ' + s.link(s.url('hardware/#imac-m1'), 'The M1 iMac on the hardware page →') + '</p>'
+            + table(['Part', 'On the M1 iMac'], [
+                ['Starting up', 'From Fedora Asahi Remix’s boot menu, which has an <strong>air/OS</strong> entry, or from a USB stick chosen at U-Boot’s prompt. The first start grows the file system into its partition and copies the Mac’s own firmware files.'],
+                ['Internal SSD', 'air/OS runs from its own partition, reading at about 2.2 GB/s, with TRIM. It writes only inside that partition: macOS, its recovery system, the EFI partitions, other systems and the partition table are read-only to air/OS, and were checked unchanged.'],
+                ['Display', 'The built-in 4.5K panel (4480 × 2520, 10 bits per colour) at 200 %, with brightness from the Screen preferences and the keyboard’s brightness keys. It runs at the one resolution the Mac set up.'],
+                ['Graphics', 'The M1’s GPU through Mesa’s Asahi drivers: OpenGL 4.6, OpenGL ES 3.2 and Vulkan 1.4. GLTeapot draws about 2,500 frames per second; Summit composites pages and runs WebGL on the GPU (the WebGL Aquarium at 60 frames per second).'],
+                ['Video', 'Hardware H.264 and HEVC decoding (8 bits per colour), used by MediaPlayer and airTime: airTime plays 4K video at 30 frames per second. HEVC Main 10 and VP9 are decoded by the processor.'],
+                ['Wi-Fi', 'Joins WPA2 networks (tested on 5 GHz), about 280 Mbit/s up and 330–360 Mbit/s down, and the saved network again at start-up. The Mac’s own Wi-Fi firmware is copied from the EFI partition, where the Asahi installer put it: no Apple files are in the air/OS image.'],
+                ['Bluetooth', 'Finds nearby devices; a Bluetooth mouse pairs and works.'],
+                ['USB', 'Both Thunderbolt ports work as USB ports, with USB 3 speeds and hot plug, either way round: hubs, keyboards, mice, card readers and USB sticks. A USB 3 device already plugged in at start-up runs at USB 2 speed until it is plugged in again.'],
+                ['Sound', 'The headphone jack plays; the three built-in microphones record. The built-in speakers are never used: without a model of how hot their coils get, driving them can damage them.'],
+                ['Camera', 'The built-in 1080p camera, at up to 30 frames per second as the light allows, for any program that uses the Media Kit.'],
+                ['Power', 'Sleep from the Deskbar, and waking with the power button or a key on a USB keyboard (about 3 W asleep). The processor’s speed follows the load (up to about 3 GHz), idle cores power down, and the power button brings up the shutdown window. Restart and shut down work.'],
+                ['Also working', 'The clock, the fan and temperature sensors, the ambient light sensor (no automatic brightness yet) and the Neural Kit on the GPU.'],
+                ['Not working yet', 'External displays and Thunderbolt devices. Ethernet starts, but no cable has been plugged in.'],
+            ]) + '</section>')
+
+    mac += step('apple-check', 1, 'Check your Mac', '<p>Choose <strong>Apple menu → About This Mac</strong>: it must say <strong>Chip: Apple M1</strong>. air/OS’s drivers take what differs between Macs from the description of the hardware the Mac hands over, not from what the iMac has, so the other M1 Macs are expected to work, but only the iMac has actually been run.</p>'
+                     + table(['Mac', 'What to expect'], [
+                         ['<strong>iMac (24-inch, M1, 2021)</strong>, two ports<br>iMac21,2', 'Tested: everything in the table above.'],
+                         ['<strong>iMac (24-inch, M1, 2021)</strong>, four ports<br>iMac21,1', 'Expected to work as the tested iMac, untested. Its two USB-C ports without Thunderbolt don’t work yet: use the two Thunderbolt ports. Ethernet on models with the Ethernet power adapter is expected as on the tested iMac.'],
+                         ['<strong>Mac mini (M1, 2020)</strong><br>Macmini9,1', 'Expected to work, untested. Connect the display to HDMI and switch it on before the Mac starts: air/OS uses the mode the Mac set up, and a display connected later stays dark. The two USB-A ports don’t work yet: use the two Thunderbolt ports. It has no microphones, camera or light sensor.'],
+                         ['<strong>MacBook Air (M1, 2020)</strong>, <strong>MacBook Pro (13-inch, M1, 2020)</strong><br>MacBookAir10,1, MacBookPro17,1', 'Expected to work, untested, with gaps: the built-in keyboard and trackpad don’t work yet (bring a USB keyboard and mouse and a USB-C adapter), there is no battery gauge, closing the lid does nothing, the keyboard backlight and the Touch Bar stay dark, and the 720p camera’s colours are uncalibrated.'],
+                         ['<strong>M1 Pro, M1 Max, M1 Ultra, M2 and later</strong>: MacBook Pro (14- and 16-inch), Mac Studio, and every Mac since 2022', 'Not supported yet. air/OS’s loader says so on the screen and goes back to the firmware after 30 seconds; nothing is changed. Run air/OS in ' + utm + ' instead.'],
+                     ])
+                     + '<p>On every M1 Mac, external displays and Thunderbolt devices don’t work yet, and the speakers are never used (the headphone jack is). ' + doc('MACHINES.md', 'Which Macs, and what works on each ↗') + '</p>'
+                     + '<p>If you try one of the untested Macs, please ' + report + ' and say what worked too: the model identifier (<strong>System Information → Hardware</strong>), how far it got, and, if it reached the desktop, <code>/var/log/syslog</code>.</p>')
+
+    mac += step('apple-need', 2, 'What you need', '<ul class="checks">'
+                 '<li>An M1 Mac (step 1) with <strong>macOS 13.5 or later</strong> and an administrator account.</li>'
+                 '<li><strong>About 30 GB of free space</strong> on the internal disk: 3 GB for the boot loaders’ partitions, the rest for air/OS (at least 4 GB; it grows to fill its partition).</li>'
+                 '<li>An Internet connection on the Mac, for the Asahi installer.</li>'
+                 '<li>On a MacBook, a USB keyboard and mouse on a USB-C adapter. On a Mac mini, a display on HDMI that is on when the Mac starts.</li>'
+                 '<li>A current <strong>Time Machine backup</strong>.</li></ul>')
+
+    asset, im = image_name(APPLE_TARGET)
+    if asset:
+        loader = next((a for a in im['assets'] if a['name'] == APPLE_LOADER), None)
+        get = download(APPLE_TARGET, 'Apple Silicon image')
+        if loader:
+            get += f'<div class="install-download">{s.link(loader["browser_download_url"], "Download the loader ↓", "button")}<p class="meta"><code>{e(loader["name"])}</code></p></div>'
+    else:
+        get = ('<div class="install-download"><p><strong class="availability">A download is coming.</strong> There is no published Apple Silicon image yet. '
+               'When the build service publishes one, it will appear here and on the ' + s.link(s.url('downloads/#system'), 'downloads page') + '.</p></div>')
+    mac += step('apple-files', 3, 'Get the files', get +
+                 '<p>An Apple Silicon release has two files, each with a <code>.sha256</code> file to check it:</p><ul class="checks">'
+                 '<li><code>airos-apple.img.xz</code>: the system, a compressed image of one partition (a Be File System volume, 3 GiB unpacked). It isn’t written to a whole disk like the other air/OS images, but into a partition of its own, and grows to fill it at the first start.</li>'
+                 f'<li><code>{APPLE_LOADER}</code>: air/OS’s boot loader, for the EFI system partition. Always use the loader from the same release as the image: an older loader may not be able to read a newer system.</li></ul>'
+                 + pre('# macOS\nshasum -a 256 -c airos-apple.img.xz.sha256\nshasum -a 256 -c airos-apple-loader.efi.sha256\n\n# Linux\nsha256sum -c airos-apple.img.xz.sha256\nsha256sum -c airos-apple-loader.efi.sha256'))
+
+    # ---- from macOS: INSTALL.md "Install from macOS", untested on a Mac
+    mac += ('<h2 id="apple-macos">Install from macOS</h2>'
+            '<p>All of these steps are done in macOS, in Terminal. This is the way for a Mac with only macOS on it. It hasn’t been done on a Mac yet: '
+            'it is written from the tools’ documentation, and the parts that are air/OS’s own (the image, the loader, what air/OS may write) were tested the other way. If you have Fedora Asahi Remix already, '
+            + s.link('#apple-fedora', 'install from Fedora') + ' instead, the tested way.</p>')
+    mac += step('apple-uefi', 4, 'The boot loaders (Asahi installer)', untested +
+                 '<p>Run the Asahi installer:</p>' + pre('curl https://alx.sh | sh') +
+                 '<p>It asks for your password, then shows what is on your disk.</p><ol>'
+                 '<li>If there is not enough free space, choose <kbd>r</kbd> (resize an existing partition) and shrink macOS so that at least 30 GB are free. Resizing can take a while.</li>'
+                 '<li>Choose <kbd>f</kbd> (install an OS into free space).</li>'
+                 '<li>From the list of systems choose <strong>UEFI environment only (m1n1 + U-Boot + ESP)</strong>.</li>'
+                 '<li>Name it <code>air/OS</code> when asked.</li>'
+                 '<li>Follow the installer’s instructions to the end: it shuts the Mac down, you start it while holding the power button, pick the new volume in the startup options and confirm the security settings it asks for in the recovery system. This doesn’t touch macOS.</li></ol>'
+                 '<p>This leaves a 2.5 GB macOS volume named air/OS (the stub that starts the boot loaders), a 500 MB EFI partition after it with the boot loaders and the Mac’s firmware files, and the rest of the free space. It also gives the stub the macOS 13.5 system firmware, the version air/OS’s display, GPU and camera drivers are written for. Starting the new volume now ends at U-Boot’s prompt with nothing to start: that is expected until step 7.</p>')
+    mac += step('apple-diskutil', 5, 'A partition for air/OS', untested +
+                 '<p>List the disk:</p>' + pre('diskutil list disk0') +
+                 '<p>Find the air/OS stub (an APFS container named air/OS) and the EFI partition right after it (named “EFI - AIROS” or similar); the free space follows. Note the EFI partition’s identifier, such as <code>disk0s5</code>, and make air/OS’s partition right after it, here 25 GB:</p>'
+                 + pre('sudo diskutil addPartition disk0s5 %Linux% %noformat% 25g') +
+                 '<p><code>disk0s5</code> is an example: use the identifier you found. This is the call the Asahi installer makes for Linux partitions: a partition without a name, unformatted. <code>diskutil list disk0</code> now shows it after the EFI partition; note its identifier, such as <code>disk0s6</code>. <strong>Check the identifier twice:</strong> the next step overwrites the partition you name, whatever it holds.</p>')
+    mac += step('apple-dd', 6, 'The system into the partition', untested +
+                 '<p>Unpack <code>airos-apple.img.xz</code> (double-click it in the Finder, or <code>xz -d airos-apple.img.xz</code> with <code>xz</code> from Homebrew) to get <code>airos-apple.img</code>, then copy it into the new partition (<code>rdisk</code> makes it fast):</p>'
+                 + pre('sudo dd if=airos-apple.img of=/dev/rdisk0s6 bs=4m') +
+                 '<p>air/OS writes to the internal disk only inside its own partition: one of the BFS type, named <code>airOS</code>, or holding a BFS file system, as this one now does. Everything else on the disk is read-only to air/OS (tested on the iMac).</p>')
+    mac += step('apple-loader', 7, 'The loader onto the EFI partition', untested +
+                 '<p>Mount the EFI partition from step 5 (<code>disk0s5</code> in the example) and find its name under <code>/Volumes</code>; it starts with “EFI” (below, <code>&lt;EFI&gt;</code>). It holds the folders <code>m1n1</code> and <code>vendorfw</code>: leave both as they are.</p>'
+                 + pre('sudo diskutil mount disk0s5\nls /Volumes/') +
+                 '<p>Copy the loader to where U-Boot looks for it, then unmount the partition:</p>'
+                 + pre(f'sudo mkdir -p "/Volumes/<EFI>/EFI/BOOT"\nsudo cp {APPLE_LOADER} "/Volumes/<EFI>/EFI/BOOT/BOOTAA64.EFI"\ndiskutil unmount disk0s5') +
+                 '<p>Only ever put the loader on <strong>this</strong> EFI partition, the one the installer made for air/OS. Other systems, such as Fedora Asahi Remix, keep their own loader at the same place on their own EFI partition.</p>')
+    mac += step('apple-start', 8, 'Start air/OS', untested +
+                 '<p>Shut the Mac down. Press and hold the power button until “Loading startup options” appears, choose <strong>air/OS</strong> and continue. The boot loaders start air/OS’s loader, which finds the system on its partition.</p>'
+                 '<p>The first start takes longer: the file system grows into the partition, and air/OS copies the Mac’s Wi-Fi, Bluetooth, camera and light sensor files from the EFI partition (tested on the iMac). The desktop comes up at 200 % on the iMac’s panel; then join your Wi-Fi network from the network icon in the Deskbar or the Network preferences.</p>'
+                 '<ul class="checks">'
+                 '<li><strong>To start air/OS by default</strong>, choose it in macOS under <strong>System Settings → General → Startup Disk</strong>, or hold <kbd>Control</kbd> while you choose it in the startup options.</li>'
+                 '<li><strong>To go back to macOS</strong>, choose it in the startup options.</li>'
+                 '<li><strong>If the Mac starts another system</strong> installed with the Asahi installer: U-Boot tries the EFI partitions in disk order, and one earlier on the disk with its own loader comes first. Stop U-Boot’s countdown with a key (a USB keyboard on a USB-C port) and choose air/OS’s loader by hand: <code>bootflow scan -l</code> lists them, then <code>bootflow select &lt;number&gt;</code> and <code>bootflow boot</code>.</li></ul>')
+
+    # ---- from Fedora: INSTALL.md "Install from Linux", tested on the lab iMac
+    mac += ('<h2 id="apple-fedora">Or install from Fedora Asahi Remix</h2>'
+            '<p>This is how the tested iMac was installed: the released image and loader were installed this way on 4 December 2026 and started on their own. '
+            'It needs ' + s.link('https://asahilinux.org/fedora/', 'Fedora Asahi Remix ↗') + ' installed with the Asahi installer (the same <code>curl https://alx.sh | sh</code>, choosing Fedora), with free space left beside it. '
+            'Steps 4 to 7 here replace steps 4 to 8 above.</p>')
+    mac += step('apple-partition', 4, 'The partition', tested +
+                 '<p>In a terminal in Fedora, look at the internal SSD, <code>/dev/nvme0n1</code>. Its partitions are listed with their first and last sectors; the free space is a gap between them or after the last one (the disk has 4096-byte sectors).</p>'
+                 + pre('sudo dnf install gdisk\nsudo sgdisk -p /dev/nvme0n1') +
+                 '<p>Make a partition named <code>airOS</code> over the free area, with its first and last sector, then check that it is there, with the size you expect:</p>'
+                 + pre('sudo sgdisk -n 0:<first>:<last> -c 0:airOS /dev/nvme0n1\nsudo partprobe /dev/nvme0n1\nlsblk -o NAME,SIZE,PARTLABEL /dev/nvme0n1') +
+                 '<p>Don’t change, move or renumber anything else.</p>')
+    mac += step('apple-fedora-dd', 5, 'The system', tested +
+                 pre('xz -dc airos-apple.img.xz | sudo dd of=/dev/disk/by-partlabel/airOS bs=4M conv=fsync status=progress') +
+                 '<p><code>/dev/disk/by-partlabel/airOS</code> is the partition you just made, by its name. Never write to <code>/dev/nvme0n1</code> itself: that is the whole disk, macOS included.</p>')
+    mac += step('apple-grub', 6, 'The loader and a boot menu entry', tested +
+                 '<p>Copy the loader into a folder of its own on Fedora’s EFI partition, and note that partition’s UUID:</p>'
+                 + pre(f'sudo mkdir -p /boot/efi/EFI/airos\nsudo cp {APPLE_LOADER} /boot/efi/EFI/airos/haiku_loader.efi\nfindmnt -no UUID /boot/efi') +
+                 '<p>Add this entry at the end of <code>/etc/grub.d/40_custom</code> (for example with <code>sudo nano /etc/grub.d/40_custom</code>), with the UUID that <code>findmnt</code> printed, such as <code>1A2B-3C4D</code>, then write the boot menu again:</p>'
+                 + pre('menuentry "air/OS" --id airos {\n\tinsmod part_gpt\n\tinsmod fat\n\tinsmod chain\n\tsearch --no-floppy --fs-uuid --set=root <UUID of the EFI partition>\n\tchainloader /EFI/airos/haiku_loader.efi\n}')
+                 + pre('sudo grub2-mkconfig -o /boot/grub2/grub.cfg') +
+                 '<p>Copy the loader again with every new image.</p>')
+    mac += step('apple-grub-start', 7, 'Start air/OS', tested +
+                 '<p>Choose <strong>air/OS</strong> in the boot menu, or choose it once from Fedora and restart:</p>'
+                 + pre('sudo grub2-reboot airos && sudo systemctl reboot') +
+                 '<ul class="checks">'
+                 '<li><strong>Restarting</strong> air/OS starts the Mac again from the beginning, and the boot menu then starts its default, Fedora.</li>'
+                 '<li><strong>To choose at every start</strong>, have Fedora always show its boot menu: <code>sudo grub2-editenv - unset menu_auto_hide</code> (untested).</li>'
+                 '<li><strong>After Shut Down</strong> the Mac stays off until you press its power button.</li></ul>'
+                 '<p>The tested iMac’s m1n1 is the lab’s own build of Fedora’s version, which waits longer for a cable to the lab’s test computer; GRUB, U-Boot and the air/OS side are as described here. A stock Fedora Asahi Remix is expected to behave the same, but that exact combination hasn’t been run.</p>')
+
+    # ---- the rest
+    mac += part('apple-usb', 'Try it from a USB stick', tested +
+                '<p>U-Boot also starts air/OS from a USB stick with two partitions: an EFI partition with the loader, and one with the image. It can use the Thunderbolt ports only. It tries USB <strong>last</strong>, after every EFI partition of the internal disk with a loader: with Fedora Asahi Remix installed, the Mac still starts Fedora with the stick in (tested). Stop U-Boot’s countdown with a key, then <code>bootflow scan -l</code> lists the choices (the stick’s has the <code>usb_mass_storage</code> device), <code>bootflow select &lt;number&gt;</code> and <code>bootflow boot</code> start it (tested). With only the boot loaders of step 4 and no loader on their EFI partition yet, U-Boot should start the stick by itself (untested).</p>'
+                '<p>From Linux, with the stick at <code>/dev/sdX</code> (everything on it is lost):</p>'
+                + pre('xz -dk airos-apple.img.xz\nsize=$(stat -c %s airos-apple.img)\nsudo sfdisk /dev/sdX <<EOF\nlabel: gpt\nstart=2048, size=131072, type=C12A7328-F81F-11D2-BA4B-00A0C93EC93B, name="EFI"\nstart=133120, size=$((size / 512)), type=42465331-3BA3-10F1-802A-4861696B7521, name="airOS"\nEOF\nsudo mkfs.vfat -F 32 /dev/sdX1\nsudo mount /dev/sdX1 /mnt && sudo mkdir -p /mnt/EFI/BOOT\nsudo cp airos-apple-loader.efi /mnt/EFI/BOOT/BOOTAA64.EFI && sudo umount /mnt\nsudo dd if=airos-apple.img of=/dev/sdX2 bs=4M conv=fsync')
+                + '<p>air/OS’s own Installer can’t install onto an Apple Silicon Mac yet: making the partition and putting the loader on the EFI partition are writes outside air/OS’s own partition, which air/OS refuses on purpose to protect macOS. They are done from macOS or Linux, as above.</p>')
+
+    mac += part('apple-keep', 'Keep the Mac able to start', '<p>macOS always starts with a long press of the power button, whatever state the other systems are in: nothing here touches Apple’s boot loader or its recovery system. The boot loaders the Asahi installer added are removed, and with them air/OS, by:</p><ul class="checks">'
+                '<li>Deleting, resizing or erasing partitions in macOS’s Disk Utility.</li>'
+                '<li><strong>Erase All Content and Settings</strong> in macOS.</li>'
+                '<li>Setting <strong>Full Security</strong> in the Startup Security Utility.</li></ul>')
+
+    mac += part('apple-remove', 'Removing air/OS', untested +
+                '<p><strong>Installed from macOS:</strong> remove air/OS’s partition, the EFI partition and the stub the Asahi installer made, then give the space back to macOS, with the identifiers from <code>diskutil list disk0</code> (the examples above):</p>'
+                + pre('sudo diskutil eraseVolume free free disk0s6\nsudo diskutil eraseVolume free free disk0s5\nsudo diskutil apfs deleteContainer <the air/OS stub\'s container>\nsudo diskutil apfs resizeContainer <macOS\'s container> 0') +
+                '<p><strong>Installed from Fedora:</strong> delete the entry from <code>/etc/grub.d/40_custom</code>, run <code>grub2-mkconfig</code> again, and delete the <code>airOS</code> partition. The ' + s.link('https://asahilinux.org/docs/', 'Asahi documentation ↗') + ' describes removing what its installer made, under “Deleting an install”.</p>')
+
+    mac += part('apple-trouble', 'If something goes wrong', '<ul class="checks">'
+                '<li><strong>The Mac starts U-Boot and stops there.</strong> The loader isn’t at <code>EFI/BOOT/BOOTAA64.EFI</code> on the stub’s own EFI partition (step 7 from macOS).</li>'
+                '<li><strong>The Mac starts another system.</strong> An EFI partition earlier on the disk has its own loader: choose air/OS’s at U-Boot’s prompt (step 8 from macOS).</li>'
+                '<li><strong>The screen says “This Mac (…) is not supported by air/OS yet”.</strong> The Mac doesn’t have an M1 (step 1). After 30 seconds the loader returns to U-Boot.</li>'
+                '<li><strong>air/OS’s loader shows its boot menu and finds no system.</strong> The image isn’t in the partition, or the loader is older than the image: copy both from the same release.</li>'
+                '<li><strong>No Wi-Fi or Bluetooth.</strong> air/OS takes the Mac’s firmware files from the EFI partition the start came through (the <code>vendorfw</code> folder the Asahi installer made; Fedora’s EFI partition has it too). If it is missing, the Asahi installer can repair the installation.</li>'
+                '<li><strong>A MacBook’s keyboard or trackpad doesn’t work.</strong> Not supported yet: use a USB keyboard and mouse.</li>'
+                '<li><strong>Whatever happens, please tell us, not the Asahi Linux project.</strong> ' + s.link(s.url('report/'), 'Report an issue') + ' with the Mac’s model and the file <code>airos-loader.log</code>, which the loader writes onto the EFI partition it started from, or <code>/var/log/syslog</code> if air/OS reached the desktop.</li></ul>'
+                '<p>The full guide, ' + doc('INSTALL.md', 'Installing air/OS on a Mac with Apple M1 ↗') + ', and the ' + doc('STATUS.md', 'state of the port, part by part, with the evidence ↗') + ' are in the source tree.</p>')
+    return mac
 
 
 GITHUB_SUMMIT_DOC = ''

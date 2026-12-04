@@ -82,7 +82,7 @@ both from the repository's actual Pages configuration.
   QEMU's own qemu-vdagent; UTM's channels are its defaults, read from its source.
 - Installation (`docs/install/`, under Documentation in the header menu): a platform selector
   (the apps page's tabs) with a guide for each: x86-64 PC, ARM64 with UEFI (ROCK 5 ITX,
-  Dragon Q8B), Raspberry Pi 4 and 5, Cubie A7S and Intel Mac. Each covers the download (direct
+  Dragon Q8B), Raspberry Pi 4 and 5, Cubie A7S, Intel Mac and Apple Silicon Mac. Each covers the download (direct
   links from the image snapshot), writing the USB stick or SD card, starting from it and
   installing: the Installer's whole-disk UEFI install, a partition install beside another
   system (DriveSetup, then Tools → Install EFI loader), or First-Boot Setup on the SD images.
@@ -95,6 +95,23 @@ both from the repository's actual Pages configuration.
   other Intel Macs from 2011 on is inferred from the drivers' coverage (broadcomfmac's PCI IDs,
   nvme_disk's class probe, i915_drm from Gen 9, amdgpu_drm from Tonga, nouveau_drm before
   Maxwell, bge, ixgbe) and says so; correct a row when another Mac is tried.
+  The Apple Silicon guide (`apple_silicon()` in `scripts/docs.py`, 4-5 December 2026)
+  follows airos-works/haiku's `docs/apple-silicon/INSTALL.md` and `MACHINES.md` (which Macs,
+  what works on each), with what works on the lab's M1 iMac (iMac21,2) from `STATUS.md`. It
+  has two routes: from macOS (the Asahi installer's "UEFI environment only", `diskutil
+  addPartition`, `dd`, the loader as `EFI/BOOT/BOOTAA64.EFI`), not yet done on a Mac, and from
+  Fedora Asahi Remix (partition, `dd`, a GRUB entry), how the lab iMac was installed. Every
+  step carries a "Tested on the M1 iMac" or "Untested" label; keep them in step with
+  INSTALL.md's [tested]/[untested] marks. The page says plainly that air/OS is not affiliated
+  with Asahi Linux and that questions about air/OS come to us. An Apple Silicon release has
+  `airos-apple.img.xz` and `airos-apple-loader.efi` (tags `image-apple-*`, no System Updater
+  feed). Until `'apple'` is in the target list in `scripts/sync.py`, the guide says a download
+  is coming and no Apple download is shown anywhere. Adding it there is the only change needed
+  once a release exists: `build.py` has the downloads card's title (with links to the loader
+  and its checksum) and the hardware button's label, the hardware page's M1 entries name
+  `"download": "apple"` (no button while the snapshot lacks the target), `site.js` takes
+  `airos-<target>.img.xz` or `.iso.xz` and the loader, and the guide's "Get the files" step
+  shows both downloads by itself.
 - Downloads: actual public `.hpkg` release assets, plus immutable OS images.
 - Package repositories (`repo/<arch>/`): HaikuPorts has no arm64 repository, so the site
   serves one at `repo/arm64/` (`repo`, `repo.info`, `repo.sha256`, `packages/*.hpkg`): the

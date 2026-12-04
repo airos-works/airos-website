@@ -183,12 +183,13 @@ def image_asset(target):
     im = next((i for i in D['images'] if i['target'] == target), None)
     return next((a for a in im['assets'] if a['name'].endswith(('.iso.xz', '.img.xz'))), None) if im else None
 
-IMAGE_LABELS = {'x86_64': 'Download the x86-64 ISO', 'arm64': 'Download the ARM64 ISO', 'rpi4': 'Download the Raspberry Pi SD image', 'cubie': 'Download the Cubie SD image'}
+IMAGE_LABELS = {'x86_64': 'Download the x86-64 ISO', 'arm64': 'Download the ARM64 ISO', 'rpi4': 'Download the Raspberry Pi SD image', 'cubie': 'Download the Cubie SD image', 'apple': 'Download the Apple Silicon image'}
 
 def download_button(device):
     # The static link is the snapshot's build; site.js swaps in a newer one.
     target = device.get('download')
-    if not target:
+    # A target sync.py doesn't list yet (Apple Silicon) gets no button until it does.
+    if not target or not any(i['target'] == target for i in D['images']):
         return ''
     image = image_asset(target)
     href = image['browser_download_url'] if image else url('downloads/#system')
@@ -201,9 +202,9 @@ def hardware():
         if image := device.get('image'):
             image_url = url('assets/hardware/' + image['file'])
             photo = f'''<figure class="device-photo"><a href="{e(image_url, quote=True)}"><img src="{e(image_url, quote=True)}" alt="{e(image['alt'], quote=True)}" width="{image['width']}" height="{image['height']}" loading="lazy"></a><figcaption>Photo: {link(image['source'], e(image['credit']))} · {link(image['license_url'], e(image['license']))}</figcaption></figure>'''
-        body += f'''<article class="hardware-row" id="{device['id']}"><div class="device-title"><span class="section-number">{i+1:02d} / {device['chip']}</span><h2>{device['name']}</h2><p>{device['summary']}</p><span class="badge">{device['status']}</span>{photo}{capture(device['screenshot']) if device.get('screenshot') else ''}</div><div><h3>{e(device.get("features_title", "What’s working"))}</h3><ul class="checks">{''.join('<li>'+e(f)+'</li>' for f in device['features'])}</ul><p class="limitations"><strong>Still in progress</strong><br>{device['limits']}</p>{link(url(device['source_path']), e(device['source_label']) + ' →') if device.get('source_path') else link(device['source_url'], 'Follow the bring-up history ↗') if device.get('source_url') else link(GITHUB+'/haiku/blob/master/'+device['source'], 'Read the test notes and history ↗')}{download_button(device)}<div class="device-links">{''.join(link(GITHUB+'/haiku/blob/master/'+item['path'], e(item['label'])+' ↗') for item in device.get('links', []))}</div></div></article>'''
-    body += '<aside class="note">Hardware notes reviewed 18 October 2026. A working driver on one board or card does not establish support for every device in the same family. The linked test notes carry the detailed evidence and newer results.</aside>'
-    page('hardware/', 'New hardware', 'airOS hardware support for ROCK 5 ITX, Cubie A7S, Radxa Dragon Q8B, Raspberry Pi 5, Raspberry Pi 4, Framework 13, Framework Desktop, a 2017 iMac, AMD graphics and NVIDIA graphics, NVDEC decoding and NVENC encoding.', body)
+        body += f'''<article class="hardware-row" id="{device['id']}"><div class="device-title"><span class="section-number">{i+1:02d} / {device['chip']}</span><h2>{device['name']}</h2><p>{device['summary']}</p><span class="badge{'' if device['status'] == 'Tested on hardware' else ' untested'}">{device['status']}</span>{photo}{capture(device['screenshot']) if device.get('screenshot') else ''}</div><div><h3>{e(device.get("features_title", "What’s working"))}</h3><ul class="checks">{''.join('<li>'+e(f)+'</li>' for f in device['features'])}</ul><p class="limitations"><strong>Still in progress</strong><br>{device['limits']}</p>{link(url(device['source_path']), e(device['source_label']) + ' →') if device.get('source_path') else link(device['source_url'], 'Follow the bring-up history ↗') if device.get('source_url') else link(GITHUB+'/haiku/blob/master/'+device['source'], 'Read the test notes and history ↗')}{download_button(device)}<div class="device-links">{''.join(link(GITHUB+'/haiku/blob/master/'+item['path'], e(item['label'])+' ↗') for item in device.get('links', []))}</div></div></article>'''
+    body += '<aside class="note">Hardware notes reviewed 18 October 2026; the Apple Silicon entries were added on 4 December 2026. A working driver on one board or card does not establish support for every device in the same family. The linked test notes carry the detailed evidence and newer results.</aside>'
+    page('hardware/', 'New hardware', 'airOS hardware support for ROCK 5 ITX, Cubie A7S, Radxa Dragon Q8B, Raspberry Pi 5, Raspberry Pi 4, Framework 13, Framework Desktop, a 2017 iMac, an M1 iMac and other M1 Macs, AMD graphics and NVIDIA graphics, NVDEC decoding and NVENC encoding.', body)
 
 def size(n):
     return f'{n / 1048576:.1f} MB' if n >= 1048576 else f'{n / 1024:.0f} KB'
@@ -211,7 +212,7 @@ def size(n):
 def downloads():
     body = intro('Downloads', 'Make yourself at home.', 'Get an airOS development image, or pick up an individual app for your existing installation.')
     body += '<div class="section-heading"><h2 id="system">The operating system</h2><span>Latest successful published builds</span></div><div class="image-grid">'
-    titles = {'x86_64': ('x86-64', 'Intel & AMD PCs', 'ISO image · UEFI / BIOS'), 'arm64': ('ARM64', 'ROCK 5 ITX, Dragon Q8B & UEFI ARM64', 'ISO image · UEFI'), 'rpi4': ('Raspberry Pi 4 & 5', 'A desktop on an SD card', 'SD card image · Pi 4 and Pi 5'), 'cubie': ('Cubie A7S', 'Radxa’s Allwinner A733 board', 'SD card image · Cubie A7S')}
+    titles = {'x86_64': ('x86-64', 'Intel & AMD PCs', 'ISO image · UEFI / BIOS'), 'arm64': ('ARM64', 'ROCK 5 ITX, Dragon Q8B & UEFI ARM64', 'ISO image · UEFI'), 'rpi4': ('Raspberry Pi 4 & 5', 'A desktop on an SD card', 'SD card image · Pi 4 and Pi 5'), 'cubie': ('Cubie A7S', 'Radxa’s Allwinner A733 board', 'SD card image · Cubie A7S'), 'apple': ('Apple Silicon', 'Macs with the M1 chip', 'Partition image · experimental')}
     for im in D['images']:
         title, subtitle, format = titles[im['target']]
         body += f'<article class="image-card" data-target="{im["target"]}"><span class="section-number">{format}</span><h3>{title}</h3><p>{subtitle}</p><div class="image-download">'
@@ -220,14 +221,18 @@ def downloads():
         if image:
             body += link(image['browser_download_url'], 'Download image ↓', 'button primary')
             body += f'<p class="meta">{size(image["size"])} compressed · {im["published"][:10]}</p><div class="asset-extras">'
-            for a in sorted(assets, key=lambda a: a['name'] == 'manifest.json'):
-                if a['name'].endswith('.sha256') or a['name'] == 'manifest.json':
-                    body += link(a['browser_download_url'], 'SHA-256' if a['name'].endswith('.sha256') else 'Build manifest')
+            # The Apple Silicon release also has its EFI loader (airos-apple-loader.efi).
+            extra = {image['name'] + '.sha256': 'SHA-256', 'manifest.json': 'Build manifest'}
+            extra |= {a['name']: 'EFI loader' for a in assets if a['name'].endswith('-loader.efi')}
+            extra |= {a['name'] + '.sha256': 'Loader SHA-256' for a in assets if a['name'].endswith('-loader.efi')}
+            for a in sorted(assets, key=lambda a: list(extra).index(a['name']) if a['name'] in extra else 0):
+                if a['name'] in extra:
+                    body += link(a['browser_download_url'], extra[a['name']])
             body += link(im['release'], 'Release notes ↗') + '</div>'
         else:
             body += '<p class="availability">Public image coming soon</p>' + link(GITHUB+'/haiku/actions/workflows/airos-images.yml', 'Build status ↗')
         body += '</div></article>'
-    body += '</div><aside class="note"><strong>Before installing.</strong> These are experimental development builds. Check the <a href="'+url('hardware/')+'">hardware notes</a> and back up your data. x86 means 64-bit x86 (x86-64); there is no 32-bit image. The ARM64 ISO is for UEFI machines and does not boot the Raspberry Pi or Cubie A7S; one Raspberry Pi SD image starts both the Pi 4 and the Pi 5. <strong>Write every image with dd or Rufus, not balenaEtcher,</strong> which has corrupted an airOS image without reporting an error. '+link(url('downloads/write/'), 'How to write an image to USB or SD safely →')+' '+link(url('docs/install/'), 'Installing on each platform →')+'</aside>'
+    body += '</div><aside class="note"><strong>Before installing.</strong> These are experimental development builds. Check the <a href="'+url('hardware/')+'">hardware notes</a> and back up your data. x86 means 64-bit x86 (x86-64); there is no 32-bit image. The ARM64 ISO is for UEFI machines and does not boot the Raspberry Pi or Cubie A7S; one Raspberry Pi SD image starts both the Pi 4 and the Pi 5. Apple Silicon Macs take two files, the image for a partition of the Mac’s SSD and the EFI loader, installed from macOS or Linux on the Mac: see the installation guide. <strong>Write every image with dd or Rufus, not balenaEtcher,</strong> which has corrupted an airOS image without reporting an error. '+link(url('downloads/write/'), 'How to write an image to USB or SD safely →')+' '+link(url('docs/install/'), 'Installing on each platform →')+'</aside>'
     # Each package links back to its feature row on the apps page.
     features = {item['download'].split('#')[1]: item['id'] for tab in app_tabs()['tabs'] for item in tab.get('items', [])
                 if item.get('download', 'downloads/#system') != 'downloads/#system'}
@@ -266,7 +271,7 @@ def write_guide():
     body += '''<aside class="note caution"><strong>Don’t use balenaEtcher.</strong> balenaEtcher 2.1.4 silently dropped 2 MB from the middle of the x86-64 image while writing it to a USB stick. It reported success; the stick started the boot loader, which then stopped with “No boot volume found”. The same file written with <code>dd</code> booted normally. Etcher wrote a Pi 4 image correctly, but because the failure gives no warning we don’t recommend it for any airOS image. Use <code>dd</code> on Linux and macOS, and Rufus in DD mode on Windows.</aside>'''
     body += '<section class="install"><h2>Before you start</h2><div><ul>'
     body += '<li>A USB stick or SD card of 8 GB or more. Writing erases everything on it.</li>'
-    body += '<li>The ISO images (x86-64 and ARM64) go on a USB stick; the Raspberry Pi (Pi 4 and Pi 5) and Cubie A7S images go on an SD card and boot directly.</li>'
+    body += '<li>The ISO images (x86-64 and ARM64) go on a USB stick; the Raspberry Pi (Pi 4 and Pi 5) and Cubie A7S images go on an SD card and boot directly. Apple Silicon Macs are different: their image goes into a partition of the Mac’s SSD, from macOS or Linux on the Mac (' + link(url('docs/install/#apple-silicon'), 'the Apple Silicon guide') + ').</li>'
     body += '<li>Download the image and its <strong>SHA-256</strong> file from the ' + link(url('downloads/#system'), 'downloads page') + ' into the same folder. If your browser renamed the image, such as <code>airos-rpi4(1).img.xz</code>, an older download is in the folder: remove it so you don’t write the wrong file.</li>'
     body += '<li>Check the download. Each command should report <code>OK</code> or print the hash in the SHA-256 file.</li></ul>'
     body += pre('# Linux', 'sha256sum -c airos-x86_64.iso.xz.sha256', '', '# macOS', 'shasum -a 256 -c airos-x86_64.iso.xz.sha256', '', '# Windows (PowerShell)', 'Get-FileHash .\\airos-x86_64.iso.xz')
