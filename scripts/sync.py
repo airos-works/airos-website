@@ -55,7 +55,15 @@ def collect(source):
     repo, branch = source['repo'], source['branch']
     if api(f'repos/{repo}')['private']:
         raise RuntimeError('Refusing to export private Git history: ' + repo)
-    head = api(f'repos/{repo}/commits/{quote(branch)}')['sha']
+    ref = branch
+    branch_info = api(f'repos/{repo}/branches/{quote(branch)}', missing=bool(source.get('pinned')))
+    if branch_info is None:
+        # The lock can outlive a feature branch. Verify its commit is still public.
+        ref = source['pinned']
+        head = api(f'repos/{repo}/commits/{quote(ref)}')['sha']
+        print(f'{repo}@{branch}: branch missing, using pinned commit {head}', flush=True)
+    else:
+        head = branch_info['commit']['sha']
     base = source.get('base')
     key = repo.replace('/', '_') + '_' + quote(branch) + '.json'
     cache_path = CACHE / key
@@ -98,8 +106,8 @@ def collect(source):
     # Retired projects are not named on the site (content/project.json).
     hidden = re.compile(CONFIG['hidden_subjects']['pattern'], re.I)
     records = [c for c in records if not hidden.search(c['subject'])]
-    return {**source, 'head': head, 'commits': records,
-            'url': f'https://github.com/{repo}/tree/{quote(branch)}'}
+    return {**source, 'ref': ref, 'head': head, 'commits': records,
+            'url': f'https://github.com/{repo}/tree/{quote(ref)}'}
 
 def release(app):
     repo = f'{OWNER}/' + app['repo']

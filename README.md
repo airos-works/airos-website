@@ -281,7 +281,9 @@ Failures leave the previous deployment intact.
 
 The sync reads `airos-works/airos-ci` at a fixed commit for each run. Its
 `forks/forks.json` and `forks/forks.lock.json` determine dependency branches
-and upstream baselines. `content/project.json` records two explicit history
+and upstream baselines. If a locked branch has been deleted, the sync uses
+the lockfile's pinned commit for its history and source links. The refresh
+fails if that commit is also unavailable. `content/project.json` records two explicit history
 baseline corrections: linux-drm is an imported Linux subset with no upstream
 Git ancestor, and libdrm uses the immutable commit behind an upstream tag that
 is absent from the public fork. These corrections keep the scheduled refresh
