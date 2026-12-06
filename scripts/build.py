@@ -361,7 +361,9 @@ def sources():
     for group, items in groups.items():
         body += f'<div class="section-heading"><h2>{group}</h2><span>{len(items)} source branches</span></div><div class="source-list">'
         for s in items:
-            body += f'<article><div><h3>{link(s["url"], e(s["name"])+" ↗")}</h3><p>{e(s["description"])}</p></div><div class="source-ref"><code>{e(s["branch"])}</code>'+link(f'https://github.com/{s["repo"]}/commits/{quote(s["branch"])}', 'Git history ↗')+'</div></article>'
+            ref = s.get('ref', s['branch'])
+            label = ref if ref == s['branch'] else f'pinned {ref[:12]}'
+            body += f'<article><div><h3>{link(s["url"], e(s["name"])+" ↗")}</h3><p>{e(s["description"])}</p></div><div class="source-ref"><code>{e(label)}</code>'+link(f'https://github.com/{s["repo"]}/commits/{quote(ref)}', 'Git history ↗')+'</div></article>'
         body += '</div>'
     body += f'<p class="meta">Library list from {link(GITHUB+"/airos-ci/blob/"+D["ci_head"]+"/forks/forks.lock.json", "the CI source manifest")}. Only public repositories are listed.</p>'
     page('source/', 'Source code', 'Public airOS source repositories, application code, forks and firmware.', body)
