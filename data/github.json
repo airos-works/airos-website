@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T04:39:27+00:00",
-  "ci_head": "b659b5e3966d18c3c2bbda0b088d03f2e78993a5",
+  "updated": "2026-12-13T21:55:01+00:00",
+  "ci_head": "95d7d0e9c4ff9a983b51bcf61aab4630f01f5147",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -10,7 +10,7 @@
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
       "ref": "master",
-      "head": "0b3e554d54c59831a8ca722b3c8ae5be55e84950",
+      "head": "637ce9314117f4703625e69d794cdb285216c988",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -20231,6 +20231,36 @@
           "url": "https://github.com/airos-works/haiku/commit/0b3e554d54c59831a8ca722b3c8ae5be55e84950",
           "date": "2026-12-13T02:24:18Z",
           "subject": "sdhci: Let the ACPI poller rest even before the first interrupt"
+        },
+        {
+          "sha": "0459e1915a34b0e9870cb8d9a36d58445337d528",
+          "url": "https://github.com/airos-works/haiku/commit/0459e1915a34b0e9870cb8d9a36d58445337d528",
+          "date": "2026-12-13T06:18:24Z",
+          "subject": "Mobile Kit: Align thumb grips and focus rings, and clarify small icons"
+        },
+        {
+          "sha": "fbeb58ce1996e81b26c17bf1b8638e24e2cbdff5",
+          "url": "https://github.com/airos-works/haiku/commit/fbeb58ce1996e81b26c17bf1b8638e24e2cbdff5",
+          "date": "2026-12-13T06:28:07Z",
+          "subject": "Mobile Kit: Keep grid badges inside the tile and composite RGBA thumbnails"
+        },
+        {
+          "sha": "24e3a6a8d246f3ff0fdba57b9bbdc9295ea3b2ce",
+          "url": "https://github.com/airos-works/haiku/commit/24e3a6a8d246f3ff0fdba57b9bbdc9295ea3b2ce",
+          "date": "2026-12-13T09:44:46Z",
+          "subject": "Mobile Kit: Add touch controls, reversible gestures and visual tests"
+        },
+        {
+          "sha": "bd3715eebdbf4347fdf7958493d2e3d8347cfe7c",
+          "url": "https://github.com/airos-works/haiku/commit/bd3715eebdbf4347fdf7958493d2e3d8347cfe7c",
+          "date": "2026-12-13T10:22:42Z",
+          "subject": "Mobile Kit: Keep Compose clear of sheets and align details at fractional scales"
+        },
+        {
+          "sha": "637ce9314117f4703625e69d794cdb285216c988",
+          "url": "https://github.com/airos-works/haiku/commit/637ce9314117f4703625e69d794cdb285216c988",
+          "date": "2026-12-13T10:25:35Z",
+          "subject": "MobilePlayground: Scroll by whole banners above the folder drawer"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -20242,8 +20272,44 @@
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
       "ref": "main",
-      "head": "b659b5e3966d18c3c2bbda0b088d03f2e78993a5",
+      "head": "95d7d0e9c4ff9a983b51bcf61aab4630f01f5147",
       "commits": [
+        {
+          "sha": "95d7d0e9c4ff9a983b51bcf61aab4630f01f5147",
+          "url": "https://github.com/airos-works/airos-ci/commit/95d7d0e9c4ff9a983b51bcf61aab4630f01f5147",
+          "date": "2026-12-13T10:23:38Z",
+          "subject": "Apps: Pin the Mobile Kit drawer and fractional scaling updates"
+        },
+        {
+          "sha": "f52ade96ccb59f6b181347045822e6fce5257fad",
+          "url": "https://github.com/airos-works/airos-ci/commit/f52ade96ccb59f6b181347045822e6fce5257fad",
+          "date": "2026-12-13T10:12:23Z",
+          "subject": "Images: collect application guest tests and let active smoke suites finish"
+        },
+        {
+          "sha": "5c815f8e9b4c74d656d820f063e7fe4ad90eca15",
+          "url": "https://github.com/airos-works/airos-ci/commit/5c815f8e9b4c74d656d820f063e7fe4ad90eca15",
+          "date": "2026-12-13T09:46:44Z",
+          "subject": "Apps: Pin Mail, MSGA and Craft hosts to Mobile Kit 6"
+        },
+        {
+          "sha": "7498fd1f761b902ecadca48d3e7d3897c30d93ee",
+          "url": "https://github.com/airos-works/airos-ci/commit/7498fd1f761b902ecadca48d3e7d3897c30d93ee",
+          "date": "2026-12-13T09:08:04Z",
+          "subject": "x86_64: keep the installer's optional GCC in sync with gcc_syslibs"
+        },
+        {
+          "sha": "73fe97852f1e08bce6376fb39dc97842840995ba",
+          "url": "https://github.com/airos-works/airos-ci/commit/73fe97852f1e08bce6376fb39dc97842840995ba",
+          "date": "2026-12-13T06:30:54Z",
+          "subject": "Apps: Pin the Mobile Kit control and grid rendering fixes"
+        },
+        {
+          "sha": "37ed86cda046ad5f2a03d3d62ac632996e8da90e",
+          "url": "https://github.com/airos-works/airos-ci/commit/37ed86cda046ad5f2a03d3d62ac632996e8da90e",
+          "date": "2026-12-13T05:47:53Z",
+          "subject": "Summit deps: Scintilla and Lexilla built clean, so new flags reach them (summit#458)"
+        },
         {
           "sha": "b659b5e3966d18c3c2bbda0b088d03f2e78993a5",
           "url": "https://github.com/airos-works/airos-ci/commit/b659b5e3966d18c3c2bbda0b088d03f2e78993a5",
@@ -34961,8 +35027,44 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "429335f2d423a969841f1fa0b830ff2c21808d51",
+      "head": "09cd31214a60d62772276d623caee80b88a91b18",
       "commits": [
+        {
+          "sha": "33943d8a3b7b923aa19ec86dfed35097920ec71e",
+          "url": "https://github.com/airos-works/summit/commit/33943d8a3b7b923aa19ec86dfed35097920ec71e",
+          "date": "2026-12-13T10:23:00Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "eff65bee1cbbb09323a943254d54133d66ac625c",
+          "url": "https://github.com/airos-works/summit/commit/eff65bee1cbbb09323a943254d54133d66ac625c",
+          "date": "2026-12-13T09:46:14Z",
+          "subject": "Use a Mobile Kit 6 actions sheet and reversible download swipes"
+        },
+        {
+          "sha": "f72f1fe98c18317b25fd3322a651e3cbee7259d5",
+          "url": "https://github.com/airos-works/summit/commit/f72f1fe98c18317b25fd3322a651e3cbee7259d5",
+          "date": "2026-12-13T06:29:12Z",
+          "subject": "Sync Mobile Kit control and grid rendering"
+        },
+        {
+          "sha": "ebff412ee24e37f5110824a709ffdb44d906f626",
+          "url": "https://github.com/airos-works/summit/commit/ebff412ee24e37f5110824a709ffdb44d906f626",
+          "date": "2026-12-13T05:44:21Z",
+          "subject": "Content blocker: network rules routed by a word of the address"
+        },
+        {
+          "sha": "d50903522cb17a3ec8e60d8818302471a2e97b4e",
+          "url": "https://github.com/airos-works/summit/commit/d50903522cb17a3ec8e60d8818302471a2e97b4e",
+          "date": "2026-12-13T05:29:26Z",
+          "subject": "Docs: hiding lists' host table and 2 000-node DFAs on air/OS (X399) [skip ci]"
+        },
+        {
+          "sha": "7c3e2873bc91409d68e08d6b0160973951dfb3db",
+          "url": "https://github.com/airos-works/summit/commit/7c3e2873bc91409d68e08d6b0160973951dfb3db",
+          "date": "2026-12-13T04:52:44Z",
+          "subject": "Engine: Summit list libraries decoded on their thread"
+        },
         {
           "sha": "429335f2d423a969841f1fa0b830ff2c21808d51",
           "url": "https://github.com/airos-works/summit/commit/429335f2d423a969841f1fa0b830ff2c21808d51",
@@ -48989,8 +49091,32 @@
       "description": "Capture a screen, window or region. Add arrows, labels and markup, then save or copy.",
       "group": "Applications",
       "ref": "main",
-      "head": "1c6dab2854909134c8b8b919a5656ae50ac7ac5f",
+      "head": "f9af00d34da40c18a4bb83bc22659a42bf022159",
       "commits": [
+        {
+          "sha": "55bff5827a364cf642cf916861996695d9372657",
+          "url": "https://github.com/airos-works/airShot/commit/55bff5827a364cf642cf916861996695d9372657",
+          "date": "2026-12-13T10:23:11Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "d5e691c80f38b9b68c3522a46502bfaec407c038",
+          "url": "https://github.com/airos-works/airShot/commit/d5e691c80f38b9b68c3522a46502bfaec407c038",
+          "date": "2026-12-13T09:45:33Z",
+          "subject": "Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "3bf6686f9e0511f8ede798ba03b0f9dbbe0d6815",
+          "url": "https://github.com/airos-works/airShot/commit/3bf6686f9e0511f8ede798ba03b0f9dbbe0d6815",
+          "date": "2026-12-13T06:29:01Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "5a4f5ed496de4af86e3280482926014d31f50f41",
+          "url": "https://github.com/airos-works/airShot/commit/5a4f5ed496de4af86e3280482926014d31f50f41",
+          "date": "2026-12-13T06:20:31Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "af535028c9599bcf6ed8376ccc87032cca4b543b",
           "url": "https://github.com/airos-works/airShot/commit/af535028c9599bcf6ed8376ccc87032cca4b543b",
@@ -49109,8 +49235,32 @@
       "description": "A native movie player with a classic feel and hardware video decoding on supported devices.",
       "group": "Applications",
       "ref": "main",
-      "head": "b3bc588c89cb0c5efbba8de36f261abd2df49709",
+      "head": "9c8c49598d29d9178815677dc61d666ff93d8b0d",
       "commits": [
+        {
+          "sha": "640e7bb14da65d8aea8eaf5e8574484e3b290288",
+          "url": "https://github.com/airos-works/airTime/commit/640e7bb14da65d8aea8eaf5e8574484e3b290288",
+          "date": "2026-12-13T10:23:00Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "8e396247903ad9c129a69c89f2e65517e4d37c33",
+          "url": "https://github.com/airos-works/airTime/commit/8e396247903ad9c129a69c89f2e65517e4d37c33",
+          "date": "2026-12-13T09:45:27Z",
+          "subject": "Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "676abc6f38bf76d30b2344e7b840eec613528e5a",
+          "url": "https://github.com/airos-works/airTime/commit/676abc6f38bf76d30b2344e7b840eec613528e5a",
+          "date": "2026-12-13T06:29:01Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "4279515817df9ff6555155c7e49a72699aa7935f",
+          "url": "https://github.com/airos-works/airTime/commit/4279515817df9ff6555155c7e49a72699aa7935f",
+          "date": "2026-12-13T06:20:27Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "6cf93593c33013d17e80bc70d73bd964d38aa0b7",
           "url": "https://github.com/airos-works/airTime/commit/6cf93593c33013d17e80bc70d73bd964d38aa0b7",
@@ -49613,8 +49763,32 @@
       "description": "Your music library, playlists and Music Assistant streams in a native desktop player.",
       "group": "Applications",
       "ref": "main",
-      "head": "ea4959f9538aab638ce68552d40e5b110c590c9e",
+      "head": "10c8138181ae476715444c872e86449d87a55b7f",
       "commits": [
+        {
+          "sha": "a0bad728fd5c36527b284cafd5ab2e818a4a0480",
+          "url": "https://github.com/airos-works/amp/commit/a0bad728fd5c36527b284cafd5ab2e818a4a0480",
+          "date": "2026-12-13T10:22:55Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "47e5fa9a9aae3aad5b93e25325fab4119449bc83",
+          "url": "https://github.com/airos-works/amp/commit/47e5fa9a9aae3aad5b93e25325fab4119449bc83",
+          "date": "2026-12-13T09:45:12Z",
+          "subject": "Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "5a457c935b1812a2410648cc840cd5af64a9356a",
+          "url": "https://github.com/airos-works/amp/commit/5a457c935b1812a2410648cc840cd5af64a9356a",
+          "date": "2026-12-13T06:29:01Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "2ea716891dd43218ee1818411904404db4b3cff2",
+          "url": "https://github.com/airos-works/amp/commit/2ea716891dd43218ee1818411904404db4b3cff2",
+          "date": "2026-12-13T06:20:33Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "d0c9259c2c91f9a0262ad6bec854450d28f13411",
           "url": "https://github.com/airos-works/amp/commit/d0c9259c2c91f9a0262ad6bec854450d28f13411",
@@ -50153,8 +50327,32 @@
       "description": "Run Android apps in their own desktop windows: a full LineageOS Android, installed from .apk files and app bundles, with GPU acceleration.",
       "group": "Applications",
       "ref": "main",
-      "head": "fc8abaa69ebcfa348f6f4ee3b363dcd4f4082c24",
+      "head": "ec84ac349af1cb7961dfff28f2d3c6468be739a7",
       "commits": [
+        {
+          "sha": "8d3b07fec7f824503abca7dc3a87eae469845af5",
+          "url": "https://github.com/airos-works/airDroid/commit/8d3b07fec7f824503abca7dc3a87eae469845af5",
+          "date": "2026-12-13T10:23:11Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "8eac3183b9aaba7e72bdf0a02139a8c4c26d41b4",
+          "url": "https://github.com/airos-works/airDroid/commit/8eac3183b9aaba7e72bdf0a02139a8c4c26d41b4",
+          "date": "2026-12-13T09:45:10Z",
+          "subject": "Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "7e7dbc74e2687f9c2c086b2570d7bafbe9e53589",
+          "url": "https://github.com/airos-works/airDroid/commit/7e7dbc74e2687f9c2c086b2570d7bafbe9e53589",
+          "date": "2026-12-13T06:29:01Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "2454ec42c926cacb21d238791887e8908be98043",
+          "url": "https://github.com/airos-works/airDroid/commit/2454ec42c926cacb21d238791887e8908be98043",
+          "date": "2026-12-13T06:20:38Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "fc8abaa69ebcfa348f6f4ee3b363dcd4f4082c24",
           "url": "https://github.com/airos-works/airDroid/commit/fc8abaa69ebcfa348f6f4ee3b363dcd4f4082c24",
@@ -51161,8 +51359,32 @@
       "description": "An unofficial native port of Proton\u2019s VPN app: WireGuard or OpenVPN, Secure Core, NetShield, kill switch and port forwarding.",
       "group": "Applications",
       "ref": "main",
-      "head": "2eb7929a19561d86bab181b1409b15a7d087f3aa",
+      "head": "fe6b022f96b437dfa10ba6798999f8d22eae20d4",
       "commits": [
+        {
+          "sha": "2b0697fd5025be6a6df852f074e69bda7951f79c",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/2b0697fd5025be6a6df852f074e69bda7951f79c",
+          "date": "2026-12-13T10:23:22Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "5434e6365de21ebb1b6d99ddc741e5dd1d99dd9c",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/5434e6365de21ebb1b6d99ddc741e5dd1d99dd9c",
+          "date": "2026-12-13T09:45:30Z",
+          "subject": "Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "876f3164db1badfefe45e7a729c30465016de874",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/876f3164db1badfefe45e7a729c30465016de874",
+          "date": "2026-12-13T06:29:12Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "16ad04cf3199fc3a6a264b546e9089b0d69400e7",
+          "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/16ad04cf3199fc3a6a264b546e9089b0d69400e7",
+          "date": "2026-12-13T06:20:43Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "73a555fec160e9880c4fd20db2228747912a95cb",
           "url": "https://github.com/airos-works/proton-vpn-airos-app/commit/73a555fec160e9880c4fd20db2228747912a95cb",
@@ -51473,8 +51695,32 @@
       "description": "Write and lay out documents, work with DOCX, review changes and export to PDF.",
       "group": "Applications",
       "ref": "main",
-      "head": "9a426f13b4eb3f8926ea702030cc4674771f152c",
+      "head": "96827d468ee781723eef8afc6dc1d3609f5e4c5f",
       "commits": [
+        {
+          "sha": "96827d468ee781723eef8afc6dc1d3609f5e4c5f",
+          "url": "https://github.com/airos-works/wordcraft/commit/96827d468ee781723eef8afc6dc1d3609f5e4c5f",
+          "date": "2026-12-13T10:23:01Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "97811f6f981b4d64f253a13da6bf0f1ebacbc9d5",
+          "url": "https://github.com/airos-works/wordcraft/commit/97811f6f981b4d64f253a13da6bf0f1ebacbc9d5",
+          "date": "2026-12-13T09:45:16Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "88e072703c166e0b36b085d3176c0d8f32d6b542",
+          "url": "https://github.com/airos-works/wordcraft/commit/88e072703c166e0b36b085d3176c0d8f32d6b542",
+          "date": "2026-12-13T06:29:54Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "08bf035c7ea7bcd1a27a4968a0846efc7dca11ff",
+          "url": "https://github.com/airos-works/wordcraft/commit/08bf035c7ea7bcd1a27a4968a0846efc7dca11ff",
+          "date": "2026-12-13T06:20:25Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "9a426f13b4eb3f8926ea702030cc4674771f152c",
           "url": "https://github.com/airos-works/wordcraft/commit/9a426f13b4eb3f8926ea702030cc4674771f152c",
@@ -51707,8 +51953,32 @@
       "description": "Work with spreadsheets, formulas, charts and XLSX workbooks.",
       "group": "Applications",
       "ref": "main",
-      "head": "dba8bccf3e83a86357fc9c72731c62c6b19902c4",
+      "head": "dc16c35261d593704b1013332d6a8eca91b39c5d",
       "commits": [
+        {
+          "sha": "52765046256d73e0c04f0db9b329ac625d6e3bcd",
+          "url": "https://github.com/airos-works/gridcraft/commit/52765046256d73e0c04f0db9b329ac625d6e3bcd",
+          "date": "2026-12-13T10:22:50Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "c0b395aff13b8c2dd7d86ba0b8dbdeb050500a18",
+          "url": "https://github.com/airos-works/gridcraft/commit/c0b395aff13b8c2dd7d86ba0b8dbdeb050500a18",
+          "date": "2026-12-13T09:45:56Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "b1b897507d412c63ced07dba2bc18221a6ab4e5f",
+          "url": "https://github.com/airos-works/gridcraft/commit/b1b897507d412c63ced07dba2bc18221a6ab4e5f",
+          "date": "2026-12-13T06:29:34Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "1a0b9975098925a72ff23e099af7eb75ba4636de",
+          "url": "https://github.com/airos-works/gridcraft/commit/1a0b9975098925a72ff23e099af7eb75ba4636de",
+          "date": "2026-12-13T06:20:43Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "d95e79ed7babd0737368610f8505d1b3a53c0b65",
           "url": "https://github.com/airos-works/gridcraft/commit/d95e79ed7babd0737368610f8505d1b3a53c0b65",
@@ -51803,8 +52073,32 @@
       "description": "Create PPTX presentations with slides, notes, transitions and a native fullscreen slide show.",
       "group": "Applications",
       "ref": "main",
-      "head": "bc2bce63142ada7cee929bf7429943ebd494b067",
+      "head": "8bbea49dbbb50e7948d366533d6af7c0fb099efc",
       "commits": [
+        {
+          "sha": "61a13b39bdfbd58b5d7b8d847e23a2fd4e08abf8",
+          "url": "https://github.com/airos-works/deckcraft/commit/61a13b39bdfbd58b5d7b8d847e23a2fd4e08abf8",
+          "date": "2026-12-13T10:22:55Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "80d4a01738af62c634c17e098adaf6bd68beb972",
+          "url": "https://github.com/airos-works/deckcraft/commit/80d4a01738af62c634c17e098adaf6bd68beb972",
+          "date": "2026-12-13T09:45:10Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "24e2807b012b9aa934151d2f7954448f2312aa25",
+          "url": "https://github.com/airos-works/deckcraft/commit/24e2807b012b9aa934151d2f7954448f2312aa25",
+          "date": "2026-12-13T06:29:17Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "8a6a183082abfcb545839c21c2ead0bc9a158c80",
+          "url": "https://github.com/airos-works/deckcraft/commit/8a6a183082abfcb545839c21c2ead0bc9a158c80",
+          "date": "2026-12-13T06:20:19Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "d60040be7b785f8556e5145f5dd99e2ec7169cc1",
           "url": "https://github.com/airos-works/deckcraft/commit/d60040be7b785f8556e5145f5dd99e2ec7169cc1",
@@ -52001,8 +52295,56 @@
       "description": "Read, annotate and edit PDFs, organize pages and fill forms; includes a command-line tool.",
       "group": "Applications",
       "ref": "main",
-      "head": "aa5a4bfa92643cca49c18b17f7c9c4424de71172",
+      "head": "bdd398b1fd1a0207d180c86f017c3fe8495221f4",
       "commits": [
+        {
+          "sha": "97cac67dfc220f73d95f3f8a091b72b7db7db9ac",
+          "url": "https://github.com/airos-works/pdfcraft/commit/97cac67dfc220f73d95f3f8a091b72b7db7db9ac",
+          "date": "2026-12-13T10:23:07Z",
+          "subject": "Merge pull request #13 from airos-works/chore/mobile-kit-scale"
+        },
+        {
+          "sha": "59410773d12d9feee0a695af08d42dc708beff47",
+          "url": "https://github.com/airos-works/pdfcraft/commit/59410773d12d9feee0a695af08d42dc708beff47",
+          "date": "2026-12-13T10:22:58Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "a0291bea65063c92acf2cdaf64b4f52cad418322",
+          "url": "https://github.com/airos-works/pdfcraft/commit/a0291bea65063c92acf2cdaf64b4f52cad418322",
+          "date": "2026-12-13T09:45:29Z",
+          "subject": "Merge pull request #12 from airos-works/chore/mobile-kit-6"
+        },
+        {
+          "sha": "6231debd642854f4a796e37eb9ada959afd664ed",
+          "url": "https://github.com/airos-works/pdfcraft/commit/6231debd642854f4a796e37eb9ada959afd664ed",
+          "date": "2026-12-13T09:45:10Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "33874de4edab53b9e51ca3205f4508b138548902",
+          "url": "https://github.com/airos-works/pdfcraft/commit/33874de4edab53b9e51ca3205f4508b138548902",
+          "date": "2026-12-13T06:29:43Z",
+          "subject": "Merge pull request #11 from airos-works/chore/mobile-kit-grid"
+        },
+        {
+          "sha": "ab4e62b462a5abf5b25867f697da07ff87fbf320",
+          "url": "https://github.com/airos-works/pdfcraft/commit/ab4e62b462a5abf5b25867f697da07ff87fbf320",
+          "date": "2026-12-13T06:29:36Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "f45e01bc47022e12059b62ed276926f64d994774",
+          "url": "https://github.com/airos-works/pdfcraft/commit/f45e01bc47022e12059b62ed276926f64d994774",
+          "date": "2026-12-13T06:20:42Z",
+          "subject": "Merge pull request #10 from airos-works/chore/mobile-kit-polish"
+        },
+        {
+          "sha": "af69fa04d2a3f58a87a4dd45738b2e222d8db5d1",
+          "url": "https://github.com/airos-works/pdfcraft/commit/af69fa04d2a3f58a87a4dd45738b2e222d8db5d1",
+          "date": "2026-12-13T06:20:19Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "aa5a4bfa92643cca49c18b17f7c9c4424de71172",
           "url": "https://github.com/airos-works/pdfcraft/commit/aa5a4bfa92643cca49c18b17f7c9c4424de71172",
@@ -52181,8 +52523,32 @@
       "description": "Edit layered images with brushes, masks and adjustments, in 8, 16 or 32 bits per channel, and open PSD files.",
       "group": "Applications",
       "ref": "main",
-      "head": "dbfb66c3ab3a8a88a32ed639a07cacdf9f81a075",
+      "head": "ee945e70d3c55ab42eb73d535923d586848bf7fb",
       "commits": [
+        {
+          "sha": "7e4a8c211146b69d2d4fce3475fb06275145b497",
+          "url": "https://github.com/airos-works/photocraft/commit/7e4a8c211146b69d2d4fce3475fb06275145b497",
+          "date": "2026-12-13T10:23:18Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "dc4e86015e6e517dd1ffee9286c578f9afaffe50",
+          "url": "https://github.com/airos-works/photocraft/commit/dc4e86015e6e517dd1ffee9286c578f9afaffe50",
+          "date": "2026-12-13T09:45:22Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "d562f7f7ffab2d2acc30f94725b7f7b37444c7de",
+          "url": "https://github.com/airos-works/photocraft/commit/d562f7f7ffab2d2acc30f94725b7f7b37444c7de",
+          "date": "2026-12-13T06:29:40Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "58d62167c7bc54f9497daea132e3245f512f6230",
+          "url": "https://github.com/airos-works/photocraft/commit/58d62167c7bc54f9497daea132e3245f512f6230",
+          "date": "2026-12-13T06:20:27Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "dbfb66c3ab3a8a88a32ed639a07cacdf9f81a075",
           "url": "https://github.com/airos-works/photocraft/commit/dbfb66c3ab3a8a88a32ed639a07cacdf9f81a075",
@@ -52421,8 +52787,32 @@
       "description": "Organize a photo library and develop RAW files non-destructively, with presets, masks and history; hands photos to PhotoCraft.",
       "group": "Applications",
       "ref": "main",
-      "head": "568c51d43b4e259f7fbf9f2399a626182584de48",
+      "head": "b18761b6e5e9fdb58a73e4b0b98ba11504a556a3",
       "commits": [
+        {
+          "sha": "368dec23407959e5168fe193e1b8ca19c3934a49",
+          "url": "https://github.com/airos-works/lightcraft/commit/368dec23407959e5168fe193e1b8ca19c3934a49",
+          "date": "2026-12-13T10:23:12Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "882e9a6b5ab28643c945db99ead9466b794e1b56",
+          "url": "https://github.com/airos-works/lightcraft/commit/882e9a6b5ab28643c945db99ead9466b794e1b56",
+          "date": "2026-12-13T09:45:28Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "02efba647dd198e65f450035f65aa1f374104a30",
+          "url": "https://github.com/airos-works/lightcraft/commit/02efba647dd198e65f450035f65aa1f374104a30",
+          "date": "2026-12-13T06:29:46Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "9ec045c170aee20660ddea805f455c28065639c8",
+          "url": "https://github.com/airos-works/lightcraft/commit/9ec045c170aee20660ddea805f455c28065639c8",
+          "date": "2026-12-13T06:21:28Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "568c51d43b4e259f7fbf9f2399a626182584de48",
           "url": "https://github.com/airos-works/lightcraft/commit/568c51d43b4e259f7fbf9f2399a626182584de48",
@@ -52601,8 +52991,56 @@
       "description": "Draw vector illustrations with paths, type, gradients and artboards; import and export SVG and PDF, and print through the Be print kit.",
       "group": "Applications",
       "ref": "main",
-      "head": "db0bcdb4e1de223e29efeab57b479da3b437ad17",
+      "head": "988d3d5e59df309827f1d6b842056e684e9c69ef",
       "commits": [
+        {
+          "sha": "d8648dab206426fbe487a163976bb77f049dac72",
+          "url": "https://github.com/airos-works/vectorcraft/commit/d8648dab206426fbe487a163976bb77f049dac72",
+          "date": "2026-12-13T10:23:16Z",
+          "subject": "Merge pull request #5 from airos-works/chore/mobile-kit-scale"
+        },
+        {
+          "sha": "699730fd71187193e26ccb6e3702f18f95bf4907",
+          "url": "https://github.com/airos-works/vectorcraft/commit/699730fd71187193e26ccb6e3702f18f95bf4907",
+          "date": "2026-12-13T10:23:06Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "a4b56326cab6ce3ed9010e8744bf4feecf851f65",
+          "url": "https://github.com/airos-works/vectorcraft/commit/a4b56326cab6ce3ed9010e8744bf4feecf851f65",
+          "date": "2026-12-13T09:45:44Z",
+          "subject": "Merge pull request #4 from airos-works/chore/mobile-kit-6"
+        },
+        {
+          "sha": "0c9fdc4f9c8ec5ed2a5ea985bb6a4fc2794ed579",
+          "url": "https://github.com/airos-works/vectorcraft/commit/0c9fdc4f9c8ec5ed2a5ea985bb6a4fc2794ed579",
+          "date": "2026-12-13T09:45:27Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "ccefbb4616960b940618c33cc2837e033065b558",
+          "url": "https://github.com/airos-works/vectorcraft/commit/ccefbb4616960b940618c33cc2837e033065b558",
+          "date": "2026-12-13T06:29:57Z",
+          "subject": "Merge pull request #3 from airos-works/chore/mobile-kit-grid"
+        },
+        {
+          "sha": "c315f60db21a3759dd12b9c664008b0f36ee98e6",
+          "url": "https://github.com/airos-works/vectorcraft/commit/c315f60db21a3759dd12b9c664008b0f36ee98e6",
+          "date": "2026-12-13T06:29:49Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "1da851ce1910c3b0586250e421e3bf73b5c213c5",
+          "url": "https://github.com/airos-works/vectorcraft/commit/1da851ce1910c3b0586250e421e3bf73b5c213c5",
+          "date": "2026-12-13T06:20:42Z",
+          "subject": "Merge pull request #2 from airos-works/chore/mobile-kit-polish"
+        },
+        {
+          "sha": "87ded2e163ae00e0a9af0f756e8d84eeeae9dce4",
+          "url": "https://github.com/airos-works/vectorcraft/commit/87ded2e163ae00e0a9af0f756e8d84eeeae9dce4",
+          "date": "2026-12-13T06:20:19Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "db0bcdb4e1de223e29efeab57b479da3b437ad17",
           "url": "https://github.com/airos-works/vectorcraft/commit/db0bcdb4e1de223e29efeab57b479da3b437ad17",
@@ -52703,8 +53141,56 @@
       "description": "Animate titles and composite motion graphics with layers, keyframes, expressions, about 280 GPU effects and Roto Brush.",
       "group": "Applications",
       "ref": "main",
-      "head": "846c53badf2209e3c838d1e481e476728f7dbb2b",
+      "head": "82239c55418c0d60e6aa55de53c501496638454a",
       "commits": [
+        {
+          "sha": "d0158d0c44c0d557c793d90963b2a654640c0919",
+          "url": "https://github.com/airos-works/effectcraft/commit/d0158d0c44c0d557c793d90963b2a654640c0919",
+          "date": "2026-12-13T10:23:22Z",
+          "subject": "Merge pull request #5 from airos-works/chore/mobile-kit-scale"
+        },
+        {
+          "sha": "dbba2442c153edb2038fd64e096f84f6aab156fa",
+          "url": "https://github.com/airos-works/effectcraft/commit/dbba2442c153edb2038fd64e096f84f6aab156fa",
+          "date": "2026-12-13T10:23:14Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "565b7e998ff73c62930043e862f66fe6d9f07661",
+          "url": "https://github.com/airos-works/effectcraft/commit/565b7e998ff73c62930043e862f66fe6d9f07661",
+          "date": "2026-12-13T09:46:14Z",
+          "subject": "Merge pull request #4 from airos-works/chore/mobile-kit-6"
+        },
+        {
+          "sha": "d3ba6fa89d1497d70322f61f481ba6ec3be7cd01",
+          "url": "https://github.com/airos-works/effectcraft/commit/d3ba6fa89d1497d70322f61f481ba6ec3be7cd01",
+          "date": "2026-12-13T09:46:02Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "63c6f165c2781cfd1317fb0df73b710c65d8f945",
+          "url": "https://github.com/airos-works/effectcraft/commit/63c6f165c2781cfd1317fb0df73b710c65d8f945",
+          "date": "2026-12-13T06:30:40Z",
+          "subject": "Merge pull request #3 from airos-works/chore/mobile-kit-grid"
+        },
+        {
+          "sha": "cef60d435e15028faae2a4e42280e1ef79ce3904",
+          "url": "https://github.com/airos-works/effectcraft/commit/cef60d435e15028faae2a4e42280e1ef79ce3904",
+          "date": "2026-12-13T06:30:32Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "2e998257772a30df778316be7375d81b31a005d6",
+          "url": "https://github.com/airos-works/effectcraft/commit/2e998257772a30df778316be7375d81b31a005d6",
+          "date": "2026-12-13T06:24:30Z",
+          "subject": "Merge pull request #2 from airos-works/chore/mobile-kit-polish"
+        },
+        {
+          "sha": "f0d7b386a4a571d7d2d4772747f8a40df18d6c3e",
+          "url": "https://github.com/airos-works/effectcraft/commit/f0d7b386a4a571d7d2d4772747f8a40df18d6c3e",
+          "date": "2026-12-13T06:24:08Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "846c53badf2209e3c838d1e481e476728f7dbb2b",
           "url": "https://github.com/airos-works/effectcraft/commit/846c53badf2209e3c838d1e481e476728f7dbb2b",
@@ -52775,8 +53261,56 @@
       "description": "Edit video on a multitrack timeline with effects, colour, an audio mixer, captions and voice-over, and export finished films.",
       "group": "Applications",
       "ref": "main",
-      "head": "18d2ea7e8ce1792bb4f519c7e344be40ad2e757c",
+      "head": "5f525bab10fc0d253bbe67e2966288ade673892a",
       "commits": [
+        {
+          "sha": "1ae55e301045c3ae317a6c70907fe4de99650d46",
+          "url": "https://github.com/airos-works/filmcraft/commit/1ae55e301045c3ae317a6c70907fe4de99650d46",
+          "date": "2026-12-13T10:23:07Z",
+          "subject": "Merge pull request #5 from airos-works/chore/mobile-kit-scale"
+        },
+        {
+          "sha": "310892fdb3b7eddc44f3b054325c852a0f9ca97c",
+          "url": "https://github.com/airos-works/filmcraft/commit/310892fdb3b7eddc44f3b054325c852a0f9ca97c",
+          "date": "2026-12-13T10:22:50Z",
+          "subject": "HAIKU: Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "42f140631dd6d48fa2cd7c29edc930d63983d7c2",
+          "url": "https://github.com/airos-works/filmcraft/commit/42f140631dd6d48fa2cd7c29edc930d63983d7c2",
+          "date": "2026-12-13T09:45:36Z",
+          "subject": "Merge pull request #4 from airos-works/chore/mobile-kit-6"
+        },
+        {
+          "sha": "4083b024c58b669f944211a53a503000d258dfe9",
+          "url": "https://github.com/airos-works/filmcraft/commit/4083b024c58b669f944211a53a503000d258dfe9",
+          "date": "2026-12-13T09:45:18Z",
+          "subject": "HAIKU: Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "f73c266897dc6eb46b7b9d5a632445e41d19606a",
+          "url": "https://github.com/airos-works/filmcraft/commit/f73c266897dc6eb46b7b9d5a632445e41d19606a",
+          "date": "2026-12-13T06:29:26Z",
+          "subject": "Merge pull request #3 from airos-works/chore/mobile-kit-grid"
+        },
+        {
+          "sha": "e10c7281ca2bafda9faf2d9887f96766249607cb",
+          "url": "https://github.com/airos-works/filmcraft/commit/e10c7281ca2bafda9faf2d9887f96766249607cb",
+          "date": "2026-12-13T06:29:17Z",
+          "subject": "HAIKU: Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "700e68a9720127c47c8840112dab2d4c661c8b34",
+          "url": "https://github.com/airos-works/filmcraft/commit/700e68a9720127c47c8840112dab2d4c661c8b34",
+          "date": "2026-12-13T06:20:42Z",
+          "subject": "Merge pull request #2 from airos-works/chore/mobile-kit-polish"
+        },
+        {
+          "sha": "8b1d63d6c95bd38ce9f188c982f23e189bdb89e5",
+          "url": "https://github.com/airos-works/filmcraft/commit/8b1d63d6c95bd38ce9f188c982f23e189bdb89e5",
+          "date": "2026-12-13T06:20:19Z",
+          "subject": "HAIKU: Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "18d2ea7e8ce1792bb4f519c7e344be40ad2e757c",
           "url": "https://github.com/airos-works/filmcraft/commit/18d2ea7e8ce1792bb4f519c7e344be40ad2e757c",
@@ -52853,8 +53387,32 @@
       "description": "Native email client that replaces Haiku\u2019s Mail in x86-64 images.",
       "group": "Applications",
       "ref": "main",
-      "head": "483c01b560c02ccb5cb1768528601a1ed99a5a26",
+      "head": "09492243f109df82df80a388b997a7c16e54408a",
       "commits": [
+        {
+          "sha": "09492243f109df82df80a388b997a7c16e54408a",
+          "url": "https://github.com/airos-works/mail/commit/09492243f109df82df80a388b997a7c16e54408a",
+          "date": "2026-12-13T10:22:55Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "bda4c2ef56525cce12394d796654fb5f238d216b",
+          "url": "https://github.com/airos-works/mail/commit/bda4c2ef56525cce12394d796654fb5f238d216b",
+          "date": "2026-12-13T09:45:16Z",
+          "subject": "Use Mobile Kit 6 swipe actions with Undo for Archive and Trash"
+        },
+        {
+          "sha": "55d720b995070ccc378c44ae279813d0141edb4a",
+          "url": "https://github.com/airos-works/mail/commit/55d720b995070ccc378c44ae279813d0141edb4a",
+          "date": "2026-12-13T06:29:06Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "3ff11e0575a987ce5b772bd8848cf93b5c5e073b",
+          "url": "https://github.com/airos-works/mail/commit/3ff11e0575a987ce5b772bd8848cf93b5c5e073b",
+          "date": "2026-12-13T06:20:33Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "483c01b560c02ccb5cb1768528601a1ed99a5a26",
           "url": "https://github.com/airos-works/mail/commit/483c01b560c02ccb5cb1768528601a1ed99a5a26",
@@ -52979,8 +53537,32 @@
       "description": "Native code editor, Git tools and terminal.",
       "group": "Applications",
       "ref": "main",
-      "head": "5bf4f5c6dfd82ae2fdeb44c4358442cfd1e5e63c",
+      "head": "e57c72b3d5f33fa77a2af311a4b68c1dd2731933",
       "commits": [
+        {
+          "sha": "35d2c47245aa81c1add05e674608ebdc2637bd8d",
+          "url": "https://github.com/airos-works/kiri/commit/35d2c47245aa81c1add05e674608ebdc2637bd8d",
+          "date": "2026-12-13T10:23:17Z",
+          "subject": "Sync Mobile Kit sheet layout and fractional rendering fixes"
+        },
+        {
+          "sha": "feaeb5515469eade68ea14ac529799267a04bb9c",
+          "url": "https://github.com/airos-works/kiri/commit/feaeb5515469eade68ea14ac529799267a04bb9c",
+          "date": "2026-12-13T09:45:18Z",
+          "subject": "Update native controls to Mobile Kit 6"
+        },
+        {
+          "sha": "02f7187a342674545df40b195bf2fde28c05b606",
+          "url": "https://github.com/airos-works/kiri/commit/02f7187a342674545df40b195bf2fde28c05b606",
+          "date": "2026-12-13T06:29:06Z",
+          "subject": "Sync Mobile Kit grid badge and thumbnail fixes"
+        },
+        {
+          "sha": "308d16402eaffc80ccca8ade97ed645e3897c5c3",
+          "url": "https://github.com/airos-works/kiri/commit/308d16402eaffc80ccca8ade97ed645e3897c5c3",
+          "date": "2026-12-13T06:20:43Z",
+          "subject": "Update Mobile Kit thumb, focus and keyboard rendering"
+        },
         {
           "sha": "69b699faaf01ed28da90aa9828e8a2afff0a1e3c",
           "url": "https://github.com/airos-works/kiri/commit/69b699faaf01ed28da90aa9828e8a2afff0a1e3c",
@@ -57496,55 +58078,55 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-13T00:54:33Z",
+      "published": "2026-12-13T15:16:17Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261212.1717-1-arm64.hpkg",
-          "size": 21342892,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261212.1717-1-arm64.hpkg",
-          "digest": "sha256:33aab4b5a0d3b005cb5901850808c7d4aa9dd97cf9e635d81e91f372c9a4d42c"
+          "name": "summit-0.1.0.git20261213.1023-1-arm64.hpkg",
+          "size": 21417292,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261213.1023-1-arm64.hpkg",
+          "digest": "sha256:917108c5431bc091271c1699604d037bfffd0ee81e746b0a95daadb084296aeb"
         },
         {
-          "name": "summit-0.1.0.git20261212.1717-1-x86_64.hpkg",
-          "size": 21676814,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261212.1717-1-x86_64.hpkg",
-          "digest": "sha256:e10b195eca5677dbbdfe0795b11d3cea1ce0aac64dd7ac8cceb53d959a0353ff"
+          "name": "summit-0.1.0.git20261213.1023-1-x86_64.hpkg",
+          "size": 21761377,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261213.1023-1-x86_64.hpkg",
+          "digest": "sha256:02fa4d671552da6b97ec3b806f1f68cd4a9ff010e6e1d3a635f347cfeff4c088"
         },
         {
-          "name": "summit_tor-0.4.9.18-4-arm64.hpkg",
-          "size": 6901909,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-4-arm64.hpkg",
-          "digest": "sha256:11124acb9c841343e24a8804728d508f57b78076b527c9dcc852f015f79478c8"
+          "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
+          "size": 6901930,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-arm64.hpkg",
+          "digest": "sha256:00d322cc50a944282f1a64b0ae2f0ac22b2294506e8b3a8625b0b3f9ad98b4b8"
         },
         {
-          "name": "summit_tor-0.4.9.18-4-x86_64.hpkg",
-          "size": 7731244,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-4-x86_64.hpkg",
-          "digest": "sha256:c8f0ec8513c1689d415445db26aa4cd6c9effde6598d6774d63d11f828574a1d"
+          "name": "summit_tor-0.4.9.18-5-x86_64.hpkg",
+          "size": 7731245,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-x86_64.hpkg",
+          "digest": "sha256:7d58e4e1b890386914cd61265f56f852dc9a6ee5849702ea6a640d5a25644536"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261212.1717-1-arm64.hpkg",
-          "size": 109976224,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261212.1717-1-arm64.hpkg",
-          "digest": "sha256:c12a202125fda4fcfadc4f7df9bb99b2228790ad7a6b118880757f5210a4e858"
+          "name": "summit_webkit-1.10.1.git20261213.1023-1-arm64.hpkg",
+          "size": 109905603,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261213.1023-1-arm64.hpkg",
+          "digest": "sha256:93a9920962f724c24782320275f613ea22ba7593b58fa701e80f8fc1fdc9dcd2"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261212.1717-1-x86_64.hpkg",
-          "size": 109504263,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261212.1717-1-x86_64.hpkg",
-          "digest": "sha256:a8381caf362046e08d906dff97013a27b820b8899e98edec633a6e02277234b8"
+          "name": "summit_webkit-1.10.1.git20261213.1023-1-x86_64.hpkg",
+          "size": 109469302,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261213.1023-1-x86_64.hpkg",
+          "digest": "sha256:8d0eba2642fbc0844c4dffdb082d70f452e868915b03a734c66b71296af09ad7"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261212.1717-1-arm64.hpkg",
-          "size": 845114,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261212.1717-1-arm64.hpkg",
-          "digest": "sha256:b3fec6addb5be041cd803dc3e17c6a433f8ca8e52b5153a2bbe9f24ffd8c1346"
+          "name": "summit_webkitlegacy-1.10.1.git20261213.1023-1-arm64.hpkg",
+          "size": 858505,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261213.1023-1-arm64.hpkg",
+          "digest": "sha256:8ef84c62e8f0bca0303e5bfe5cad2d7b7442a5e08fba804af83e1497555c80d7"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261212.1717-1-x86_64.hpkg",
-          "size": 898379,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261212.1717-1-x86_64.hpkg",
-          "digest": "sha256:577b4965677568118853161f855f3a3abad214463ef1689194f02491795c4435"
+          "name": "summit_webkitlegacy-1.10.1.git20261213.1023-1-x86_64.hpkg",
+          "size": 897887,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261213.1023-1-x86_64.hpkg",
+          "digest": "sha256:c94b8898fddac18743d56d70276a93e9f71529646dc95ef5578dcc68439c90cb"
         }
       ]
     },
@@ -57553,19 +58135,19 @@
       "repo": "airShot",
       "description": "Capture a screen, window or region. Add arrows, labels and markup, then save or copy.",
       "release": "https://github.com/airos-works/airShot/releases/tag/latest",
-      "published": "2026-12-13T04:10:51Z",
+      "published": "2026-12-13T11:04:37Z",
       "assets": [
         {
-          "name": "airshot-0.1.0.beta-13-arm64.hpkg",
-          "size": 562518,
-          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-13-arm64.hpkg",
-          "digest": "sha256:a1b44eaf175a43d0bef44f477565f1947c846f468ac13f4b2bd7aed2e4b37510"
+          "name": "airshot-0.1.0.beta-17-arm64.hpkg",
+          "size": 563850,
+          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-17-arm64.hpkg",
+          "digest": "sha256:e00bf1c29e27a72be2014cecc2b734030428c0970086fa777c618572975d4374"
         },
         {
-          "name": "airshot-0.1.0.beta-13-x86_64.hpkg",
-          "size": 583217,
-          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-13-x86_64.hpkg",
-          "digest": "sha256:2fa8cb6b711b87aee1e9f5861f6b5276c9f85380a0bab08adae72a47dc3b3d32"
+          "name": "airshot-0.1.0.beta-17-x86_64.hpkg",
+          "size": 582927,
+          "browser_download_url": "https://github.com/airos-works/airShot/releases/download/latest/airshot-0.1.0.beta-17-x86_64.hpkg",
+          "digest": "sha256:726c8c1c2579faee3e59af1d85385234212e62936550939d336fb88f374da342"
         }
       ]
     },
@@ -57574,19 +58156,19 @@
       "repo": "airTime",
       "description": "A native movie player with a classic feel and hardware video decoding on supported devices.",
       "release": "https://github.com/airos-works/airTime/releases/tag/latest",
-      "published": "2026-12-13T04:10:50Z",
+      "published": "2026-12-13T11:04:40Z",
       "assets": [
         {
-          "name": "airtime-1.0.0-44-arm64.hpkg",
-          "size": 699848,
-          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-44-arm64.hpkg",
-          "digest": "sha256:eec33ae694c7d16aae08086a743af9129bbfcc79ec7d2eda0d309c9acea11876"
+          "name": "airtime-1.0.0-48-arm64.hpkg",
+          "size": 706753,
+          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-48-arm64.hpkg",
+          "digest": "sha256:8814e5c8e397958f06bf99ae7a594d27c4d8bb5855e08550566a81bb3b0c175f"
         },
         {
-          "name": "airtime-1.0.0-44-x86_64.hpkg",
-          "size": 751582,
-          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-44-x86_64.hpkg",
-          "digest": "sha256:37f2a4c26d173b16bbc213ea42e22cf87a3cf5c1e0abb3d322e1622ff4baafc7"
+          "name": "airtime-1.0.0-48-x86_64.hpkg",
+          "size": 755055,
+          "browser_download_url": "https://github.com/airos-works/airTime/releases/download/latest/airtime-1.0.0-48-x86_64.hpkg",
+          "digest": "sha256:2031532932fe1253fe24c9910c446f5f315dfc2809574c292c3365e48589b474"
         }
       ]
     },
@@ -57595,19 +58177,19 @@
       "repo": "amp",
       "description": "Your music library, playlists and Music Assistant streams in a native desktop player.",
       "release": "https://github.com/airos-works/amp/releases/tag/latest",
-      "published": "2026-12-13T04:11:00Z",
+      "published": "2026-12-13T11:04:46Z",
       "assets": [
         {
-          "name": "amp-0.3.5.alpha-25-arm64.hpkg",
-          "size": 1371700,
-          "browser_download_url": "https://github.com/airos-works/amp/releases/download/latest/amp-0.3.5.alpha-25-arm64.hpkg",
-          "digest": "sha256:bde68c23a91992d61361ba68c6b9adecb0a4e7825a5ecfe3ed08b320b31c2a01"
+          "name": "amp-0.3.5.alpha-29-arm64.hpkg",
+          "size": 1376522,
+          "browser_download_url": "https://github.com/airos-works/amp/releases/download/latest/amp-0.3.5.alpha-29-arm64.hpkg",
+          "digest": "sha256:ee96240e7cd3ebc539db1c65387eb2fe2a987341f6e7e325c2cb59ff5d0249fc"
         },
         {
-          "name": "amp-0.3.5.alpha-25-x86_64.hpkg",
-          "size": 1447291,
-          "browser_download_url": "https://github.com/airos-works/amp/releases/download/latest/amp-0.3.5.alpha-25-x86_64.hpkg",
-          "digest": "sha256:fcc9a0e8efb5894e5066dd1b3c6fa9dfe2e29c7a6e5a0fcfde5c23ed15aaeaf9"
+          "name": "amp-0.3.5.alpha-29-x86_64.hpkg",
+          "size": 1453103,
+          "browser_download_url": "https://github.com/airos-works/amp/releases/download/latest/amp-0.3.5.alpha-29-x86_64.hpkg",
+          "digest": "sha256:01dc089bf7d53f5c5cc7daebab451402f0a4724906736c36047a04e209ed2ff2"
         }
       ]
     },
@@ -57660,13 +58242,13 @@
       "description": "Run Android apps in their own desktop windows: a full LineageOS Android, installed from .apk files and app bundles, with GPU acceleration.",
       "note": "Included in x86-64 airOS system images. Needs a processor with hardware virtualization (Intel VT-x or AMD-V). The first start downloads Android (about 800 MB). Apps must include x86-64 code: ARM-only apps are refused.",
       "release": "https://github.com/airos-works/airDroid/releases/tag/latest",
-      "published": "2026-12-05T05:07:28Z",
+      "published": "2026-12-13T14:45:38Z",
       "assets": [
         {
-          "name": "airdroid-0.1.0-206-x86_64.hpkg",
-          "size": 28945459,
-          "browser_download_url": "https://github.com/airos-works/airDroid/releases/download/latest/airdroid-0.1.0-206-x86_64.hpkg",
-          "digest": "sha256:ace986cfb357efd32b86d41d5ab5e176787f26b614faf509142d95f25b9f8542"
+          "name": "airdroid-0.1.0-213-x86_64.hpkg",
+          "size": 29133403,
+          "browser_download_url": "https://github.com/airos-works/airDroid/releases/download/latest/airdroid-0.1.0-213-x86_64.hpkg",
+          "digest": "sha256:9b909d7320b53f6d845ad56cec3ffe36e88a41dbee8a19c76779ea12f147cb57"
         }
       ]
     },
@@ -57719,19 +58301,19 @@
       "description": "An unofficial native port of Proton\u2019s VPN app: WireGuard or OpenVPN, Secure Core, NetShield, kill switch and port forwarding.",
       "note": "Alpha community port, not supported by Proton AG. Requires a Proton account.",
       "release": "https://github.com/airos-works/proton-vpn-airos-app/releases/tag/latest",
-      "published": "2026-12-13T04:12:03Z",
+      "published": "2026-12-13T11:05:47Z",
       "assets": [
         {
-          "name": "proton_vpn-0.1.0.alpha-7-arm64.hpkg",
-          "size": 4751163,
-          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-7-arm64.hpkg",
-          "digest": "sha256:1682948d9e97ea80e2fe59d92a319ba784fef5af80484547e2dadbd972219704"
+          "name": "proton_vpn-0.1.0.alpha-11-arm64.hpkg",
+          "size": 4766709,
+          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-11-arm64.hpkg",
+          "digest": "sha256:35ff9718df96507342a370cc665e0e0395d64b6fefcd62a5d9c6aa474967ffef"
         },
         {
-          "name": "proton_vpn-0.1.0.alpha-7-x86_64.hpkg",
-          "size": 2334684,
-          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-7-x86_64.hpkg",
-          "digest": "sha256:9b2b985f10297dd6c74e0e456ee66b566c13cfd9f56bdb80b83bc0a72d59eed0"
+          "name": "proton_vpn-0.1.0.alpha-11-x86_64.hpkg",
+          "size": 2354870,
+          "browser_download_url": "https://github.com/airos-works/proton-vpn-airos-app/releases/download/latest/proton_vpn-0.1.0.alpha-11-x86_64.hpkg",
+          "digest": "sha256:c2d7e48721af29156e7137cf142f97b8bb20fe26e9a1f6d2077ba162f4d599b8"
         }
       ]
     },
@@ -57792,19 +58374,19 @@
       "description": "Work with spreadsheets, formulas, charts and XLSX workbooks.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/gridcraft/releases/tag/latest",
-      "published": "2026-12-13T04:12:35Z",
+      "published": "2026-12-13T14:52:30Z",
       "assets": [
         {
-          "name": "gridcraft-0.16.0.airos1-7-arm64.hpkg",
-          "size": 18289818,
-          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.16.0.airos1-7-arm64.hpkg",
-          "digest": "sha256:d68f0d1879a05f6c1db0347069b034b8c7b55a4ccd8c4704abeccea70f36c31b"
+          "name": "gridcraft-0.16.0.airos1-11-arm64.hpkg",
+          "size": 18293860,
+          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.16.0.airos1-11-arm64.hpkg",
+          "digest": "sha256:4b93399dc3bc4fc7d5c983953b8a0c447ee5e57ffb3b0bf7973caf05781f3033"
         },
         {
-          "name": "gridcraft-0.16.0.airos1-7-x86_64.hpkg",
-          "size": 19437304,
-          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.16.0.airos1-7-x86_64.hpkg",
-          "digest": "sha256:3f3378c08213477ca507b44e3815e7f94c841e045dc20ec1643c3f7dae8f9c78"
+          "name": "gridcraft-0.16.0.airos1-11-x86_64.hpkg",
+          "size": 19453674,
+          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.16.0.airos1-11-x86_64.hpkg",
+          "digest": "sha256:e94388bcbdc2b7acd5c73a2d9c0155ae840c905189daeddede948001137e9543"
         }
       ]
     },
@@ -57814,19 +58396,19 @@
       "description": "Create PPTX presentations with slides, notes, transitions and a native fullscreen slide show.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/deckcraft/releases/tag/latest",
-      "published": "2026-12-13T04:28:06Z",
+      "published": "2026-12-13T15:14:50Z",
       "assets": [
         {
-          "name": "deckcraft-0.15.0.airos1-5-arm64.hpkg",
-          "size": 23146501,
-          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-5-arm64.hpkg",
-          "digest": "sha256:00aa7a8a1755960b8a088659fdc981ff0e0bffb484a417c41b0f6061a898978e"
+          "name": "deckcraft-0.15.0.airos1-9-arm64.hpkg",
+          "size": 23147310,
+          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-9-arm64.hpkg",
+          "digest": "sha256:d78aed580d648e33c9513f3ae2a7aa1b4aba08718edca4cd2039f79ac24ec09b"
         },
         {
-          "name": "deckcraft-0.15.0.airos1-5-x86_64.hpkg",
-          "size": 24593197,
-          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-5-x86_64.hpkg",
-          "digest": "sha256:83b5dbec90f027de3b3251c88b648746a29b4d18d3999b2dcd2d2158c14a6efe"
+          "name": "deckcraft-0.15.0.airos1-9-x86_64.hpkg",
+          "size": 24579769,
+          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-9-x86_64.hpkg",
+          "digest": "sha256:4ca43893906c7e0e628c52b5f1577badd96dd851d0adecca7ca806aca2638c5b"
         }
       ]
     },
@@ -57836,19 +58418,19 @@
       "description": "Read, annotate and edit PDFs, organize pages and fill forms; includes a command-line tool.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/pdfcraft/releases/tag/latest",
-      "published": "2026-12-03T08:58:23Z",
+      "published": "2026-12-13T15:55:29Z",
       "assets": [
         {
-          "name": "pdfcraft-0.18.0.airos1-4-arm64.hpkg",
-          "size": 41632635,
-          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.18.0.airos1-4-arm64.hpkg",
-          "digest": "sha256:08154e0ccd6aeb2051d55a9a9ff819ff0ed1c057f054770052ae343a52e9c722"
+          "name": "pdfcraft-0.18.0.airos1-9-arm64.hpkg",
+          "size": 41690066,
+          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.18.0.airos1-9-arm64.hpkg",
+          "digest": "sha256:e62e8e6f02f1e380b2d6699ae1973e903dc0e26c3c3a8029a8d7f5f8461badae"
         },
         {
-          "name": "pdfcraft-0.18.0.airos1-4-x86_64.hpkg",
-          "size": 44985351,
-          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.18.0.airos1-4-x86_64.hpkg",
-          "digest": "sha256:61f7b22c3e9fe0b4001eda4f1d4678340ec0813222395b4515d25255636552ad"
+          "name": "pdfcraft-0.18.0.airos1-9-x86_64.hpkg",
+          "size": 45013925,
+          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.18.0.airos1-9-x86_64.hpkg",
+          "digest": "sha256:96717ae7f1f3d3c54838b3004577ddda8b0dd170e4e8c143a625b0cfc14b90ab"
         }
       ]
     },
@@ -57858,19 +58440,19 @@
       "description": "Edit layered images with brushes, masks and adjustments, in 8, 16 or 32 bits per channel, and open PSD files.",
       "note": "Early port drawn with Vulkan on a hardware driver, falling back to the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/photocraft/releases/tag/latest",
-      "published": "2026-12-03T12:03:43Z",
+      "published": "2026-12-13T16:15:25Z",
       "assets": [
         {
-          "name": "photocraft-0.20.1.airos1-9-arm64.hpkg",
-          "size": 66307584,
-          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.20.1.airos1-9-arm64.hpkg",
-          "digest": "sha256:73bb804c92e738e63dd6cf0ce7b6128b3561604619f6579a6c3dd865388580bb"
+          "name": "photocraft-0.20.1.airos1-14-arm64.hpkg",
+          "size": 66359216,
+          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.20.1.airos1-14-arm64.hpkg",
+          "digest": "sha256:78b1797ba786641c0814b207c6bc861d4d4da0a2e2c0314ec6930afaa9218253"
         },
         {
-          "name": "photocraft-0.20.1.airos1-9-x86_64.hpkg",
-          "size": 69069757,
-          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.20.1.airos1-9-x86_64.hpkg",
-          "digest": "sha256:6b9261410a7687da301d82098016e898e29ab6c1e7dc5281bca5b57fc53f1463"
+          "name": "photocraft-0.20.1.airos1-14-x86_64.hpkg",
+          "size": 69130449,
+          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.20.1.airos1-14-x86_64.hpkg",
+          "digest": "sha256:78b4d75d6ba49b018b55d447984b72d9601bd425ae204b8e0e369a015dc1b62c"
         }
       ]
     },
@@ -57880,19 +58462,19 @@
       "description": "Organize a photo library and develop RAW files non-destructively, with presets, masks and history; hands photos to PhotoCraft.",
       "note": "Early port using Vulkan compute on a hardware driver, falling back to the CPU. AI models are not bundled. Also included in airOS system images.",
       "release": "https://github.com/airos-works/lightcraft/releases/tag/latest",
-      "published": "2026-12-03T06:33:07Z",
+      "published": "2026-12-13T15:47:39Z",
       "assets": [
         {
-          "name": "lightcraft-0.18.0.airos1-5-arm64.hpkg",
-          "size": 56955652,
-          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-5-arm64.hpkg",
-          "digest": "sha256:0c1de7b93718ee729ec42ffd997b16fc20dde157e348e911b601c026eb0257f1"
+          "name": "lightcraft-0.18.0.airos1-10-arm64.hpkg",
+          "size": 57047257,
+          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-10-arm64.hpkg",
+          "digest": "sha256:aa137ec0c332b7f81cfe05bba8ef4c9c33711990614bb4806d5ba325f30521a0"
         },
         {
-          "name": "lightcraft-0.18.0.airos1-5-x86_64.hpkg",
-          "size": 59037977,
-          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-5-x86_64.hpkg",
-          "digest": "sha256:ab861b0348350886872837fd169b08da4adc593df049cdb545936a8298612883"
+          "name": "lightcraft-0.18.0.airos1-10-x86_64.hpkg",
+          "size": 59108033,
+          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-10-x86_64.hpkg",
+          "digest": "sha256:0e5693fdd6ea1d04f9a1f51144f2b5c3726f7fde9707d76615c02c7406f37dc8"
         }
       ]
     },
@@ -57902,19 +58484,19 @@
       "description": "Draw vector illustrations with paths, type, gradients and artboards; import and export SVG and PDF, and print through the Be print kit.",
       "note": "Early port with a Vulkan-drawn interface on a hardware driver, falling back to the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/vectorcraft/releases/tag/latest",
-      "published": "2026-12-03T12:50:54Z",
+      "published": "2026-12-13T14:04:55Z",
       "assets": [
         {
-          "name": "vectorcraft-0.21.0.airos1-5-arm64.hpkg",
-          "size": 75471470,
-          "browser_download_url": "https://github.com/airos-works/vectorcraft/releases/download/latest/vectorcraft-0.21.0.airos1-5-arm64.hpkg",
-          "digest": "sha256:063370f556fa55f5d78d78aa36414c999d21fbfbff496a87148423b516fc6552"
+          "name": "vectorcraft-0.21.0.airos1-10-arm64.hpkg",
+          "size": 75506477,
+          "browser_download_url": "https://github.com/airos-works/vectorcraft/releases/download/latest/vectorcraft-0.21.0.airos1-10-arm64.hpkg",
+          "digest": "sha256:dba6471ca2a55c2bcf674841f35eb34d60f61bcc1885cca2990280a6b2c6916b"
         },
         {
-          "name": "vectorcraft-0.21.0.airos1-5-x86_64.hpkg",
-          "size": 78506620,
-          "browser_download_url": "https://github.com/airos-works/vectorcraft/releases/download/latest/vectorcraft-0.21.0.airos1-5-x86_64.hpkg",
-          "digest": "sha256:2406ddb45e4ba28132f5979ad9bca73c41f70b45c3cc7b3ec6169b5278e1d3d3"
+          "name": "vectorcraft-0.21.0.airos1-10-x86_64.hpkg",
+          "size": 78503872,
+          "browser_download_url": "https://github.com/airos-works/vectorcraft/releases/download/latest/vectorcraft-0.21.0.airos1-10-x86_64.hpkg",
+          "digest": "sha256:7fee5ca92fbe0cea7f201f7e2861c885a91eb32b1bbd884b134c335d1739888f"
         }
       ]
     },
@@ -57924,19 +58506,19 @@
       "description": "Animate titles and composite motion graphics with layers, keyframes, expressions, about 280 GPU effects and Roto Brush.",
       "note": "Early port drawing, compositing and exporting with Vulkan on a hardware driver, falling back to the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/effectcraft/releases/tag/latest",
-      "published": "2026-12-03T11:22:30Z",
+      "published": "2026-12-13T15:23:25Z",
       "assets": [
         {
-          "name": "effectcraft-0.21.0.airos1-3-arm64.hpkg",
-          "size": 35499436,
-          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.21.0.airos1-3-arm64.hpkg",
-          "digest": "sha256:c64ab239a8f3becd604e172d9f166a0884af00659b3ebf5610ec491030be7687"
+          "name": "effectcraft-0.21.0.airos1-8-arm64.hpkg",
+          "size": 35537407,
+          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.21.0.airos1-8-arm64.hpkg",
+          "digest": "sha256:ac6a9d8de3c78986c1e8aef3ae4bb72d1e59aee785b57fcccd6f101a9638fd42"
         },
         {
-          "name": "effectcraft-0.21.0.airos1-3-x86_64.hpkg",
-          "size": 37844881,
-          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.21.0.airos1-3-x86_64.hpkg",
-          "digest": "sha256:18d125a0e411e9aeb0262f0eee11e0c53b5cee410e940bcab95a29a56e5d65e6"
+          "name": "effectcraft-0.21.0.airos1-8-x86_64.hpkg",
+          "size": 37887402,
+          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.21.0.airos1-8-x86_64.hpkg",
+          "digest": "sha256:7bd1c5cbda33bc64d913d634a27463ef32920bb3b33f8b3e7c98958f425f94be"
         }
       ]
     },
@@ -57946,19 +58528,19 @@
       "description": "Edit video on a multitrack timeline with effects, colour, an audio mixer, captions and voice-over, and export finished films.",
       "note": "Early port compositing and exporting with Vulkan on a hardware driver, falling back to the CPU; NVDEC hardware decoding on NVIDIA. Speech transcription and neural voices are off. Also included in airOS system images.",
       "release": "https://github.com/airos-works/filmcraft/releases/tag/latest",
-      "published": "2026-12-03T08:41:45Z",
+      "published": "2026-12-13T13:08:42Z",
       "assets": [
         {
-          "name": "filmcraft-0.17.0.airos1-4-arm64.hpkg",
-          "size": 53692583,
-          "browser_download_url": "https://github.com/airos-works/filmcraft/releases/download/latest/filmcraft-0.17.0.airos1-4-arm64.hpkg",
-          "digest": "sha256:b5deea0e476dee5b9facd5bb577444dba0ba11548e8716e3ccea0f982e15edff"
+          "name": "filmcraft-0.17.0.airos1-9-arm64.hpkg",
+          "size": 53734775,
+          "browser_download_url": "https://github.com/airos-works/filmcraft/releases/download/latest/filmcraft-0.17.0.airos1-9-arm64.hpkg",
+          "digest": "sha256:58c2a7ba10bffafcecb894e8007111b8fd2e1865d907bd53794048f8fdc58f8d"
         },
         {
-          "name": "filmcraft-0.17.0.airos1-4-x86_64.hpkg",
-          "size": 55266647,
-          "browser_download_url": "https://github.com/airos-works/filmcraft/releases/download/latest/filmcraft-0.17.0.airos1-4-x86_64.hpkg",
-          "digest": "sha256:6eb936a8a7407a329a434142787d49a1a4020d46b6811cb4ec2ffc614e69f14a"
+          "name": "filmcraft-0.17.0.airos1-9-x86_64.hpkg",
+          "size": 55307313,
+          "browser_download_url": "https://github.com/airos-works/filmcraft/releases/download/latest/filmcraft-0.17.0.airos1-9-x86_64.hpkg",
+          "digest": "sha256:64069d262927956514a1b2618a36b2a8db3432cf815771637ddff765acbc9fa0"
         }
       ]
     }
@@ -57966,138 +58548,138 @@
   "images": [
     {
       "target": "x86_64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261212081234-55a050aeed",
-      "published": "2026-12-12T08:23:59Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261213142132-637ce93141",
+      "published": "2026-12-13T14:30:21Z",
       "assets": [
         {
           "name": "airos-x86_64.iso.xz",
-          "size": 2125892384,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261212081234-55a050aeed/airos-x86_64.iso.xz",
-          "digest": "sha256:358c140070fe3b5b595244396b943a2d3b401f2a3e194e62922bd9add61effa5"
+          "size": 2146869836,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261213142132-637ce93141/airos-x86_64.iso.xz",
+          "digest": "sha256:667faaff2ab673a12f31510784984b3c489f6133397f522d1065822619bde7ae"
         },
         {
           "name": "airos-x86_64.iso.xz.sha256",
           "size": 86,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261212081234-55a050aeed/airos-x86_64.iso.xz.sha256",
-          "digest": "sha256:aa90eee31047453cf882b36a8bef91150d7ee3681cb269204e301d3ec0dc5ce9"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261213142132-637ce93141/airos-x86_64.iso.xz.sha256",
+          "digest": "sha256:013ee0fb6383cc9ac8cacd434036059f540d2e30caa5fb248f3be3fcfbeb5e24"
         },
         {
           "name": "manifest.json",
-          "size": 21539,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261212081234-55a050aeed/manifest.json",
-          "digest": "sha256:6a646cb2a86c8a3d610c562d6cd5c1c4f9e7ce5d172cde153c8594c39c3f8fc0"
+          "size": 21759,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261213142132-637ce93141/manifest.json",
+          "digest": "sha256:d41a834edd9eaa51509a2ec9c83ed55cb5107ab90ffb909a292660b77a4b5720"
         }
       ]
     },
     {
       "target": "arm64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261213041003-7222a91663",
-      "published": "2026-12-13T04:16:56Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261213145022-637ce93141",
+      "published": "2026-12-13T14:55:50Z",
       "assets": [
         {
           "name": "airos-arm64.iso.xz",
-          "size": 1573024644,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261213041003-7222a91663/airos-arm64.iso.xz",
-          "digest": "sha256:b5c36b6ad06ef7e7daae1de61fa62fcb9382841f521d4979d4d0da6bb8426b04"
+          "size": 1571286008,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261213145022-637ce93141/airos-arm64.iso.xz",
+          "digest": "sha256:a6bd27b24a30e4e51fbf1001abaa63f12f4c46a855b5571440fcf96063bd4c6f"
         },
         {
           "name": "airos-arm64.iso.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261213041003-7222a91663/airos-arm64.iso.xz.sha256",
-          "digest": "sha256:f2dea4b95529b3c4e9fa5418728f84ceb9a9765961427f12c88ab6b3b1f32ed4"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261213145022-637ce93141/airos-arm64.iso.xz.sha256",
+          "digest": "sha256:d9a365b6b63cd38db6660c749ee312229df5d2e116d84f12e63817ffbe804f44"
         },
         {
           "name": "manifest.json",
-          "size": 21280,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261213041003-7222a91663/manifest.json",
-          "digest": "sha256:268c5157eb7441ff05e2b4b8f784fb39d783978b1048935ab9199bc10be0458b"
+          "size": 21287,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261213145022-637ce93141/manifest.json",
+          "digest": "sha256:4580d38283a6d5ae85a57bbf544f666837e82736b6f0de0a0366533886712570"
         }
       ]
     },
     {
       "target": "rpi4",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261213021348-7222a91663",
-      "published": "2026-12-13T02:18:51Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261213143937-637ce93141",
+      "published": "2026-12-13T14:42:46Z",
       "assets": [
         {
           "name": "airos-rpi4.img.xz",
-          "size": 1566834740,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261213021348-7222a91663/airos-rpi4.img.xz",
-          "digest": "sha256:59ccbf3137b154a23c589d03ced66e1b37c8661deca68b69ca68b3f0aad0e040"
+          "size": 1562682252,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261213143937-637ce93141/airos-rpi4.img.xz",
+          "digest": "sha256:79964163a7ce6dd47fabb7c21ad05588b2efc9705e5a065af4a364a758afee2d"
         },
         {
           "name": "airos-rpi4.img.xz.sha256",
           "size": 84,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261213021348-7222a91663/airos-rpi4.img.xz.sha256",
-          "digest": "sha256:bcf5d1d07d8fbc8942265dbd2a4e6949437b9967ee87416bc656de8443c4dc0a"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261213143937-637ce93141/airos-rpi4.img.xz.sha256",
+          "digest": "sha256:24e457c7c9153162127cf5b0fcb64a74084d761d92ce31252b704354436df46d"
         },
         {
           "name": "manifest.json",
-          "size": 19129,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261213021348-7222a91663/manifest.json",
-          "digest": "sha256:efd9d9658866fd671abcaab4a0966689785150210f98d70062b13a21d8be23a8"
+          "size": 19137,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261213143937-637ce93141/manifest.json",
+          "digest": "sha256:191aec64ce6808dca10c3f3177b3b75cc25a68d1d3f662dce15ecef5b8c258e4"
         }
       ]
     },
     {
       "target": "cubie",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261213013323-7222a91663",
-      "published": "2026-12-13T01:40:18Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261213133337-637ce93141",
+      "published": "2026-12-13T13:41:47Z",
       "assets": [
         {
           "name": "airos-cubie.img.xz",
-          "size": 1566003944,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261213013323-7222a91663/airos-cubie.img.xz",
-          "digest": "sha256:7b405a491b3319514308802d665a5a78412b7c15c5b1b09e06ad56fd28a2ce81"
+          "size": 1561803276,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261213133337-637ce93141/airos-cubie.img.xz",
+          "digest": "sha256:21d56f9c382a7c10c1cdd6ef6522c789c5c27818009e9ef19023c00dd0cd132e"
         },
         {
           "name": "airos-cubie.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261213013323-7222a91663/airos-cubie.img.xz.sha256",
-          "digest": "sha256:87f1b540f387f41b0cb480b863396d256845f7350ae44907c00bfd1c44363ccd"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261213133337-637ce93141/airos-cubie.img.xz.sha256",
+          "digest": "sha256:9690520648261e5d89e6b6392ad7661e59ea362b701e65f5029ec88dfab5e2c0"
         },
         {
           "name": "manifest.json",
-          "size": 22702,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261213013323-7222a91663/manifest.json",
-          "digest": "sha256:d56a94518d9f4ca417058783398d70160c1ad8d6db9a7607058f1d4e35bd4c6c"
+          "size": 22709,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261213133337-637ce93141/manifest.json",
+          "digest": "sha256:4a6078c6faedd9b371e0dc87f2c5957b443cc2603ebb1ef23237823f61fe1f85"
         }
       ]
     },
     {
       "target": "apple",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-apple-20261212083655-55a050aeed",
-      "published": "2026-12-12T08:41:57Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-apple-20261213150100-637ce93141",
+      "published": "2026-12-13T15:06:12Z",
       "assets": [
         {
           "name": "airos-apple-loader.efi",
           "size": 1474984,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261212083655-55a050aeed/airos-apple-loader.efi",
-          "digest": "sha256:08b54e98403b899981e823cb2e80a341240ba7f0d2015163b8bfc2ca2f8b888a"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261213150100-637ce93141/airos-apple-loader.efi",
+          "digest": "sha256:356320f8cdd27b33b733cc4503a17e7a53020bc46b659292fb5d52e44bcd31cd"
         },
         {
           "name": "airos-apple-loader.efi.sha256",
           "size": 89,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261212083655-55a050aeed/airos-apple-loader.efi.sha256",
-          "digest": "sha256:b82c5f36c33193302dac309806d3e549d798868c738cf7d502028a6f384c70b7"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261213150100-637ce93141/airos-apple-loader.efi.sha256",
+          "digest": "sha256:11da56b61af50dad7c978a79439e0d59be43214345d8229318a098d63cfcd5be"
         },
         {
           "name": "airos-apple.img.xz",
-          "size": 1565203072,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261212083655-55a050aeed/airos-apple.img.xz",
-          "digest": "sha256:d0fbcf5163fc0553314b8c580f5c2194fb949b9dc35a7d758bf9f8331ac5e6d4"
+          "size": 1561402732,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261213150100-637ce93141/airos-apple.img.xz",
+          "digest": "sha256:79a499e04f26faa1d46f0d1428704d6da3bee34a55d21f10795696e861e10511"
         },
         {
           "name": "airos-apple.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261212083655-55a050aeed/airos-apple.img.xz.sha256",
-          "digest": "sha256:6c0f39eb8d880bfee61265f67f518f0e68cb3b265f56199e8ea48a5c1fb2f0fa"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261213150100-637ce93141/airos-apple.img.xz.sha256",
+          "digest": "sha256:d6e0fcc89ac9c0eb03ede414a4e4798a512e629d23ce569d250056979d2be20b"
         },
         {
           "name": "manifest.json",
-          "size": 21279,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261212083655-55a050aeed/manifest.json",
-          "digest": "sha256:89eb185da3c005ad6b25d1b1d78727e4857154c32c058a56314e6f213fb729a0"
+          "size": 21287,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261213150100-637ce93141/manifest.json",
+          "digest": "sha256:21e8b2429c14f9aff27b09b8d7451562795048c3aad35c357d46f9c66ee60d29"
         }
       ]
     }
