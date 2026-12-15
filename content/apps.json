@@ -279,6 +279,10 @@
           "href": "https://github.com/airos-works/summit/releases/tag/latest-haiku"
         },
         {
+          "label": "Get Summit for Linux ↗",
+          "href": "https://summitbrowser.works/download/#linux"
+        },
+        {
           "label": "More about Summit →",
           "href": "https://summitbrowser.works"
         }

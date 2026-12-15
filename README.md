@@ -38,6 +38,9 @@ both from the repository's actual Pages configuration.
   "More about Summit" go to Summit's own website, https://summitbrowser.works (`SUMMIT_SITE` in
   `scripts/build.py`). Summit's features, compatibility scores and builds are presented there, not
   here; `summit/` is only a redirect to that site for old links. The Apps page keeps Summit's tab.
+  Its Linux packages (.deb for Ubuntu and Debian, .rpm for Fedora) are linked, from the Apps tab
+  and the downloads page, to that site's download page (`/download/#linux`), which Summit's
+  Linux CI keeps current.
 - Apps: eight categories as tabs (Office Suite, Media Tools, Developer, Summit Browser,
   Proton, Everyday, Emulation and System), each tab and app row showing the apps' own icons.
   Emulation holds airDroid (Android apps in their own windows), with a "How it works" strip
