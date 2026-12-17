@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T21:13:00+00:00",
-  "ci_head": "26b85ccb9a0e97d2771c0a941cfe32e59d4bfd4b",
+  "updated": "2026-12-17T06:04:20+00:00",
+  "ci_head": "cffee590ad5a17bc76236665325b179c72f827e1",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -10,7 +10,7 @@
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
       "ref": "master",
-      "head": "bd5101e9b76790cf97d34b93aa32b06a7eafb5d0",
+      "head": "3bebb2cb085e853d9d9738df792704230f9902fc",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -20573,6 +20573,18 @@
           "url": "https://github.com/airos-works/haiku/commit/bd5101e9b76790cf97d34b93aa32b06a7eafb5d0",
           "date": "2026-12-16T21:02:38Z",
           "subject": "tools: add Claude Code skills for air/OS desktop and mobile UI"
+        },
+        {
+          "sha": "e6cc474e67e21c7ed19ebe74d6ef0ff520c9c351",
+          "url": "https://github.com/airos-works/haiku/commit/e6cc474e67e21c7ed19ebe74d6ef0ff520c9c351",
+          "date": "2026-12-17T00:05:01Z",
+          "subject": "pci, freebsd_network: follow docks that come and go without a native connection manager"
+        },
+        {
+          "sha": "3bebb2cb085e853d9d9738df792704230f9902fc",
+          "url": "https://github.com/airos-works/haiku/commit/3bebb2cb085e853d9d9738df792704230f9902fc",
+          "date": "2026-12-17T00:05:02Z",
+          "subject": "pci, freebsd_network: give dock windows back and find a redocked adapter fast"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -20584,8 +20596,14 @@
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
       "ref": "main",
-      "head": "26b85ccb9a0e97d2771c0a941cfe32e59d4bfd4b",
+      "head": "cffee590ad5a17bc76236665325b179c72f827e1",
       "commits": [
+        {
+          "sha": "cffee590ad5a17bc76236665325b179c72f827e1",
+          "url": "https://github.com/airos-works/airos-ci/commit/cffee590ad5a17bc76236665325b179c72f827e1",
+          "date": "2026-12-16T21:32:21Z",
+          "subject": "Images: leave pgAdmin 4 out of the x86_64 image"
+        },
         {
           "sha": "26b85ccb9a0e97d2771c0a941cfe32e59d4bfd4b",
           "url": "https://github.com/airos-works/airos-ci/commit/26b85ccb9a0e97d2771c0a941cfe32e59d4bfd4b",
@@ -35501,8 +35519,38 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "776553f79ade2c4f5202a9945ac3760c06586a5f",
+      "head": "9d88c8ce1d76f9108e5d32fcc78a6baec96ef92f",
       "commits": [
+        {
+          "sha": "101ad0529cef06a219d22cbab6b4125485be708e",
+          "url": "https://github.com/airos-works/summit/commit/101ad0529cef06a219d22cbab6b4125485be708e",
+          "date": "2026-12-17T05:29:01Z",
+          "subject": "Ask to install from every store extension page with a modal dialog"
+        },
+        {
+          "sha": "773130aea3b911bcc9e5061c4c8f4527b6f1dc53",
+          "url": "https://github.com/airos-works/summit/commit/773130aea3b911bcc9e5061c4c8f4527b6f1dc53",
+          "date": "2026-12-17T05:11:45Z",
+          "subject": "Android: Share goes straight to the share sheet; a Firefox-style \u22ee menu holds the rest"
+        },
+        {
+          "sha": "af9e9b83d43475666ca76a0ca8c6b9e205edf80b",
+          "url": "https://github.com/airos-works/summit/commit/af9e9b83d43475666ca76a0ca8c6b9e205edf80b",
+          "date": "2026-12-17T00:46:14Z",
+          "subject": "Lay out the vertical tab sidebar as Arc's, with a draggable edge"
+        },
+        {
+          "sha": "6c712308d14fc4e6fb09dbb8faa9f472d6cc6885",
+          "url": "https://github.com/airos-works/summit/commit/6c712308d14fc4e6fb09dbb8faa9f472d6cc6885",
+          "date": "2026-12-16T23:01:21Z",
+          "subject": "Support reviewed WebExtension installs and actions on Windows"
+        },
+        {
+          "sha": "707825dbea264cfdda4c4ab3d008ed697ff4f79f",
+          "url": "https://github.com/airos-works/summit/commit/707825dbea264cfdda4c4ab3d008ed697ff4f79f",
+          "date": "2026-12-16T21:49:50Z",
+          "subject": "Save the Android profile after a toolbar bookmark or Reading List edit"
+        },
         {
           "sha": "b10378f341fd504c9a6746bb0ab935594a164d5b",
           "url": "https://github.com/airos-works/summit/commit/b10378f341fd504c9a6746bb0ab935594a164d5b",
@@ -59968,55 +60016,55 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-16T20:28:30Z",
+      "published": "2026-12-17T01:51:27Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261216.1746-1-arm64.hpkg",
-          "size": 33764571,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261216.1746-1-arm64.hpkg",
-          "digest": "sha256:7555f8e46dcfc8a6812ca6e023db99c185b6d387708f334713978bc3198e153e"
+          "name": "summit-0.1.0.git20261217.0046-1-arm64.hpkg",
+          "size": 33804839,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261217.0046-1-arm64.hpkg",
+          "digest": "sha256:fbb7ffcbdb4f08ea74f7ed77f6b52121cc48139f3686a9faed3726ec846a26a9"
         },
         {
-          "name": "summit-0.1.0.git20261216.1746-1-x86_64.hpkg",
-          "size": 35164081,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261216.1746-1-x86_64.hpkg",
-          "digest": "sha256:7e41c606205aa1819b659fe19057be5b1455920b3506e3b4c1a2c09b51f64692"
+          "name": "summit-0.1.0.git20261217.0046-1-x86_64.hpkg",
+          "size": 35153233,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261217.0046-1-x86_64.hpkg",
+          "digest": "sha256:313fb8078a83995d5bf25e6387aefa0adfa935684f5191ac5e3f8579779667a1"
         },
         {
           "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
-          "size": 6901921,
+          "size": 6901922,
           "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-arm64.hpkg",
-          "digest": "sha256:35f3908e2013914070bc51c79065a47b91cc14d52529c8c9f582d82d250e2e91"
+          "digest": "sha256:11ae49d21c7182602f14dcc125af2420df3708ba9360cec50bbb8bd4d5a5650d"
         },
         {
           "name": "summit_tor-0.4.9.18-5-x86_64.hpkg",
           "size": 7731235,
           "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-x86_64.hpkg",
-          "digest": "sha256:f0bf65d268da745498f81c4b73e26f74fad65afd3de773d942b894fe03285c14"
+          "digest": "sha256:59680e699f65bec647edb2feab741af06caa0c72686bb3926439ed88e7b938dd"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261216.1746-1-arm64.hpkg",
-          "size": 110671905,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261216.1746-1-arm64.hpkg",
-          "digest": "sha256:17196aa004eb44654c7d045e02b2974b89c247a890950eaf36a2676b7bc8f259"
+          "name": "summit_webkit-1.10.1.git20261217.0046-1-arm64.hpkg",
+          "size": 110684224,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261217.0046-1-arm64.hpkg",
+          "digest": "sha256:b1c5229d7d46cb3742ca4e650a7b760404f77673fac3e8767ff0ea0b0f82f778"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261216.1746-1-x86_64.hpkg",
-          "size": 111584564,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261216.1746-1-x86_64.hpkg",
-          "digest": "sha256:e19932231597a09cb61ca2aabef39ea46a410c764ade6cf3f8ec6ff0b774cbcb"
+          "name": "summit_webkit-1.10.1.git20261217.0046-1-x86_64.hpkg",
+          "size": 111564880,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261217.0046-1-x86_64.hpkg",
+          "digest": "sha256:7496cc60037bcb28f88ad5423c2bcf6b9597bbe48c9e31be95443e7a6ae0a2a5"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261216.1746-1-arm64.hpkg",
-          "size": 858519,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261216.1746-1-arm64.hpkg",
-          "digest": "sha256:5d63baeff2c2c66aaff131d33a1fb89b92646859d65dda35881f4d5aed868bff"
+          "name": "summit_webkitlegacy-1.10.1.git20261217.0046-1-arm64.hpkg",
+          "size": 858531,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261217.0046-1-arm64.hpkg",
+          "digest": "sha256:cb8885074f566b1c70602a9631934407c5a77778e1ae655e473aa7323cfc9cef"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261216.1746-1-x86_64.hpkg",
-          "size": 901571,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261216.1746-1-x86_64.hpkg",
-          "digest": "sha256:a5bc6a31f3984bcd14ca90cfaf7dacd73a139d49873486dae0dd1447556c2941"
+          "name": "summit_webkitlegacy-1.10.1.git20261217.0046-1-x86_64.hpkg",
+          "size": 901572,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261217.0046-1-x86_64.hpkg",
+          "digest": "sha256:88a8eee207c295e93f1c4f2383b9c5a073f2f8be9ce08c42d8676db043eda6fe"
         }
       ]
     },
@@ -60438,138 +60486,138 @@
   "images": [
     {
       "target": "x86_64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261215020454-04337216f5",
-      "published": "2026-12-15T02:14:03Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261217004047-3bebb2cb08",
+      "published": "2026-12-17T00:52:18Z",
       "assets": [
         {
           "name": "airos-x86_64.iso.xz",
-          "size": 2147352952,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261215020454-04337216f5/airos-x86_64.iso.xz",
-          "digest": "sha256:dcfe3461479b3dc50bf43bffcdfa7d6b443a20abc12e8852bdb04dacf19a267b"
+          "size": 1984367228,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261217004047-3bebb2cb08/airos-x86_64.iso.xz",
+          "digest": "sha256:b3cab28a9cf3622f43734d383059c7666e610e7b1a98bc4238a606a1e92a73d8"
         },
         {
           "name": "airos-x86_64.iso.xz.sha256",
           "size": 86,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261215020454-04337216f5/airos-x86_64.iso.xz.sha256",
-          "digest": "sha256:50dcb812c64b2be228bf3a0038d58c22ac118273239cb35e96a5664a289cae0d"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261217004047-3bebb2cb08/airos-x86_64.iso.xz.sha256",
+          "digest": "sha256:61a2c7b1b770ccd9bc188fa4b13c81ed93b221b2c084c319a443b2c6fe5c8514"
         },
         {
           "name": "manifest.json",
-          "size": 21759,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261215020454-04337216f5/manifest.json",
-          "digest": "sha256:4fe5010e4eb3c065600d846a06f936f00f17b570dcb8a196696d8476784c3568"
+          "size": 20159,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261217004047-3bebb2cb08/manifest.json",
+          "digest": "sha256:e999b879f4973c618b698ed6ce3a80e3b991b834691a596aca49bd2edbbc791e"
         }
       ]
     },
     {
       "target": "arm64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261216141740-e83c7eabaa",
-      "published": "2026-12-16T14:24:28Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261217010454-3bebb2cb08",
+      "published": "2026-12-17T01:10:28Z",
       "assets": [
         {
           "name": "airos-arm64.iso.xz",
-          "size": 1583378372,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261216141740-e83c7eabaa/airos-arm64.iso.xz",
-          "digest": "sha256:319977fc2220819f6848209a2974d780849c636261a046751382bac3853564da"
+          "size": 1585387304,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261217010454-3bebb2cb08/airos-arm64.iso.xz",
+          "digest": "sha256:888004f824816e80282d0e60fa437855c5750f8efbb170f052e4b62130b7bedd"
         },
         {
           "name": "airos-arm64.iso.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261216141740-e83c7eabaa/airos-arm64.iso.xz.sha256",
-          "digest": "sha256:61eaeca01f200be1560c71777203615ae2785085bc500485f0f7f05bd6641b71"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261217010454-3bebb2cb08/airos-arm64.iso.xz.sha256",
+          "digest": "sha256:379674c117b239747c15d185b7e3272ec3df11f2fc265e68ce3880aefb7cf32f"
         },
         {
           "name": "manifest.json",
           "size": 21288,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261216141740-e83c7eabaa/manifest.json",
-          "digest": "sha256:f9255d1ae8aaaa2bcea1d68a721c0090e84b54dddc550c3f45eeefdd2302feec"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261217010454-3bebb2cb08/manifest.json",
+          "digest": "sha256:31846fd939b4378a4c9fa251129cc31319661dd66d8ccdf5f2c00fa683229220"
         }
       ]
     },
     {
       "target": "rpi4",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261216200855-2771f1d3ef",
-      "published": "2026-12-16T20:13:53Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261217005158-3bebb2cb08",
+      "published": "2026-12-17T00:55:44Z",
       "assets": [
         {
           "name": "airos-rpi4.img.xz",
-          "size": 1575135612,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261216200855-2771f1d3ef/airos-rpi4.img.xz",
-          "digest": "sha256:d6c4032886d46e03639e287fc62b9e0f2f45d6ae342a3bab153393a202087e80"
+          "size": 1577094240,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261217005158-3bebb2cb08/airos-rpi4.img.xz",
+          "digest": "sha256:0caac1e3b8040e783d81491d32674fc8a05e6e88794ef192d61acec51ea26908"
         },
         {
           "name": "airos-rpi4.img.xz.sha256",
           "size": 84,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261216200855-2771f1d3ef/airos-rpi4.img.xz.sha256",
-          "digest": "sha256:42b045067ee2624d402b956bd7c0a5454bf6785b526438df54501a3808b8ac84"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261217005158-3bebb2cb08/airos-rpi4.img.xz.sha256",
+          "digest": "sha256:705fe0208e7fc364141396f5e62fae148e2c7367cb80e9eaf9f23904ffec0f39"
         },
         {
           "name": "manifest.json",
           "size": 19138,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261216200855-2771f1d3ef/manifest.json",
-          "digest": "sha256:c87735c7a7d2bf743365ad2ee7f54c66cf6cb7b67db1e655c7854c013e739f5b"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261217005158-3bebb2cb08/manifest.json",
+          "digest": "sha256:5b85f2cee8d3eae17cb4929c368de670cf7e4b23badeb4ae21844c954f1e8894"
         }
       ]
     },
     {
       "target": "cubie",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261216202556-2771f1d3ef",
-      "published": "2026-12-16T20:34:31Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261217003444-3bebb2cb08",
+      "published": "2026-12-17T00:40:26Z",
       "assets": [
         {
           "name": "airos-cubie.img.xz",
-          "size": 1573262512,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261216202556-2771f1d3ef/airos-cubie.img.xz",
-          "digest": "sha256:805acf612800cd9de1afbb8b27264625f03824e56f875b31e8e1fcf14e395068"
+          "size": 1575249540,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261217003444-3bebb2cb08/airos-cubie.img.xz",
+          "digest": "sha256:a6ef00a73ea73c0bf82100c2ccde86c2cd6dc735bb734b6f06b6237d1ef0aba9"
         },
         {
           "name": "airos-cubie.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261216202556-2771f1d3ef/airos-cubie.img.xz.sha256",
-          "digest": "sha256:6c288d7381215a3a428f0e0761de0fcec25ff823dc54440de44f20cb9b08da48"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261217003444-3bebb2cb08/airos-cubie.img.xz.sha256",
+          "digest": "sha256:ed8e573481e17faaa1b1792fe553ea3f97e24711d3cd69399a64b568aec2a8e1"
         },
         {
           "name": "manifest.json",
           "size": 22711,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261216202556-2771f1d3ef/manifest.json",
-          "digest": "sha256:d46da8878bdfee85d7d7da6af7fb26979ce97c2b0823e30e29f83eef25dab1c8"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261217003444-3bebb2cb08/manifest.json",
+          "digest": "sha256:0d10f43168f793e46228fd869a1da2b3623868615d16e45fe0ed514cc93a24c5"
         }
       ]
     },
     {
       "target": "apple",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-apple-20261216205420-2771f1d3ef",
-      "published": "2026-12-16T21:01:20Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-apple-20261217011836-3bebb2cb08",
+      "published": "2026-12-17T01:23:53Z",
       "assets": [
         {
           "name": "airos-apple-loader.efi",
           "size": 1474984,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261216205420-2771f1d3ef/airos-apple-loader.efi",
-          "digest": "sha256:75b9c34019e634521d25ca29c3ffbc5277a4c92b4700b62fa29a1c3489b8c645"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261217011836-3bebb2cb08/airos-apple-loader.efi",
+          "digest": "sha256:316530d71f80e0fee3b45bd2f3042d0f5432954f8d4e17b513cf7e889c79664e"
         },
         {
           "name": "airos-apple-loader.efi.sha256",
           "size": 89,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261216205420-2771f1d3ef/airos-apple-loader.efi.sha256",
-          "digest": "sha256:1bed6fb05f2309272595b9238446c0c11b6989bc92fc5eebd93485f9c7128986"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261217011836-3bebb2cb08/airos-apple-loader.efi.sha256",
+          "digest": "sha256:69b233e4c915209d8d54f4fe0594c7dae0908adb8092ae4bda183bc49043dc4c"
         },
         {
           "name": "airos-apple.img.xz",
-          "size": 1575536168,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261216205420-2771f1d3ef/airos-apple.img.xz",
-          "digest": "sha256:6b32f4597f8e6ba84332c82061bb9e06b67f4b76e35c0ae9a4d2909d30908c36"
+          "size": 1575576592,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261217011836-3bebb2cb08/airos-apple.img.xz",
+          "digest": "sha256:d8e56e35e85e050585bb3f2b0992897731f46c576f185c47267f2531bc8f35f7"
         },
         {
           "name": "airos-apple.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261216205420-2771f1d3ef/airos-apple.img.xz.sha256",
-          "digest": "sha256:e1c3d4ddb4d595b97b2c02183699b381523690c48552579554dfebc94afa1c5b"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261217011836-3bebb2cb08/airos-apple.img.xz.sha256",
+          "digest": "sha256:ecd839c2c56013de0735484175cfe76cdc6b6ee2bcbbb3b7bce6f218eff410a6"
         },
         {
           "name": "manifest.json",
           "size": 21288,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261216205420-2771f1d3ef/manifest.json",
-          "digest": "sha256:73a2bf01241ad7e243d07c4fe63775b6bffeda2a5e9d06043c96d487ffc73d4a"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261217011836-3bebb2cb08/manifest.json",
+          "digest": "sha256:9ff6a3f2b9259d821c64d332d3fa248acefbd8dfef93094d1647a8e0d662351a"
         }
       ]
     }
