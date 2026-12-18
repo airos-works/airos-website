@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:34:14+00:00",
+  "updated": "2026-12-18T12:58:10+00:00",
   "ci_head": "01f45cb1773d2a58d1ac89805486fbb53f5fa047",
   "sources": [
     {
@@ -35639,8 +35639,74 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "62ae882d0fd95e0d8e9c72956f459c28144de61f",
+      "head": "99b897c700ada3617b00cad9f1c548033f4ff4bb",
       "commits": [
+        {
+          "sha": "266620c40ff5d0112f048495be0ac41a81012a80",
+          "url": "https://github.com/airos-works/summit/commit/266620c40ff5d0112f048495be0ac41a81012a80",
+          "date": "2026-12-18T12:35:55Z",
+          "subject": "Include WTFString in DNS.h so Android engine builds compile again"
+        },
+        {
+          "sha": "a87c26cce005a7dc6b4f03ffa57acfdab416646f",
+          "url": "https://github.com/airos-works/summit/commit/a87c26cce005a7dc6b4f03ffa57acfdab416646f",
+          "date": "2026-12-18T12:24:35Z",
+          "subject": "Paint Android isolated renderers correctly when zoomed out and faster when scrolling and showing WebGL"
+        },
+        {
+          "sha": "60dce35d4cfc03a76c50a22c09dc0c71ca7819a1",
+          "url": "https://github.com/airos-works/summit/commit/60dce35d4cfc03a76c50a22c09dc0c71ca7819a1",
+          "date": "2026-12-18T12:24:25Z",
+          "subject": "Document Android isolated renderer fixes and what still keeps them opt-in"
+        },
+        {
+          "sha": "19d21fc7850c2790a45702263f26c34f40c577cc",
+          "url": "https://github.com/airos-works/summit/commit/19d21fc7850c2790a45702263f26c34f40c577cc",
+          "date": "2026-12-18T12:13:22Z",
+          "subject": "Record the re-issued expat OSV reports as reviewed (#494)"
+        },
+        {
+          "sha": "987a078f9e9624e8adb35ee1284a7a77532a5953",
+          "url": "https://github.com/airos-works/summit/commit/987a078f9e9624e8adb35ee1284a7a77532a5953",
+          "date": "2026-12-18T12:09:15Z",
+          "subject": "Close idle connections and release TLS buffers after tabs close (#620)"
+        },
+        {
+          "sha": "caeb8008c3a927a1155fd8bca9797888c7f0bc95",
+          "url": "https://github.com/airos-works/summit/commit/caeb8008c3a927a1155fd8bca9797888c7f0bc95",
+          "date": "2026-12-18T12:09:06Z",
+          "subject": "Document what the network process keeps after tabs close (#620)"
+        },
+        {
+          "sha": "3c8df645e62c7a75b22cdae3b66d63ff062aef2d",
+          "url": "https://github.com/airos-works/summit/commit/3c8df645e62c7a75b22cdae3b66d63ff062aef2d",
+          "date": "2026-12-18T11:56:52Z",
+          "subject": "Draw WebCodecs frames on canvases and enable WebCodecs on Windows"
+        },
+        {
+          "sha": "3c986537faece351d5ac974cab4fc7bba7f72d0d",
+          "url": "https://github.com/airos-works/summit/commit/3c986537faece351d5ac974cab4fc7bba7f72d0d",
+          "date": "2026-12-18T11:56:42Z",
+          "subject": "Record the late-decoding experiment and Windows 10 startup measurements"
+        },
+        {
+          "sha": "7b705bd2567a66cd78126b053fdc615750284972",
+          "url": "https://github.com/airos-works/summit/commit/7b705bd2567a66cd78126b053fdc615750284972",
+          "date": "2026-12-18T11:56:41Z",
+          "subject": "Add WebCodecs encoders and decoders on Windows"
+        },
+        {
+          "sha": "7570c16205e0f0eeb10fa03a646f09ebee3f2ea8",
+          "url": "https://github.com/airos-works/summit/commit/7570c16205e0f0eeb10fa03a646f09ebee3f2ea8",
+          "date": "2026-12-18T09:01:44Z",
+          "subject": "Run pages at 30 fps while Energy Saver saves and keep text-fragment loads finishing"
+        },
+        {
+          "sha": "3aa61321575effaa9504dd262834591848ba6239",
+          "url": "https://github.com/airos-works/summit/commit/3aa61321575effaa9504dd262834591848ba6239",
+          "date": "2026-12-18T08:53:10Z",
+          "subject": "Add Energy Saver, a busy background tab notice and a Task Manager"
+        },
         {
           "sha": "2471bc5441775bf9c30e4360276543b05951f66f",
           "url": "https://github.com/airos-works/summit/commit/2471bc5441775bf9c30e4360276543b05951f66f",
@@ -56759,8 +56825,14 @@
       "description": "A native runtime for Electron applications on Haiku.",
       "group": "Applications",
       "ref": "main",
-      "head": "6edcae744302b7fa00da1d214d9f35add139f41b",
+      "head": "17d6b8b5063001821fafc716ec7e3608ed9a858f",
       "commits": [
+        {
+          "sha": "35dbfe3a99f10966c34b695ea92a3ff250053ff9",
+          "url": "https://github.com/airos-works/aurora/commit/35dbfe3a99f10966c34b695ea92a3ff250053ff9",
+          "date": "2026-12-18T11:32:24Z",
+          "subject": "Pages reach local servers again on Summit's December engine"
+        },
         {
           "sha": "be88e5041d9358b90f84d58e3f2bae1898676395",
           "url": "https://github.com/airos-works/aurora/commit/be88e5041d9358b90f84d58e3f2bae1898676395",
