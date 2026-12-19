@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:25:19+00:00",
+  "updated": "2026-12-19T12:27:23+00:00",
   "ci_head": "2bc5c23c06cf470a66d41906b8b864f7762a97a6",
   "sources": [
     {
@@ -35663,8 +35663,26 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "1b12a25a72c4a0cd5ae5a60a4b54a7e19cb4a69d",
+      "head": "537d69ae7a8b2f87c4581f7e8c920c59308544f9",
       "commits": [
+        {
+          "sha": "e25d4080efb4472b603cdbf92fc522c8e1f28bbf",
+          "url": "https://github.com/airos-works/summit/commit/e25d4080efb4472b603cdbf92fc522c8e1f28bbf",
+          "date": "2026-12-19T10:23:28Z",
+          "subject": "Hand rw_lock acquisition back to libroot when its lock layout is new"
+        },
+        {
+          "sha": "c0835c9544338ee28ecf9ed89fcdb8a6baf37848",
+          "url": "https://github.com/airos-works/summit/commit/c0835c9544338ee28ecf9ed89fcdb8a6baf37848",
+          "date": "2026-12-19T09:04:14Z",
+          "subject": "Keep Sync unlocked across restarts on air/OS, Linux and Windows"
+        },
+        {
+          "sha": "7872c3ca00392378b92353b0b02b5cdb411d0e71",
+          "url": "https://github.com/airos-works/summit/commit/7872c3ca00392378b92353b0b02b5cdb411d0e71",
+          "date": "2026-12-19T05:26:58Z",
+          "subject": "Offer Deskbar's \"New window\", also while running without windows"
+        },
         {
           "sha": "1b12a25a72c4a0cd5ae5a60a4b54a7e19cb4a69d",
           "url": "https://github.com/airos-works/summit/commit/1b12a25a72c4a0cd5ae5a60a4b54a7e19cb4a69d",
