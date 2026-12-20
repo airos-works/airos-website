@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T21:27:51+00:00",
-  "ci_head": "2bc5c23c06cf470a66d41906b8b864f7762a97a6",
+  "updated": "2026-12-20T05:15:17+00:00",
+  "ci_head": "52b2658e82cd41c88ef351d1041e49999c0ba9fa",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -21166,8 +21166,14 @@
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
       "ref": "main",
-      "head": "2bc5c23c06cf470a66d41906b8b864f7762a97a6",
+      "head": "52b2658e82cd41c88ef351d1041e49999c0ba9fa",
       "commits": [
+        {
+          "sha": "52b2658e82cd41c88ef351d1041e49999c0ba9fa",
+          "url": "https://github.com/airos-works/airos-ci/commit/52b2658e82cd41c88ef351d1041e49999c0ba9fa",
+          "date": "2026-12-19T23:58:31Z",
+          "subject": "WebKit fork: summit-0a0eae46 (upstream WebKit 0a0eae46 with Summit e2aabb26's patches)"
+        },
         {
           "sha": "2bc5c23c06cf470a66d41906b8b864f7762a97a6",
           "url": "https://github.com/airos-works/airos-ci/commit/2bc5c23c06cf470a66d41906b8b864f7762a97a6",
@@ -36113,8 +36119,32 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "87e57e61b67795652876f3faadea7cb65beba1b0",
+      "head": "5fb277a54410cd58b4106cf0c9090bf90cb02b88",
       "commits": [
+        {
+          "sha": "7d327cb70f3c0bb0e5f9a3d694b9ee021fc1981c",
+          "url": "https://github.com/airos-works/summit/commit/7d327cb70f3c0bb0e5f9a3d694b9ee021fc1981c",
+          "date": "2026-12-20T02:15:13Z",
+          "subject": "Engine updates: rebase the Windows overlays and run every port's CI before landing"
+        },
+        {
+          "sha": "58dcb44a2d5a42658ebcf530462be59f0e1ed186",
+          "url": "https://github.com/airos-works/summit/commit/58dcb44a2d5a42658ebcf530462be59f0e1ed186",
+          "date": "2026-12-20T02:14:57Z",
+          "subject": "Windows: rebase the engine overlays onto WebKit 0a0eae46"
+        },
+        {
+          "sha": "e2aabb2692b9d54fd76cc27d311f5c7d7cec8acd",
+          "url": "https://github.com/airos-works/summit/commit/e2aabb2692b9d54fd76cc27d311f5c7d7cec8acd",
+          "date": "2026-12-19T23:51:02Z",
+          "subject": "Engine: move to upstream WebKit 0a0eae4697 (18 December 2026)"
+        },
+        {
+          "sha": "e27c11eb9754c297f2cb6832779b3a5516a6e36d",
+          "url": "https://github.com/airos-works/summit/commit/e27c11eb9754c297f2cb6832779b3a5516a6e36d",
+          "date": "2026-12-19T22:59:53Z",
+          "subject": "Keep the menu bar above horizontal tabs on air/OS"
+        },
         {
           "sha": "a41252faa8d8ba237520640a2cf2da64cadd440f",
           "url": "https://github.com/airos-works/summit/commit/a41252faa8d8ba237520640a2cf2da64cadd440f",
@@ -58876,29 +58906,29 @@
     {
       "name": "webkit",
       "repo": "airos-works/WebKit",
-      "branch": "summit-d36e87a2",
-      "base": "d36e87a2582f476571668d723734a54bc3955ef4",
+      "branch": "summit-0a0eae46",
+      "base": "0a0eae469793b6a89dabcb68856965cd7c071fd7",
       "group": "Libraries & firmware",
       "description": "Summit's engine (summit_webkit), both architectures",
-      "pinned": "a7039e1bfa99a2dff31711caf22e642d00acd3af",
+      "pinned": "1be6d5f4ed4d37d7351d0f3504cb2adc38cce417",
       "upstream": "https://github.com/WebKit/WebKit.git",
-      "ref": "summit-d36e87a2",
-      "head": "a7039e1bfa99a2dff31711caf22e642d00acd3af",
+      "ref": "summit-0a0eae46",
+      "head": "1be6d5f4ed4d37d7351d0f3504cb2adc38cce417",
       "commits": [
         {
-          "sha": "044a4900b1ac3d140862f6c90a212c33d68d2bee",
-          "url": "https://github.com/airos-works/WebKit/commit/044a4900b1ac3d140862f6c90a212c33d68d2bee",
-          "date": "2026-12-05T14:08:18Z",
-          "subject": "Haiku port for Summit (haikuwebkit 295ca319, rebased onto d36e87a2)"
+          "sha": "0c8b171edc8c8d399236a72659353a6d48c2ec30",
+          "url": "https://github.com/airos-works/WebKit/commit/0c8b171edc8c8d399236a72659353a6d48c2ec30",
+          "date": "2026-12-19T23:57:59Z",
+          "subject": "Haiku port for Summit (haikuwebkit 295ca319, rebased onto 0a0eae46)"
         },
         {
-          "sha": "a7039e1bfa99a2dff31711caf22e642d00acd3af",
-          "url": "https://github.com/airos-works/WebKit/commit/a7039e1bfa99a2dff31711caf22e642d00acd3af",
-          "date": "2026-12-05T14:08:20Z",
+          "sha": "1be6d5f4ed4d37d7351d0f3504cb2adc38cce417",
+          "url": "https://github.com/airos-works/WebKit/commit/1be6d5f4ed4d37d7351d0f3504cb2adc38cce417",
+          "date": "2026-12-19T23:58:00Z",
           "subject": "Haiku arm64: ARM64Assembler, offlineasm, MachineContext, extension tabs"
         }
       ],
-      "url": "https://github.com/airos-works/WebKit/tree/summit-d36e87a2"
+      "url": "https://github.com/airos-works/WebKit/tree/summit-0a0eae46"
     },
     {
       "name": "libpsl",
@@ -61540,19 +61570,19 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-19T20:08:57Z",
+      "published": "2026-12-20T04:58:01Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261219.1455-1-arm64.hpkg",
-          "size": 34859415,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261219.1455-1-arm64.hpkg",
-          "digest": "sha256:79eb3efb8176a6687802f78430cd4eeae1e4ec893de13091ef55466ab6ab6d0e"
+          "name": "summit-0.1.0.git20261219.2351-1-arm64.hpkg",
+          "size": 34861986,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261219.2351-1-arm64.hpkg",
+          "digest": "sha256:9e01ef277a5048dfdc13bf12ef46521eed5cbccca7873e115ea217a4939837d5"
         },
         {
-          "name": "summit-0.1.0.git20261219.1455-1-x86_64.hpkg",
-          "size": 36302941,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261219.1455-1-x86_64.hpkg",
-          "digest": "sha256:b9e19004cb989d8a00b058553f8af897ec8d1a14ded9ba14a5f46ea416311fe6"
+          "name": "summit-0.1.0.git20261219.2351-1-x86_64.hpkg",
+          "size": 36304488,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261219.2351-1-x86_64.hpkg",
+          "digest": "sha256:9faf213896be258671377ed55f80addf75eac91aaf9cdcf4fc43074a3bc98d48"
         },
         {
           "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
@@ -61567,28 +61597,28 @@
           "digest": "sha256:acc0a9a74ebdde435cccad9a8743bdfb74c9a05672140c7e625610e638af4d4f"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261219.1455-1-arm64.hpkg",
-          "size": 111048722,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261219.1455-1-arm64.hpkg",
-          "digest": "sha256:adc0d0bf141cddbff044a9f35f135c4c9a2830db9129017ea986f28ba25b1305"
+          "name": "summit_webkit-1.10.1.git20261219.2351-1-arm64.hpkg",
+          "size": 113068993,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261219.2351-1-arm64.hpkg",
+          "digest": "sha256:974358ffda4b1bfc2b834e7d1bed9b087cb525d846b0da901ca7c2039f35c225"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261219.1455-1-x86_64.hpkg",
-          "size": 111911155,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261219.1455-1-x86_64.hpkg",
-          "digest": "sha256:919bbbae848677e910d773ccef7fd16fa5a7d99061e6a4e794839205e9ea70f1"
+          "name": "summit_webkit-1.10.1.git20261219.2351-1-x86_64.hpkg",
+          "size": 113381625,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261219.2351-1-x86_64.hpkg",
+          "digest": "sha256:a9d23a8cdddad25012a5cadf4a9c9919cd2f5b66ac8d68ff3e39ac96d829c5d8"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261219.1455-1-arm64.hpkg",
-          "size": 880338,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261219.1455-1-arm64.hpkg",
-          "digest": "sha256:f104d6c78dc14c21899a50daa47b5c401b58de08829ec3a18e2d242d5b1d434e"
+          "name": "summit_webkitlegacy-1.10.1.git20261219.2351-1-arm64.hpkg",
+          "size": 880335,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261219.2351-1-arm64.hpkg",
+          "digest": "sha256:775e7e478448706c5ea6f3b0f0fb0c7b312e8e232e09ed4f05ef770aee1e0893"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261219.1455-1-x86_64.hpkg",
-          "size": 928993,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261219.1455-1-x86_64.hpkg",
-          "digest": "sha256:4db6ebb1a61e9c6c419bae038c40236e54eeec37747f0f17454c0fd9d9af64ff"
+          "name": "summit_webkitlegacy-1.10.1.git20261219.2351-1-x86_64.hpkg",
+          "size": 929002,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261219.2351-1-x86_64.hpkg",
+          "digest": "sha256:236ea8b16a79b17409752af3f3b7585e5e8f9a722e39c6d226fc9a5188c79db5"
         }
       ]
     },
