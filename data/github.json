@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:15:17+00:00",
+  "updated": "2026-12-20T12:33:30+00:00",
   "ci_head": "52b2658e82cd41c88ef351d1041e49999c0ba9fa",
   "sources": [
     {
@@ -36119,8 +36119,92 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "5fb277a54410cd58b4106cf0c9090bf90cb02b88",
+      "head": "6e54de2fc358d5f21f678e2cb9bfa076db1d072d",
       "commits": [
+        {
+          "sha": "3eec5857e1cc1e4968cb9eb867c8197e355d428f",
+          "url": "https://github.com/airos-works/summit/commit/3eec5857e1cc1e4968cb9eb867c8197e355d428f",
+          "date": "2026-12-20T06:36:38Z",
+          "subject": "Measure shared-core memory for profile saves, History and page blocking (#704\u2013707)"
+        },
+        {
+          "sha": "c86ddc77e15c97ae6115cc2adefcd6f57b461e1d",
+          "url": "https://github.com/airos-works/summit/commit/c86ddc77e15c97ae6115cc2adefcd6f57b461e1d",
+          "date": "2026-12-20T06:34:46Z",
+          "subject": "Store whole-page blocking patterns in 16 bytes each (#707)"
+        },
+        {
+          "sha": "b72503492e1439c92f6e6597a5af8ba3a7737c4b",
+          "url": "https://github.com/airos-works/summit/commit/b72503492e1439c92f6e6597a5af8ba3a7737c4b",
+          "date": "2026-12-20T06:34:46Z",
+          "subject": "Keep only the newest 100 matches for the first History page (#706)"
+        },
+        {
+          "sha": "1b9a38682e05184c7a2a5361e4fb667d0c556cb5",
+          "url": "https://github.com/airos-works/summit/commit/1b9a38682e05184c7a2a5361e4fb667d0c556cb5",
+          "date": "2026-12-20T06:34:45Z",
+          "subject": "Bound closed tabs\u2019 back/forward data and release forgotten buffers (#705)"
+        },
+        {
+          "sha": "edae42e8af4a9bedcccbcbdcef05ef88a2d04ba0",
+          "url": "https://github.com/airos-works/summit/commit/edae42e8af4a9bedcccbcbdcef05ef88a2d04ba0",
+          "date": "2026-12-20T06:34:45Z",
+          "subject": "Read legacy profile fields without copying the first window (#704)"
+        },
+        {
+          "sha": "e37a66e3250d03dba92e99583a833083709efb88",
+          "url": "https://github.com/airos-works/summit/commit/e37a66e3250d03dba92e99583a833083709efb88",
+          "date": "2026-12-20T06:31:01Z",
+          "subject": "Android: reveal the hidden address bar and tabs on a top-edge tap"
+        },
+        {
+          "sha": "2a3b02b6ff0e390431bfb40c5e27f209984270d3",
+          "url": "https://github.com/airos-works/summit/commit/2a3b02b6ff0e390431bfb40c5e27f209984270d3",
+          "date": "2026-12-20T06:31:01Z",
+          "subject": "Android: track slow drags in physical pixels without jumping past touch slop"
+        },
+        {
+          "sha": "ce26eddc322197e7b98e89d431cd678b99d379fe",
+          "url": "https://github.com/airos-works/summit/commit/ce26eddc322197e7b98e89d431cd678b99d379fe",
+          "date": "2026-12-20T05:52:16Z",
+          "subject": "GStreamer: keep WebKit responsive during adaptive playlist seeks (#703)"
+        },
+        {
+          "sha": "69a24c3a3e1a3d345dcbf19e892afa3b4d0d4435",
+          "url": "https://github.com/airos-works/summit/commit/69a24c3a3e1a3d345dcbf19e892afa3b4d0d4435",
+          "date": "2026-12-20T05:49:57Z",
+          "subject": "Android: prefer raw AAC before decodebin selects a decoder for HLS (#703)"
+        },
+        {
+          "sha": "aad63e03ae73c3b13c04fd272e45f26792309ec4",
+          "url": "https://github.com/airos-works/summit/commit/aad63e03ae73c3b13c04fd272e45f26792309ec4",
+          "date": "2026-12-20T05:43:58Z",
+          "subject": "GStreamer: keep libav H.264 reference frames out of the GL pool for HLS (#702)"
+        },
+        {
+          "sha": "c2e24b7fdb7711c68ec16b9b12a05b26f5f14358",
+          "url": "https://github.com/airos-works/summit/commit/c2e24b7fdb7711c68ec16b9b12a05b26f5f14358",
+          "date": "2026-12-20T05:43:14Z",
+          "subject": "GStreamer: wait for a sync point after flushing H.264 or MediaCodec playback (#701)"
+        },
+        {
+          "sha": "faca003ba3db7795ce0eb90f1a31b300c3de09ee",
+          "url": "https://github.com/airos-works/summit/commit/faca003ba3db7795ce0eb90f1a31b300c3de09ee",
+          "date": "2026-12-20T05:41:54Z",
+          "subject": "Linux: enable WebKit-backed direct streaming and ship the matching demuxers (#700)"
+        },
+        {
+          "sha": "33b3850aeb07583a999a1860a45f0af35f3c353a",
+          "url": "https://github.com/airos-works/summit/commit/33b3850aeb07583a999a1860a45f0af35f3c353a",
+          "date": "2026-12-20T05:41:54Z",
+          "subject": "Android: enable WebKit-backed HLS and DASH and parse ADTS before MediaCodec (#699)"
+        },
+        {
+          "sha": "5973dceb2a2507eddba828a756691f93ae4c06e2",
+          "url": "https://github.com/airos-works/summit/commit/5973dceb2a2507eddba828a756691f93ae4c06e2",
+          "date": "2026-12-20T05:41:22Z",
+          "subject": "Add a repeatable direct HLS and DASH playback and seek check (#699, #700)"
+        },
         {
           "sha": "7d327cb70f3c0bb0e5f9a3d694b9ee021fc1981c",
           "url": "https://github.com/airos-works/summit/commit/7d327cb70f3c0bb0e5f9a3d694b9ee021fc1981c",
@@ -61570,19 +61654,19 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-20T04:58:01Z",
+      "published": "2026-12-20T09:26:15Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261219.2351-1-arm64.hpkg",
-          "size": 34861986,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261219.2351-1-arm64.hpkg",
-          "digest": "sha256:9e01ef277a5048dfdc13bf12ef46521eed5cbccca7873e115ea217a4939837d5"
+          "name": "summit-0.1.0.git20261220.0636-1-arm64.hpkg",
+          "size": 34878571,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261220.0636-1-arm64.hpkg",
+          "digest": "sha256:3d814761f75cb8f9da8662ec451a721557dddf94688b66351fa3eed68b6f2beb"
         },
         {
-          "name": "summit-0.1.0.git20261219.2351-1-x86_64.hpkg",
-          "size": 36304488,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261219.2351-1-x86_64.hpkg",
-          "digest": "sha256:9faf213896be258671377ed55f80addf75eac91aaf9cdcf4fc43074a3bc98d48"
+          "name": "summit-0.1.0.git20261220.0636-1-x86_64.hpkg",
+          "size": 36313102,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261220.0636-1-x86_64.hpkg",
+          "digest": "sha256:2690a51dcff027079ff89749b89cdbd567164e6b9134c6ad3c4d3165a6d94a39"
         },
         {
           "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
@@ -61597,28 +61681,28 @@
           "digest": "sha256:acc0a9a74ebdde435cccad9a8743bdfb74c9a05672140c7e625610e638af4d4f"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261219.2351-1-arm64.hpkg",
-          "size": 113068993,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261219.2351-1-arm64.hpkg",
-          "digest": "sha256:974358ffda4b1bfc2b834e7d1bed9b087cb525d846b0da901ca7c2039f35c225"
+          "name": "summit_webkit-1.10.1.git20261220.0636-1-arm64.hpkg",
+          "size": 113075138,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261220.0636-1-arm64.hpkg",
+          "digest": "sha256:f367f23b99cb91c591aca5ee6446b55090003ee162b97efe73747076a807fe02"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261219.2351-1-x86_64.hpkg",
-          "size": 113381625,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261219.2351-1-x86_64.hpkg",
-          "digest": "sha256:a9d23a8cdddad25012a5cadf4a9c9919cd2f5b66ac8d68ff3e39ac96d829c5d8"
+          "name": "summit_webkit-1.10.1.git20261220.0636-1-x86_64.hpkg",
+          "size": 113383999,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261220.0636-1-x86_64.hpkg",
+          "digest": "sha256:d8c7dd52ab27570504faf3a51c9c19344ba2f2889f34e776f4059abedb05c684"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261219.2351-1-arm64.hpkg",
-          "size": 880335,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261219.2351-1-arm64.hpkg",
-          "digest": "sha256:775e7e478448706c5ea6f3b0f0fb0c7b312e8e232e09ed4f05ef770aee1e0893"
+          "name": "summit_webkitlegacy-1.10.1.git20261220.0636-1-arm64.hpkg",
+          "size": 880338,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261220.0636-1-arm64.hpkg",
+          "digest": "sha256:7e698ebe059ea26bf1d4bbf7181ddc9a9d30209ab41659e95062d9567ffe7349"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261219.2351-1-x86_64.hpkg",
-          "size": 929002,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261219.2351-1-x86_64.hpkg",
-          "digest": "sha256:236ea8b16a79b17409752af3f3b7585e5e8f9a722e39c6d226fc9a5188c79db5"
+          "name": "summit_webkitlegacy-1.10.1.git20261220.0636-1-x86_64.hpkg",
+          "size": 928994,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261220.0636-1-x86_64.hpkg",
+          "digest": "sha256:6dc9c80c6dec2c3738834211c322c24d46d15155a8cf98aff8bec26492488a4e"
         }
       ]
     },
