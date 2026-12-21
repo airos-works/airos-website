@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:51:56+00:00",
-  "ci_head": "0cd58a4b55b793b3b13b7e5b6d8cf22305727eec",
+  "updated": "2026-12-21T15:47:09+00:00",
+  "ci_head": "b28c8cd4fbbf3459e5a609180895f64766147b99",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -21172,8 +21172,26 @@
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
       "ref": "main",
-      "head": "0cd58a4b55b793b3b13b7e5b6d8cf22305727eec",
+      "head": "b28c8cd4fbbf3459e5a609180895f64766147b99",
       "commits": [
+        {
+          "sha": "b28c8cd4fbbf3459e5a609180895f64766147b99",
+          "url": "https://github.com/airos-works/airos-ci/commit/b28c8cd4fbbf3459e5a609180895f64766147b99",
+          "date": "2026-12-21T10:33:59Z",
+          "subject": "Install vectorcraft-cli beside the editor for PhotoCraft and link it into bin"
+        },
+        {
+          "sha": "3cd5a073cf6d70262eb104aa3be4d3242c853a8c",
+          "url": "https://github.com/airos-works/airos-ci/commit/3cd5a073cf6d70262eb104aa3be4d3242c853a8c",
+          "date": "2026-12-21T05:30:16Z",
+          "subject": "Align craft-fonts with updated media and design editors"
+        },
+        {
+          "sha": "3c48207b48472e13808ee1594d0f2d4ee1e92fda",
+          "url": "https://github.com/airos-works/airos-ci/commit/3c48207b48472e13808ee1594d0f2d4ee1e92fda",
+          "date": "2026-12-21T05:30:16Z",
+          "subject": "Package Craft file-panel, filesystem and PDF asset licences from the pinned sources"
+        },
         {
           "sha": "0cd58a4b55b793b3b13b7e5b6d8cf22305727eec",
           "url": "https://github.com/airos-works/airos-ci/commit/0cd58a4b55b793b3b13b7e5b6d8cf22305727eec",
@@ -55331,8 +55349,26 @@
       "description": "Write and lay out documents, work with DOCX, review changes and export to PDF.",
       "group": "Applications",
       "ref": "main",
-      "head": "96827d468ee781723eef8afc6dc1d3609f5e4c5f",
+      "head": "c6150d800909b85597cf7ec10664395ac4647465",
       "commits": [
+        {
+          "sha": "c6150d800909b85597cf7ec10664395ac4647465",
+          "url": "https://github.com/airos-works/wordcraft/commit/c6150d800909b85597cf7ec10664395ac4647465",
+          "date": "2026-12-21T06:34:43Z",
+          "subject": "Merge pull request #8 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "b197f10725305a7d2e21256054b908cf621a34d2",
+          "url": "https://github.com/airos-works/wordcraft/commit/b197f10725305a7d2e21256054b908cf621a34d2",
+          "date": "2026-12-21T03:46:19Z",
+          "subject": "Exercise restored WordCraft tab preferences in native window tests"
+        },
+        {
+          "sha": "c0529b92591d02bff1c436a94d897a3f274883d8",
+          "url": "https://github.com/airos-works/wordcraft/commit/c0529b92591d02bff1c436a94d897a3f274883d8",
+          "date": "2026-12-21T02:48:05Z",
+          "subject": "Merge upstream 8edd3f0ab and adapt the native air/OS host to the new editor runtime"
+        },
         {
           "sha": "96827d468ee781723eef8afc6dc1d3609f5e4c5f",
           "url": "https://github.com/airos-works/wordcraft/commit/96827d468ee781723eef8afc6dc1d3609f5e4c5f",
@@ -55589,8 +55625,20 @@
       "description": "Work with spreadsheets, formulas, charts and XLSX workbooks.",
       "group": "Applications",
       "ref": "main",
-      "head": "dc16c35261d593704b1013332d6a8eca91b39c5d",
+      "head": "0c6ce92ae5b76a0a6c5bdcf24350feefa9284194",
       "commits": [
+        {
+          "sha": "6748a99b1506ac6a0fa23142e9857dbe31443648",
+          "url": "https://github.com/airos-works/gridcraft/commit/6748a99b1506ac6a0fa23142e9857dbe31443648",
+          "date": "2026-12-21T06:35:00Z",
+          "subject": "Merge pull request #1 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "db57388e41435df149046dfa6cc9c20b6708d24d",
+          "url": "https://github.com/airos-works/gridcraft/commit/db57388e41435df149046dfa6cc9c20b6708d24d",
+          "date": "2026-12-21T02:25:44Z",
+          "subject": "HAIKU: Merge GridCraft 0.20.0 and update printing, input, and workbook control"
+        },
         {
           "sha": "52765046256d73e0c04f0db9b329ac625d6e3bcd",
           "url": "https://github.com/airos-works/gridcraft/commit/52765046256d73e0c04f0db9b329ac625d6e3bcd",
@@ -55709,8 +55757,20 @@
       "description": "Create PPTX presentations with slides, notes, transitions and a native fullscreen slide show.",
       "group": "Applications",
       "ref": "main",
-      "head": "8bbea49dbbb50e7948d366533d6af7c0fb099efc",
+      "head": "1dcdaaf4d6e57a0ca05ae1a3fea3d3b15eeded8f",
       "commits": [
+        {
+          "sha": "a247036569464718aa166cd1d66e26b05a2f1de6",
+          "url": "https://github.com/airos-works/deckcraft/commit/a247036569464718aa166cd1d66e26b05a2f1de6",
+          "date": "2026-12-21T06:34:52Z",
+          "subject": "Merge pull request #9 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "15766f9b499e024fcb1f6ea7a53f57ef16eb297a",
+          "url": "https://github.com/airos-works/deckcraft/commit/15766f9b499e024fcb1f6ea7a53f57ef16eb297a",
+          "date": "2026-12-21T02:48:10Z",
+          "subject": "Merge upstream 3551bfe1 and adapt the native air/OS host to the new editor runtime"
+        },
         {
           "sha": "61a13b39bdfbd58b5d7b8d847e23a2fd4e08abf8",
           "url": "https://github.com/airos-works/deckcraft/commit/61a13b39bdfbd58b5d7b8d847e23a2fd4e08abf8",
@@ -55931,8 +55991,26 @@
       "description": "Read, annotate and edit PDFs, organize pages and fill forms; includes a command-line tool.",
       "group": "Applications",
       "ref": "main",
-      "head": "bdd398b1fd1a0207d180c86f017c3fe8495221f4",
+      "head": "572e33cf1b5ea16da29defeb638216f6fd6b09d1",
       "commits": [
+        {
+          "sha": "b03eed7ea7ca4719ce00a76d0a75201e8d3e338d",
+          "url": "https://github.com/airos-works/pdfcraft/commit/b03eed7ea7ca4719ce00a76d0a75201e8d3e338d",
+          "date": "2026-12-21T07:57:13Z",
+          "subject": "Merge pull request #14 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "b11a2d66b70eedbfb06e8b5432b76e8c9b6b6001",
+          "url": "https://github.com/airos-works/pdfcraft/commit/b11a2d66b70eedbfb06e8b5432b76e8c9b6b6001",
+          "date": "2026-12-21T04:10:12Z",
+          "subject": "Build the native menu test through the shared MenuBar constructor"
+        },
+        {
+          "sha": "7246d2728a4cb539ab1fb01b7577a04cfd255ece",
+          "url": "https://github.com/airos-works/pdfcraft/commit/7246d2728a4cb539ab1fb01b7577a04cfd255ece",
+          "date": "2026-12-21T03:20:25Z",
+          "subject": "Merge PdfCraft 0.23.1 and adapt the air/OS reader, touch tools and desktop services"
+        },
         {
           "sha": "97cac67dfc220f73d95f3f8a091b72b7db7db9ac",
           "url": "https://github.com/airos-works/pdfcraft/commit/97cac67dfc220f73d95f3f8a091b72b7db7db9ac",
@@ -56159,8 +56237,44 @@
       "description": "Edit layered images with brushes, masks and adjustments, in 8, 16 or 32 bits per channel, and open PSD files.",
       "group": "Applications",
       "ref": "main",
-      "head": "ee945e70d3c55ab42eb73d535923d586848bf7fb",
+      "head": "ce3304b384ae6b18137c9fd40a7aa28e31ff7dd7",
       "commits": [
+        {
+          "sha": "1c8fd03177e992818dd8737f7d6963d52da3478f",
+          "url": "https://github.com/airos-works/photocraft/commit/1c8fd03177e992818dd8737f7d6963d52da3478f",
+          "date": "2026-12-21T13:50:31Z",
+          "subject": "Merge pull request #10 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "addf2169ab3939d6613a08383bef4547f0ea87dd",
+          "url": "https://github.com/airos-works/photocraft/commit/addf2169ab3939d6613a08383bef4547f0ea87dd",
+          "date": "2026-12-21T07:59:36Z",
+          "subject": "Discover VectorCraft in Haiku package locations for Smart Object editing"
+        },
+        {
+          "sha": "2a3cce112a55e4e35d220265c6eddf0d776a247e",
+          "url": "https://github.com/airos-works/photocraft/commit/2a3cce112a55e4e35d220265c6eddf0d776a247e",
+          "date": "2026-12-21T07:43:34Z",
+          "subject": "Protect active PhotoCraft logs with native Haiku file locks and reject directory handles"
+        },
+        {
+          "sha": "b44bcf2ecddd8fbb68419506433524884468d52c",
+          "url": "https://github.com/airos-works/photocraft/commit/b44bcf2ecddd8fbb68419506433524884468d52c",
+          "date": "2026-12-21T06:49:47Z",
+          "subject": "Test mobile sheet routing with both accepted and rejected host requests"
+        },
+        {
+          "sha": "24d40c2f2cb03c6c9adaec164e8758a528568235",
+          "url": "https://github.com/airos-works/photocraft/commit/24d40c2f2cb03c6c9adaec164e8758a528568235",
+          "date": "2026-12-21T04:20:24Z",
+          "subject": "Keep PhotoCraft host exports unique and cover native menus, pen capability and saveback tests"
+        },
+        {
+          "sha": "0f6a304785728e7c3b89d3db26589dc42e201064",
+          "url": "https://github.com/airos-works/photocraft/commit/0f6a304785728e7c3b89d3db26589dc42e201064",
+          "date": "2026-12-21T03:17:06Z",
+          "subject": "Merge PhotoCraft 0.24.6 and adapt the native editor, colour display and tablet services"
+        },
         {
           "sha": "7e4a8c211146b69d2d4fce3475fb06275145b497",
           "url": "https://github.com/airos-works/photocraft/commit/7e4a8c211146b69d2d4fce3475fb06275145b497",
@@ -56423,8 +56537,38 @@
       "description": "Organize a photo library and develop RAW files non-destructively, with presets, masks and history; hands photos to PhotoCraft.",
       "group": "Applications",
       "ref": "main",
-      "head": "b18761b6e5e9fdb58a73e4b0b98ba11504a556a3",
+      "head": "10716c233c0818f3c9c078116778d9fa97c42027",
       "commits": [
+        {
+          "sha": "f5b7f3bec11c9067e5a5ce3a2dcd0a1dba435fb5",
+          "url": "https://github.com/airos-works/lightcraft/commit/f5b7f3bec11c9067e5a5ce3a2dcd0a1dba435fb5",
+          "date": "2026-12-21T12:19:18Z",
+          "subject": "Merge pull request #8 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "0bc7fc031c2ead5572547da767efdabc689753f1",
+          "url": "https://github.com/airos-works/lightcraft/commit/0bc7fc031c2ead5572547da767efdabc689753f1",
+          "date": "2026-12-21T06:49:40Z",
+          "subject": "Test mobile sheet routing with both accepted and rejected host requests"
+        },
+        {
+          "sha": "7961d3cf48325915e8db2f8a1b206815088033af",
+          "url": "https://github.com/airos-works/lightcraft/commit/7961d3cf48325915e8db2f8a1b206815088033af",
+          "date": "2026-12-21T06:21:52Z",
+          "subject": "Initialize LightCraft\u2019s framework before drawing dialogs and drain completions before input"
+        },
+        {
+          "sha": "0bbd8c2f297d234c464098d84aa222043d4e0cb3",
+          "url": "https://github.com/airos-works/lightcraft/commit/0bbd8c2f297d234c464098d84aa222043d4e0cb3",
+          "date": "2026-12-21T03:46:53Z",
+          "subject": "Hide the desktop updater and resolve the correct logging and GPU test helpers on Haiku"
+        },
+        {
+          "sha": "014b15347c353be33358a7f6bb3561a2d3116491",
+          "url": "https://github.com/airos-works/lightcraft/commit/014b15347c353be33358a7f6bb3561a2d3116491",
+          "date": "2026-12-21T03:02:38Z",
+          "subject": "Merge LightCraft 0.23.0 and adapt the air/OS photo editor and GPU fallback"
+        },
         {
           "sha": "368dec23407959e5168fe193e1b8ca19c3934a49",
           "url": "https://github.com/airos-works/lightcraft/commit/368dec23407959e5168fe193e1b8ca19c3934a49",
@@ -56627,8 +56771,38 @@
       "description": "Draw vector illustrations with paths, type, gradients and artboards; import and export SVG and PDF, and print through the Be print kit.",
       "group": "Applications",
       "ref": "main",
-      "head": "988d3d5e59df309827f1d6b842056e684e9c69ef",
+      "head": "575d8ca8a75a0a37bfeaf8e7e75202c378395f4b",
       "commits": [
+        {
+          "sha": "575d8ca8a75a0a37bfeaf8e7e75202c378395f4b",
+          "url": "https://github.com/airos-works/vectorcraft/commit/575d8ca8a75a0a37bfeaf8e7e75202c378395f4b",
+          "date": "2026-12-21T10:34:08Z",
+          "subject": "Merge pull request #6 from airos-works/sync/airos-dec21"
+        },
+        {
+          "sha": "6f72ecd263531d89d5680df0bcd447087534d99c",
+          "url": "https://github.com/airos-works/vectorcraft/commit/6f72ecd263531d89d5680df0bcd447087534d99c",
+          "date": "2026-12-21T07:59:36Z",
+          "subject": "Include the matching VectorCraft CLI for embedded artwork on air/OS"
+        },
+        {
+          "sha": "6b3ef7bdf971f3ed13feb1c4b9e53ee6d1f6c89f",
+          "url": "https://github.com/airos-works/vectorcraft/commit/6b3ef7bdf971f3ed13feb1c4b9e53ee6d1f6c89f",
+          "date": "2026-12-21T04:41:57Z",
+          "subject": "Embed VectorCraft fonts on Haiku where the shared apps directory has no font folder"
+        },
+        {
+          "sha": "f362af26dde5432cd2f27fe4e5d2e3119c5926ec",
+          "url": "https://github.com/airos-works/vectorcraft/commit/f362af26dde5432cd2f27fe4e5d2e3119c5926ec",
+          "date": "2026-12-21T04:24:38Z",
+          "subject": "Resolve the shared logging tests and use temporary directories in Haiku tests"
+        },
+        {
+          "sha": "71779ef9889e2ddb87ccccf08ade090c31a0adca",
+          "url": "https://github.com/airos-works/vectorcraft/commit/71779ef9889e2ddb87ccccf08ade090c31a0adca",
+          "date": "2026-12-21T03:05:42Z",
+          "subject": "Merge VectorCraft 0.25.3 and connect the air/OS host to Craft UI, native menus and pen input"
+        },
         {
           "sha": "d8648dab206426fbe487a163976bb77f049dac72",
           "url": "https://github.com/airos-works/vectorcraft/commit/d8648dab206426fbe487a163976bb77f049dac72",
@@ -56777,8 +56951,20 @@
       "description": "Animate titles and composite motion graphics with layers, keyframes, expressions, about 280 GPU effects and Roto Brush.",
       "group": "Applications",
       "ref": "main",
-      "head": "82239c55418c0d60e6aa55de53c501496638454a",
+      "head": "c28c6b567ab6d187b05a2e7e6de34956987a6fe3",
       "commits": [
+        {
+          "sha": "e48abd0a483a213d8811f9ac54e46c0a2e8a442e",
+          "url": "https://github.com/airos-works/effectcraft/commit/e48abd0a483a213d8811f9ac54e46c0a2e8a442e",
+          "date": "2026-12-21T06:34:34Z",
+          "subject": "Merge pull request #6 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "36546c4601a8fdc5842e7a47876afbffd94df1d7",
+          "url": "https://github.com/airos-works/effectcraft/commit/36546c4601a8fdc5842e7a47876afbffd94df1d7",
+          "date": "2026-12-21T02:25:44Z",
+          "subject": "HAIKU: Merge EffectCraft 0.27.1 and connect the new runtime and file panels"
+        },
         {
           "sha": "d0158d0c44c0d557c793d90963b2a654640c0919",
           "url": "https://github.com/airos-works/effectcraft/commit/d0158d0c44c0d557c793d90963b2a654640c0919",
@@ -56897,8 +57083,38 @@
       "description": "Edit video on a multitrack timeline with effects, colour, an audio mixer, captions and voice-over, and export finished films.",
       "group": "Applications",
       "ref": "main",
-      "head": "5f525bab10fc0d253bbe67e2966288ade673892a",
+      "head": "d889e4b8987c73f5fd146fc62df8cdb6af7121d7",
       "commits": [
+        {
+          "sha": "d889e4b8987c73f5fd146fc62df8cdb6af7121d7",
+          "url": "https://github.com/airos-works/filmcraft/commit/d889e4b8987c73f5fd146fc62df8cdb6af7121d7",
+          "date": "2026-12-21T12:03:37Z",
+          "subject": "Merge pull request #6 from airos-works/airos/sync-dec21"
+        },
+        {
+          "sha": "79f40d76ce0d10e147fb3dd99b9238eae4a069cd",
+          "url": "https://github.com/airos-works/filmcraft/commit/79f40d76ce0d10e147fb3dd99b9238eae4a069cd",
+          "date": "2026-12-21T06:49:43Z",
+          "subject": "Test mobile sheet routing with both accepted and rejected host requests"
+        },
+        {
+          "sha": "a6160e528bd722aa1aebfc8383b791c4eeec8c76",
+          "url": "https://github.com/airos-works/filmcraft/commit/a6160e528bd722aa1aebfc8383b791c4eeec8c76",
+          "date": "2026-12-21T05:21:41Z",
+          "subject": "Check native menu command indices after inserting File > Quit"
+        },
+        {
+          "sha": "02c1ef6f09069c2bed957e78ce3425aac6aa600c",
+          "url": "https://github.com/airos-works/filmcraft/commit/02c1ef6f09069c2bed957e78ce3425aac6aa600c",
+          "date": "2026-12-21T04:30:41Z",
+          "subject": "Compile the shared control server tests from the native Haiku host"
+        },
+        {
+          "sha": "22a41cd565be97224f92b80295657187dc68fa82",
+          "url": "https://github.com/airos-works/filmcraft/commit/22a41cd565be97224f92b80295657187dc68fa82",
+          "date": "2026-12-21T03:09:59Z",
+          "subject": "Merge FilmCraft 0.21.1 and reconnect Media Kit, native menus and project panels"
+        },
         {
           "sha": "1ae55e301045c3ae317a6c70907fe4de99650d46",
           "url": "https://github.com/airos-works/filmcraft/commit/1ae55e301045c3ae317a6c70907fe4de99650d46",
@@ -62052,19 +62268,19 @@
       "description": "Work with spreadsheets, formulas, charts and XLSX workbooks.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/gridcraft/releases/tag/latest",
-      "published": "2026-12-13T14:52:30Z",
+      "published": "2026-12-21T07:09:18Z",
       "assets": [
         {
-          "name": "gridcraft-0.16.0.airos1-11-arm64.hpkg",
-          "size": 18293860,
-          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.16.0.airos1-11-arm64.hpkg",
-          "digest": "sha256:4b93399dc3bc4fc7d5c983953b8a0c447ee5e57ffb3b0bf7973caf05781f3033"
+          "name": "gridcraft-0.20.0.airos1-1-arm64.hpkg",
+          "size": 32135571,
+          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.20.0.airos1-1-arm64.hpkg",
+          "digest": "sha256:9c943302a97f1208a18d458eb416e38cfe2435b72a2f8f4a5865b830f00a2210"
         },
         {
-          "name": "gridcraft-0.16.0.airos1-11-x86_64.hpkg",
-          "size": 19453674,
-          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.16.0.airos1-11-x86_64.hpkg",
-          "digest": "sha256:e94388bcbdc2b7acd5c73a2d9c0155ae840c905189daeddede948001137e9543"
+          "name": "gridcraft-0.20.0.airos1-1-x86_64.hpkg",
+          "size": 33720261,
+          "browser_download_url": "https://github.com/airos-works/gridcraft/releases/download/latest/gridcraft-0.20.0.airos1-1-x86_64.hpkg",
+          "digest": "sha256:15abd97d620ccee022fe525cc99b774376ab61da9fecee0f5e8e8ef6ed959b1a"
         }
       ]
     },
@@ -62074,19 +62290,19 @@
       "description": "Create PPTX presentations with slides, notes, transitions and a native fullscreen slide show.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/deckcraft/releases/tag/latest",
-      "published": "2026-12-13T15:14:50Z",
+      "published": "2026-12-21T08:09:57Z",
       "assets": [
         {
-          "name": "deckcraft-0.15.0.airos1-9-arm64.hpkg",
-          "size": 23147310,
-          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-9-arm64.hpkg",
-          "digest": "sha256:d78aed580d648e33c9513f3ae2a7aa1b4aba08718edca4cd2039f79ac24ec09b"
+          "name": "deckcraft-0.20.0.airos1-1-arm64.hpkg",
+          "size": 56531361,
+          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.20.0.airos1-1-arm64.hpkg",
+          "digest": "sha256:b727025fae97753d9749c888391cae4cd80c4dc84475e8b9210aff184c68926c"
         },
         {
-          "name": "deckcraft-0.15.0.airos1-9-x86_64.hpkg",
-          "size": 24579769,
-          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.15.0.airos1-9-x86_64.hpkg",
-          "digest": "sha256:4ca43893906c7e0e628c52b5f1577badd96dd851d0adecca7ca806aca2638c5b"
+          "name": "deckcraft-0.20.0.airos1-1-x86_64.hpkg",
+          "size": 59984518,
+          "browser_download_url": "https://github.com/airos-works/deckcraft/releases/download/latest/deckcraft-0.20.0.airos1-1-x86_64.hpkg",
+          "digest": "sha256:ba7efeee6aa03b142914fcdf78e3d4d66f9c630a8c5694ed98469466ed236aba"
         }
       ]
     },
@@ -62096,19 +62312,19 @@
       "description": "Read, annotate and edit PDFs, organize pages and fill forms; includes a command-line tool.",
       "note": "Early port with native windows, file panels and clipboard, rendered on the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/pdfcraft/releases/tag/latest",
-      "published": "2026-12-13T15:55:29Z",
+      "published": "2026-12-21T08:46:08Z",
       "assets": [
         {
-          "name": "pdfcraft-0.18.0.airos1-9-arm64.hpkg",
-          "size": 41690066,
-          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.18.0.airos1-9-arm64.hpkg",
-          "digest": "sha256:e62e8e6f02f1e380b2d6699ae1973e903dc0e26c3c3a8029a8d7f5f8461badae"
+          "name": "pdfcraft-0.23.1.airos1-1-arm64.hpkg",
+          "size": 111350973,
+          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.23.1.airos1-1-arm64.hpkg",
+          "digest": "sha256:26c52e5cba807a274fdb086e4992fe2122e36895d2f9ce8758c0686f53858c8e"
         },
         {
-          "name": "pdfcraft-0.18.0.airos1-9-x86_64.hpkg",
-          "size": 45013925,
-          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.18.0.airos1-9-x86_64.hpkg",
-          "digest": "sha256:96717ae7f1f3d3c54838b3004577ddda8b0dd170e4e8c143a625b0cfc14b90ab"
+          "name": "pdfcraft-0.23.1.airos1-1-x86_64.hpkg",
+          "size": 117550847,
+          "browser_download_url": "https://github.com/airos-works/pdfcraft/releases/download/latest/pdfcraft-0.23.1.airos1-1-x86_64.hpkg",
+          "digest": "sha256:77b085da37a6d545f7e25cae92d89ec8043bd857790215809aedefb1d9a6db18"
         }
       ]
     },
@@ -62118,19 +62334,19 @@
       "description": "Edit layered images with brushes, masks and adjustments, in 8, 16 or 32 bits per channel, and open PSD files.",
       "note": "Early port drawn with Vulkan on a hardware driver, falling back to the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/photocraft/releases/tag/latest",
-      "published": "2026-12-13T16:15:25Z",
+      "published": "2026-12-21T15:32:07Z",
       "assets": [
         {
-          "name": "photocraft-0.20.1.airos1-14-arm64.hpkg",
-          "size": 66359216,
-          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.20.1.airos1-14-arm64.hpkg",
-          "digest": "sha256:78b1797ba786641c0814b207c6bc861d4d4da0a2e2c0314ec6930afaa9218253"
+          "name": "photocraft-0.24.6.airos1-1-arm64.hpkg",
+          "size": 141338620,
+          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.24.6.airos1-1-arm64.hpkg",
+          "digest": "sha256:7a474a0c5da85973eb89fa7cc23e930a1350b105ebcb68ca5a94eed3909fe3ea"
         },
         {
-          "name": "photocraft-0.20.1.airos1-14-x86_64.hpkg",
-          "size": 69130449,
-          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.20.1.airos1-14-x86_64.hpkg",
-          "digest": "sha256:78b4d75d6ba49b018b55d447984b72d9601bd425ae204b8e0e369a015dc1b62c"
+          "name": "photocraft-0.24.6.airos1-1-x86_64.hpkg",
+          "size": 147028732,
+          "browser_download_url": "https://github.com/airos-works/photocraft/releases/download/latest/photocraft-0.24.6.airos1-1-x86_64.hpkg",
+          "digest": "sha256:f4aa3fe613c3f34e377a860dcd6497f78ee66053757cdfe371985943c153827c"
         }
       ]
     },
@@ -62140,19 +62356,19 @@
       "description": "Organize a photo library and develop RAW files non-destructively, with presets, masks and history; hands photos to PhotoCraft.",
       "note": "Early port using Vulkan compute on a hardware driver, falling back to the CPU. AI models are not bundled. Also included in airOS system images.",
       "release": "https://github.com/airos-works/lightcraft/releases/tag/latest",
-      "published": "2026-12-13T15:47:39Z",
+      "published": "2026-12-21T14:01:45Z",
       "assets": [
         {
-          "name": "lightcraft-0.18.0.airos1-10-arm64.hpkg",
-          "size": 57047257,
-          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-10-arm64.hpkg",
-          "digest": "sha256:aa137ec0c332b7f81cfe05bba8ef4c9c33711990614bb4806d5ba325f30521a0"
+          "name": "lightcraft-0.23.0.airos1-1-arm64.hpkg",
+          "size": 86797607,
+          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.23.0.airos1-1-arm64.hpkg",
+          "digest": "sha256:5b21b17cbd56c607acce4cafd02e005f22e8aa9b9421cb6d4df35ad85de6a5db"
         },
         {
-          "name": "lightcraft-0.18.0.airos1-10-x86_64.hpkg",
-          "size": 59108033,
-          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.18.0.airos1-10-x86_64.hpkg",
-          "digest": "sha256:0e5693fdd6ea1d04f9a1f51144f2b5c3726f7fde9707d76615c02c7406f37dc8"
+          "name": "lightcraft-0.23.0.airos1-1-x86_64.hpkg",
+          "size": 89925246,
+          "browser_download_url": "https://github.com/airos-works/lightcraft/releases/download/latest/lightcraft-0.23.0.airos1-1-x86_64.hpkg",
+          "digest": "sha256:f7181b93e9c2eec2ea93048770930e32376631a9a0e2c8007d82841625139c30"
         }
       ]
     },
@@ -62184,19 +62400,19 @@
       "description": "Animate titles and composite motion graphics with layers, keyframes, expressions, about 280 GPU effects and Roto Brush.",
       "note": "Early port drawing, compositing and exporting with Vulkan on a hardware driver, falling back to the CPU. Also included in airOS system images; the port notes list current limitations.",
       "release": "https://github.com/airos-works/effectcraft/releases/tag/latest",
-      "published": "2026-12-13T15:23:25Z",
+      "published": "2026-12-21T09:17:39Z",
       "assets": [
         {
-          "name": "effectcraft-0.21.0.airos1-8-arm64.hpkg",
-          "size": 35537407,
-          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.21.0.airos1-8-arm64.hpkg",
-          "digest": "sha256:ac6a9d8de3c78986c1e8aef3ae4bb72d1e59aee785b57fcccd6f101a9638fd42"
+          "name": "effectcraft-0.27.1.airos1-1-arm64.hpkg",
+          "size": 52290531,
+          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.27.1.airos1-1-arm64.hpkg",
+          "digest": "sha256:8e9f39f7b8951b43477da7ffc472faa457d8aaaa379f9b93face621e4aff8f65"
         },
         {
-          "name": "effectcraft-0.21.0.airos1-8-x86_64.hpkg",
-          "size": 37887402,
-          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.21.0.airos1-8-x86_64.hpkg",
-          "digest": "sha256:7bd1c5cbda33bc64d913d634a27463ef32920bb3b33f8b3e7c98958f425f94be"
+          "name": "effectcraft-0.27.1.airos1-1-x86_64.hpkg",
+          "size": 55569119,
+          "browser_download_url": "https://github.com/airos-works/effectcraft/releases/download/latest/effectcraft-0.27.1.airos1-1-x86_64.hpkg",
+          "digest": "sha256:e790b711634f838828f696ad4611b57c1e53b3bb223fde8cfb9c53ae5016635e"
         }
       ]
     },
