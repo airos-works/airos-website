@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:20:13+00:00",
-  "ci_head": "0db3240f83fd3170d546a1b53259f191868d078c",
+  "updated": "2026-12-24T14:05:08+00:00",
+  "ci_head": "4afa9c147eedc6ae875daee9e7f4547f49ec195b",
   "sources": [
     {
       "name": "Haiku / airOS",
@@ -10,7 +10,7 @@
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
       "ref": "master",
-      "head": "89da466d6f0a9ff71375289e1f383f6d33789a53",
+      "head": "7ebe5e0693f467df658e88d8b9058cb133814abf",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -21701,6 +21701,258 @@
           "url": "https://github.com/airos-works/haiku/commit/89da466d6f0a9ff71375289e1f383f6d33789a53",
           "date": "2026-12-24T05:11:07Z",
           "subject": "Merge perffix-kits: dates, long lists, messages, sorting, program starts and HTTP requests take less time"
+        },
+        {
+          "sha": "800724e81c655b733876318c614fabdf83389a65",
+          "url": "https://github.com/airos-works/haiku/commit/800724e81c655b733876318c614fabdf83389a65",
+          "date": "2026-12-24T05:38:23Z",
+          "subject": "runtime_loader: a wrong name in LD_PRELOAD no longer crashes the program"
+        },
+        {
+          "sha": "2fcb4daab7512d5ca1dc7c9777f9241cd48d67d3",
+          "url": "https://github.com/airos-works/haiku/commit/2fcb4daab7512d5ca1dc7c9777f9241cd48d67d3",
+          "date": "2026-12-24T05:38:24Z",
+          "subject": "libroot: strcasecmp() is nine times as fast"
+        },
+        {
+          "sha": "0a7e56ca14ad4ce8f64416b87390e6911d9997f5",
+          "url": "https://github.com/airos-works/haiku/commit/0a7e56ca14ad4ce8f64416b87390e6911d9997f5",
+          "date": "2026-12-24T05:38:24Z",
+          "subject": "libroot: qsort() swaps larger elements a word at a time"
+        },
+        {
+          "sha": "01ceb98826c528564f01af21de8a76e67443ec22",
+          "url": "https://github.com/airos-works/haiku/commit/01ceb98826c528564f01af21de8a76e67443ec22",
+          "date": "2026-12-24T05:38:25Z",
+          "subject": "runtime_loader: load libraries with packed relative relocations"
+        },
+        {
+          "sha": "19d6dc78ff9a6a3067f341f1b553df16df4747c6",
+          "url": "https://github.com/airos-works/haiku/commit/19d6dc78ff9a6a3067f341f1b553df16df4747c6",
+          "date": "2026-12-24T05:38:40Z",
+          "subject": "libroot: malloc() doesn't slow down with more than seven threads"
+        },
+        {
+          "sha": "7c4b44ed7b78d226de415ec50bdc5f347b7348fa",
+          "url": "https://github.com/airos-works/haiku/commit/7c4b44ed7b78d226de415ec50bdc5f347b7348fa",
+          "date": "2026-12-24T05:38:40Z",
+          "subject": "libroot: mbrtowc() doesn't miss a bad byte any more"
+        },
+        {
+          "sha": "4baf370d3e1771cf7ef30149bbc0141ceee1c49f",
+          "url": "https://github.com/airos-works/haiku/commit/4baf370d3e1771cf7ef30149bbc0141ceee1c49f",
+          "date": "2026-12-24T05:38:41Z",
+          "subject": "libroot: command line tools start several times as fast"
+        },
+        {
+          "sha": "4d8570985950b882fd74285134a64a82c4673130",
+          "url": "https://github.com/airos-works/haiku/commit/4d8570985950b882fd74285134a64a82c4673130",
+          "date": "2026-12-24T05:38:41Z",
+          "subject": "build: system libraries call their own functions directly"
+        },
+        {
+          "sha": "36143cd385d7c38576d51dcb6fc88573a0cdfe78",
+          "url": "https://github.com/airos-works/haiku/commit/36143cd385d7c38576d51dcb6fc88573a0cdfe78",
+          "date": "2026-12-24T06:11:59Z",
+          "subject": "Merge perffix-libroot: programs start faster, command line tools no longer load ICU, malloc scales with threads"
+        },
+        {
+          "sha": "1271d7d75122221a813a7b9894135945d899b524",
+          "url": "https://github.com/airos-works/haiku/commit/1271d7d75122221a813a7b9894135945d899b524",
+          "date": "2026-12-24T07:36:17Z",
+          "subject": "intel_pstates: a busy thread gets the top turbo clock, and at once"
+        },
+        {
+          "sha": "71d2ec9b1d06aea48c4b96d0fa761a47abad5592",
+          "url": "https://github.com/airos-works/haiku/commit/71d2ec9b1d06aea48c4b96d0fa761a47abad5592",
+          "date": "2026-12-24T07:36:18Z",
+          "subject": "kernel: timers on CPU time no longer stop the machine"
+        },
+        {
+          "sha": "5ab9eca52766e853f7e3d37224568bf15e432515",
+          "url": "https://github.com/airos-works/haiku/commit/5ab9eca52766e853f7e3d37224568bf15e432515",
+          "date": "2026-12-24T07:36:18Z",
+          "subject": "kernel: CPU time timers survive a wait, and cost nothing when there are none"
+        },
+        {
+          "sha": "31eb3fd6bd542cf20009488608b2d3899d47c1b0",
+          "url": "https://github.com/airos-works/haiku/commit/31eb3fd6bd542cf20009488608b2d3899d47c1b0",
+          "date": "2026-12-24T07:36:19Z",
+          "subject": "scheduler: threads that wait often no longer wake up at the lowest priority"
+        },
+        {
+          "sha": "b014507534c8c3694adc1d3c99704f644281be5c",
+          "url": "https://github.com/airos-works/haiku/commit/b014507534c8c3694adc1d3c99704f644281be5c",
+          "date": "2026-12-24T07:36:19Z",
+          "subject": "scheduler: more busy threads than cores are spread more evenly"
+        },
+        {
+          "sha": "efabfee08d5d77eae430cdaccaea4efacefac946",
+          "url": "https://github.com/airos-works/haiku/commit/efabfee08d5d77eae430cdaccaea4efacefac946",
+          "date": "2026-12-24T07:36:20Z",
+          "subject": "kernel: a contended rw_lock no longer costs a thread switch per use"
+        },
+        {
+          "sha": "e995c5d9c14c15e1db4baf8ca338261f831a3cfd",
+          "url": "https://github.com/airos-works/haiku/commit/e995c5d9c14c15e1db4baf8ca338261f831a3cfd",
+          "date": "2026-12-24T07:36:20Z",
+          "subject": "x86_cstates: processors no longer share cache lines for their idle times"
+        },
+        {
+          "sha": "896bda7f90cadcbc32a38a8cd0a8ea38ae79514b",
+          "url": "https://github.com/airos-works/haiku/commit/896bda7f90cadcbc32a38a8cd0a8ea38ae79514b",
+          "date": "2026-12-24T07:36:21Z",
+          "subject": "kernel: large port messages no longer map and unmap memory"
+        },
+        {
+          "sha": "33261b8ca7f0aa63c0f1dc8758a2e3fddb3f1edb",
+          "url": "https://github.com/airos-works/haiku/commit/33261b8ca7f0aa63c0f1dc8758a2e3fddb3f1edb",
+          "date": "2026-12-24T07:36:21Z",
+          "subject": "scheduler: threads that answer each other no longer keep others off a CPU"
+        },
+        {
+          "sha": "a63b6f0dbb9f4f452647817878b97a0dbb2edc01",
+          "url": "https://github.com/airos-works/haiku/commit/a63b6f0dbb9f4f452647817878b97a0dbb2edc01",
+          "date": "2026-12-24T09:43:51Z",
+          "subject": "Compositor: exercise full-layer updates in the Vulkan benchmark"
+        },
+        {
+          "sha": "3fa71851c00672f47c09a65c94d6b147f9a35676",
+          "url": "https://github.com/airos-works/haiku/commit/3fa71851c00672f47c09a65c94d6b147f9a35676",
+          "date": "2026-12-24T09:55:17Z",
+          "subject": "Compositor: batch sparse VRAM updates into a single Vulkan copy"
+        },
+        {
+          "sha": "ebaf9f4ef1304e5d27d0d8cc627c6b4fcf5fe3d8",
+          "url": "https://github.com/airos-works/haiku/commit/ebaf9f4ef1304e5d27d0d8cc627c6b4fcf5fe3d8",
+          "date": "2026-12-24T09:55:18Z",
+          "subject": "app_server: restore missing UI colors when loading compositor settings"
+        },
+        {
+          "sha": "e82b331a4cffc8e19870f14a897d774ffb197d36",
+          "url": "https://github.com/airos-works/haiku/commit/e82b331a4cffc8e19870f14a897d774ffb197d36",
+          "date": "2026-12-24T09:56:50Z",
+          "subject": "docs: record compositor palette and sparse upload measurements"
+        },
+        {
+          "sha": "31bfaf57b0c4685575d0edd282689b506ff5d6d7",
+          "url": "https://github.com/airos-works/haiku/commit/31bfaf57b0c4685575d0edd282689b506ff5d6d7",
+          "date": "2026-12-24T10:01:29Z",
+          "subject": "tcp: connecting again to a peer that still knows the old connection works"
+        },
+        {
+          "sha": "e407cc8573427522949e3ce9899a39b00b443902",
+          "url": "https://github.com/airos-works/haiku/commit/e407cc8573427522949e3ce9899a39b00b443902",
+          "date": "2026-12-24T10:01:29Z",
+          "subject": "tcp: a connection that starts quietly keeps its full start window"
+        },
+        {
+          "sha": "2fbd4ff867f951a099030059ad34468d285d923c",
+          "url": "https://github.com/airos-works/haiku/commit/2fbd4ff867f951a099030059ad34468d285d923c",
+          "date": "2026-12-24T10:01:30Z",
+          "subject": "tcp: a server's connections no longer share one hash bucket"
+        },
+        {
+          "sha": "61e1a296ff560dad98c55348e172e010c40aab95",
+          "url": "https://github.com/airos-works/haiku/commit/61e1a296ff560dad98c55348e172e010c40aab95",
+          "date": "2026-12-24T10:01:31Z",
+          "subject": "tcp: count the memory a buffer really takes"
+        },
+        {
+          "sha": "c2e6154f11f81f254d8f7e496fc0b7386c68399b",
+          "url": "https://github.com/airos-works/haiku/commit/c2e6154f11f81f254d8f7e496fc0b7386c68399b",
+          "date": "2026-12-24T10:01:32Z",
+          "subject": "network: a non-blocking send only copies what fits"
+        },
+        {
+          "sha": "3805b874a8236201ebf6b58338726d7f8587daa1",
+          "url": "https://github.com/airos-works/haiku/commit/3805b874a8236201ebf6b58338726d7f8587daa1",
+          "date": "2026-12-24T10:01:32Z",
+          "subject": "tcp: local connections can use more than one 64 KB window"
+        },
+        {
+          "sha": "bb1713a39dd5d7d4da9848eeb5dffd9c3cfb63d3",
+          "url": "https://github.com/airos-works/haiku/commit/bb1713a39dd5d7d4da9848eeb5dffd9c3cfb63d3",
+          "date": "2026-12-24T10:01:33Z",
+          "subject": "tcp: a server that shut down its side gets the client's end of stream"
+        },
+        {
+          "sha": "b7793a8ff901bdfe0710b493ccac9d4e95d897f0",
+          "url": "https://github.com/airos-works/haiku/commit/b7793a8ff901bdfe0710b493ccac9d4e95d897f0",
+          "date": "2026-12-24T10:01:33Z",
+          "subject": "AF_UNIX: a connection only takes the memory it uses"
+        },
+        {
+          "sha": "15bb0efaf163518837b604633d061ef284d1d363",
+          "url": "https://github.com/airos-works/haiku/commit/15bb0efaf163518837b604633d061ef284d1d363",
+          "date": "2026-12-24T10:01:33Z",
+          "subject": "AF_UNIX: all threads waiting on a socket learn that it was shut down"
+        },
+        {
+          "sha": "1797244a7cf3e2cc238f9f92016dc681679255c9",
+          "url": "https://github.com/airos-works/haiku/commit/1797244a7cf3e2cc238f9f92016dc681679255c9",
+          "date": "2026-12-24T10:01:34Z",
+          "subject": "tcp: several sockets can listen on the same port (SO_REUSEPORT)"
+        },
+        {
+          "sha": "fdbdfc27e3a8a1a4e0dd60265f99d36c43d57ec1",
+          "url": "https://github.com/airos-works/haiku/commit/fdbdfc27e3a8a1a4e0dd60265f99d36c43d57ec1",
+          "date": "2026-12-24T10:01:34Z",
+          "subject": "tcp: TCP_INFO and TCP_NOTSENT_LOWAT"
+        },
+        {
+          "sha": "2be40a6550eae9c90d22fcecc0fe8af6a7b9434a",
+          "url": "https://github.com/airos-works/haiku/commit/2be40a6550eae9c90d22fcecc0fe8af6a7b9434a",
+          "date": "2026-12-24T10:01:35Z",
+          "subject": "tcp: TCP_NOPUSH holds back incomplete segments"
+        },
+        {
+          "sha": "f6bb319ef786039ab179432305b8584021d17225",
+          "url": "https://github.com/airos-works/haiku/commit/f6bb319ef786039ab179432305b8584021d17225",
+          "date": "2026-12-24T10:01:35Z",
+          "subject": "tcp: the end of a stream is no longer lost when the device is busy"
+        },
+        {
+          "sha": "bf78aa659e4aa020d735a51476428c3ecd0497f3",
+          "url": "https://github.com/airos-works/haiku/commit/bf78aa659e4aa020d735a51476428c3ecd0497f3",
+          "date": "2026-12-24T10:01:35Z",
+          "subject": "tcp: many small writes wait for each other"
+        },
+        {
+          "sha": "5992c070c28b4aa70ff404eb235a91ee0d1033ca",
+          "url": "https://github.com/airos-works/haiku/commit/5992c070c28b4aa70ff404eb235a91ee0d1033ca",
+          "date": "2026-12-24T10:01:36Z",
+          "subject": "kernel: waiting for a thread no longer interrupts its system calls"
+        },
+        {
+          "sha": "1aa743f0e9f136dec4baef39a186247cb222f487",
+          "url": "https://github.com/airos-works/haiku/commit/1aa743f0e9f136dec4baef39a186247cb222f487",
+          "date": "2026-12-24T10:01:36Z",
+          "subject": "tcp: connections no longer stall when the clocks of the CPUs differ"
+        },
+        {
+          "sha": "97deff947b54c4a3ca767ee9bfa0a2e2db3cc97c",
+          "url": "https://github.com/airos-works/haiku/commit/97deff947b54c4a3ca767ee9bfa0a2e2db3cc97c",
+          "date": "2026-12-24T10:01:37Z",
+          "subject": "tcp: only a reset that answers our SYN refuses a connection"
+        },
+        {
+          "sha": "135a042b60646f80223ac06ad43279079e678f2b",
+          "url": "https://github.com/airos-works/haiku/commit/135a042b60646f80223ac06ad43279079e678f2b",
+          "date": "2026-12-24T10:01:37Z",
+          "subject": "tcp: a connection whose window closes at its end no longer hangs"
+        },
+        {
+          "sha": "0880bb63551d273b097b2c33d5c6dbbf3fea3fa7",
+          "url": "https://github.com/airos-works/haiku/commit/0880bb63551d273b097b2c33d5c6dbbf3fea3fa7",
+          "date": "2026-12-24T10:51:18Z",
+          "subject": "Merge perffix-sched: threads wake up on time, read/write locks and ports scale, Intel CPUs without HWP reach their turbo clock"
+        },
+        {
+          "sha": "7ebe5e0693f467df658e88d8b9058cb133814abf",
+          "url": "https://github.com/airos-works/haiku/commit/7ebe5e0693f467df658e88d8b9058cb133814abf",
+          "date": "2026-12-24T10:58:24Z",
+          "subject": "Merge perffix-tcp: network connections use less memory and CPU time, and no longer hang or get lost"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -21712,8 +21964,20 @@
       "group": "Build infrastructure",
       "description": "SDKs, packages, images and source provenance.",
       "ref": "main",
-      "head": "0db3240f83fd3170d546a1b53259f191868d078c",
+      "head": "4afa9c147eedc6ae875daee9e7f4547f49ec195b",
       "commits": [
+        {
+          "sha": "4afa9c147eedc6ae875daee9e7f4547f49ec195b",
+          "url": "https://github.com/airos-works/airos-ci/commit/4afa9c147eedc6ae875daee9e7f4547f49ec195b",
+          "date": "2026-12-24T11:32:12Z",
+          "subject": "curl: the time it works with never goes back on Haiku"
+        },
+        {
+          "sha": "a364e9e51064701b46a5b1402a53a2769afe02d9",
+          "url": "https://github.com/airos-works/airos-ci/commit/a364e9e51064701b46a5b1402a53a2769afe02d9",
+          "date": "2026-12-24T09:59:48Z",
+          "subject": "Summit's OpenSSL 4.0.4: two fixes of upstream's advisory of 22 December"
+        },
         {
           "sha": "0db3240f83fd3170d546a1b53259f191868d078c",
           "url": "https://github.com/airos-works/airos-ci/commit/0db3240f83fd3170d546a1b53259f191868d078c",
@@ -45935,8 +46199,656 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "a1ad0b004ea77e0b4f667857c09f3b920126d395",
+      "head": "7385bd1ccc490ea310c02ae087694c305cabe0aa",
       "commits": [
+        {
+          "sha": "7385bd1ccc490ea310c02ae087694c305cabe0aa",
+          "url": "https://github.com/airos-works/summit/commit/7385bd1ccc490ea310c02ae087694c305cabe0aa",
+          "date": "2026-12-24T14:03:18Z",
+          "subject": "Workflows: the other four pins of airos-ci follow air/OS's (#974)"
+        },
+        {
+          "sha": "fb169519967e386684125d30f808e99d1192959a",
+          "url": "https://github.com/airos-works/summit/commit/fb169519967e386684125d30f808e99d1192959a",
+          "date": "2026-12-24T14:01:43Z",
+          "subject": "air/OS builds take curl's fix for the time and OpenSSL's two (#974)"
+        },
+        {
+          "sha": "323fc1034a42cb4628b8ab1d67e560b497f0f3ba",
+          "url": "https://github.com/airos-works/summit/commit/323fc1034a42cb4628b8ab1d67e560b497f0f3ba",
+          "date": "2026-12-24T13:55:18Z",
+          "subject": "Tests: a file chosen in the dialog reaches a page on Windows (#996)"
+        },
+        {
+          "sha": "78c9155d96c04ff7ea87165da8f31826082e7495",
+          "url": "https://github.com/airos-works/summit/commit/78c9155d96c04ff7ea87165da8f31826082e7495",
+          "date": "2026-12-24T13:54:25Z",
+          "subject": "Android: with only Tor tabs open, scheduled requests wait (#831)"
+        },
+        {
+          "sha": "f19593f68c560e568b09b9b9a28674c936631d7f",
+          "url": "https://github.com/airos-works/summit/commit/f19593f68c560e568b09b9b9a28674c936631d7f",
+          "date": "2026-12-24T13:52:50Z",
+          "subject": "Android: HEVC can be encoded on phones (#850)"
+        },
+        {
+          "sha": "7cecaad1e0d14764888d96f73083bcdbcc0774fc",
+          "url": "https://github.com/airos-works/summit/commit/7cecaad1e0d14764888d96f73083bcdbcc0774fc",
+          "date": "2026-12-24T13:51:01Z",
+          "subject": "GNOME and KDE: say when the sandbox cannot be made, instead of ending (#988)"
+        },
+        {
+          "sha": "ede0e7defe0ebf241b9f120ceb6e7e732ddeda72",
+          "url": "https://github.com/airos-works/summit/commit/ede0e7defe0ebf241b9f120ceb6e7e732ddeda72",
+          "date": "2026-12-24T13:50:42Z",
+          "subject": "Linux: downloads of private and Tor windows leave the list with their last window"
+        },
+        {
+          "sha": "757ffebde5172d9b726f72e7d28e875e920dfa5d",
+          "url": "https://github.com/airos-works/summit/commit/757ffebde5172d9b726f72e7d28e875e920dfa5d",
+          "date": "2026-12-24T13:47:19Z",
+          "subject": "Windows: choosing a file for a page no longer ends Summit (#996)"
+        },
+        {
+          "sha": "85249136af6ef3c48cb5a7cea67516b83387fd23",
+          "url": "https://github.com/airos-works/summit/commit/85249136af6ef3c48cb5a7cea67516b83387fd23",
+          "date": "2026-12-24T13:33:57Z",
+          "subject": "Windows: HTTPS-Only in Tor windows, as on air/OS"
+        },
+        {
+          "sha": "fbca03796492af4e1dc4bca777b59c0f082aee24",
+          "url": "https://github.com/airos-works/summit/commit/fbca03796492af4e1dc4bca777b59c0f082aee24",
+          "date": "2026-12-24T13:30:08Z",
+          "subject": "Android: an extension's start page keeps the last session (#978)"
+        },
+        {
+          "sha": "90349b70978ca1d45a8b3517221bf150da6658c2",
+          "url": "https://github.com/airos-works/summit/commit/90349b70978ca1d45a8b3517221bf150da6658c2",
+          "date": "2026-12-24T13:24:55Z",
+          "subject": "Windows: with only Tor windows open, the filter lists' updates wait (#831)"
+        },
+        {
+          "sha": "8699a3ff41bcbe0f3749a43da674da0e11333f0e",
+          "url": "https://github.com/airos-works/summit/commit/8699a3ff41bcbe0f3749a43da674da0e11333f0e",
+          "date": "2026-12-24T13:18:34Z",
+          "subject": "GNOME and KDE: a file can be saved in any folder (#985)"
+        },
+        {
+          "sha": "f088088347373697234373694f419ad42ffdbbe1",
+          "url": "https://github.com/airos-works/summit/commit/f088088347373697234373694f419ad42ffdbbe1",
+          "date": "2026-12-24T13:17:15Z",
+          "subject": "Linux: going on over http counts for one host"
+        },
+        {
+          "sha": "e53cf2bf926c4d7bbf85e3cf8e9b59ff3050f4bf",
+          "url": "https://github.com/airos-works/summit/commit/e53cf2bf926c4d7bbf85e3cf8e9b59ff3050f4bf",
+          "date": "2026-12-24T13:15:06Z",
+          "subject": "Engine: a proxy that refuses https no longer keeps http pages from loading (#853)"
+        },
+        {
+          "sha": "82561b6d4c5f8598b78fdf72fb0af1a250e08aed",
+          "url": "https://github.com/airos-works/summit/commit/82561b6d4c5f8598b78fdf72fb0af1a250e08aed",
+          "date": "2026-12-24T13:14:39Z",
+          "subject": "Docs: what a proxy that refuses https leads to (#853)"
+        },
+        {
+          "sha": "68732ca251fa21e1552ca4f0e2d877f6daff5437",
+          "url": "https://github.com/airos-works/summit/commit/68732ca251fa21e1552ca4f0e2d877f6daff5437",
+          "date": "2026-12-24T13:13:00Z",
+          "subject": "air/OS: a lost or older key store takes the vault's sign-ins (#961)"
+        },
+        {
+          "sha": "c4b0cde7eb436678fa90e90dceeee62c2397b794",
+          "url": "https://github.com/airos-works/summit/commit/c4b0cde7eb436678fa90e90dceeee62c2397b794",
+          "date": "2026-12-24T13:03:10Z",
+          "subject": "Windows: the next start removes the pieces of downloads that a sudden stop left (#788)"
+        },
+        {
+          "sha": "7f19f83fc20d7800e6e2441a4d26a61ea743a2c9",
+          "url": "https://github.com/airos-works/summit/commit/7f19f83fc20d7800e6e2441a4d26a61ea743a2c9",
+          "date": "2026-12-24T12:58:20Z",
+          "subject": "Android: a received video goes on when its size becomes an odd number (#836)"
+        },
+        {
+          "sha": "8544219af8a2c24134a0ceb4ef1f046ae34d7d58",
+          "url": "https://github.com/airos-works/summit/commit/8544219af8a2c24134a0ceb4ef1f046ae34d7d58",
+          "date": "2026-12-24T12:52:41Z",
+          "subject": "air/OS: the key store's question comes to the front, and Summit says that it waits (#870)"
+        },
+        {
+          "sha": "0e13b009583631355a2c5b34be1b7236c63e779b",
+          "url": "https://github.com/airos-works/summit/commit/0e13b009583631355a2c5b34be1b7236c63e779b",
+          "date": "2026-12-24T12:52:40Z",
+          "subject": "air/OS: a group of unloaded tabs closes as a whole"
+        },
+        {
+          "sha": "776f4ebea0ce886f21039d26a61b526000d1206c",
+          "url": "https://github.com/airos-works/summit/commit/776f4ebea0ce886f21039d26a61b526000d1206c",
+          "date": "2026-12-24T12:52:40Z",
+          "subject": "air/OS: an extension's start page keeps the last session (#978)"
+        },
+        {
+          "sha": "a424a647319d4766a4bbf1afdb1d10576b030def",
+          "url": "https://github.com/airos-works/summit/commit/a424a647319d4766a4bbf1afdb1d10576b030def",
+          "date": "2026-12-24T12:43:27Z",
+          "subject": "air/OS, Windows: Twitch's live channels play (#895)"
+        },
+        {
+          "sha": "831101297a7a145ef42ae89a42f4d436e5803cf7",
+          "url": "https://github.com/airos-works/summit/commit/831101297a7a145ef42ae89a42f4d436e5803cf7",
+          "date": "2026-12-24T12:43:10Z",
+          "subject": "Tests: the size of a fragment's time box (#895)"
+        },
+        {
+          "sha": "752f8a2a4d7ccf605b9e3fa9547625aac8fac8e5",
+          "url": "https://github.com/airos-works/summit/commit/752f8a2a4d7ccf605b9e3fa9547625aac8fac8e5",
+          "date": "2026-12-24T12:41:34Z",
+          "subject": "Engine: no connection ahead to the http port of an address that is tried over https first"
+        },
+        {
+          "sha": "20e998f41bda8f0d257edbe7839894249c8a440b",
+          "url": "https://github.com/airos-works/summit/commit/20e998f41bda8f0d257edbe7839894249c8a440b",
+          "date": "2026-12-24T12:41:27Z",
+          "subject": "Linux: downloads go over https first, as pages do"
+        },
+        {
+          "sha": "c7556b0fa83347c4a866e5ced2174bfdb3e7342d",
+          "url": "https://github.com/airos-works/summit/commit/c7556b0fa83347c4a866e5ced2174bfdb3e7342d",
+          "date": "2026-12-24T12:41:19Z",
+          "subject": "Linux, Android: an http page opens when the site's https port gives no answer (#971)"
+        },
+        {
+          "sha": "ba3b3e3a6cf4ee5614a413feaede1b45dd514021",
+          "url": "https://github.com/airos-works/summit/commit/ba3b3e3a6cf4ee5614a413feaede1b45dd514021",
+          "date": "2026-12-24T12:41:12Z",
+          "subject": "Linux: a certificate that cannot be verified has no Continue where the site asks for secure connections only"
+        },
+        {
+          "sha": "e862f56852218e233b6593e1258e0cbc824ad62d",
+          "url": "https://github.com/airos-works/summit/commit/e862f56852218e233b6593e1258e0cbc824ad62d",
+          "date": "2026-12-24T12:41:03Z",
+          "subject": "Linux: Summit's own requests try a proxy password once, and a wrong one is not saved (#882)"
+        },
+        {
+          "sha": "fb3c32b7d252f8e009260e02211fae722ce2d796",
+          "url": "https://github.com/airos-works/summit/commit/fb3c32b7d252f8e009260e02211fae722ce2d796",
+          "date": "2026-12-24T12:40:25Z",
+          "subject": "Bounce records: a site is used when any of its hosts is (#966, #952)"
+        },
+        {
+          "sha": "56defc50a32e98f83a086af9748f44c753569a25",
+          "url": "https://github.com/airos-works/summit/commit/56defc50a32e98f83a086af9748f44c753569a25",
+          "date": "2026-12-24T12:40:24Z",
+          "subject": "Land filter lists, settings index, site forgetting and the rest again (#939, #952)"
+        },
+        {
+          "sha": "12d0614446705fb4dcac997737b754c258cfe8ca",
+          "url": "https://github.com/airos-works/summit/commit/12d0614446705fb4dcac997737b754c258cfe8ca",
+          "date": "2026-12-24T12:29:15Z",
+          "subject": "Engine updates: what a new list format needs before the move (#903)"
+        },
+        {
+          "sha": "cc967648dc7e254d10c368169f5e351f02cf29a6",
+          "url": "https://github.com/airos-works/summit/commit/cc967648dc7e254d10c368169f5e351f02cf29a6",
+          "date": "2026-12-24T12:27:06Z",
+          "subject": "Linux: a video that comes in small pieces goes on after a gap (#895)"
+        },
+        {
+          "sha": "6ad8773fc17ff94def49723ad28378082bc6fd58",
+          "url": "https://github.com/airos-works/summit/commit/6ad8773fc17ff94def49723ad28378082bc6fd58",
+          "date": "2026-12-24T12:26:47Z",
+          "subject": "Linux: how a stalled Media Source video goes on (#895)"
+        },
+        {
+          "sha": "5a9c1b55e19989a9c90641095e8b5db4927a70c8",
+          "url": "https://github.com/airos-works/summit/commit/5a9c1b55e19989a9c90641095e8b5db4927a70c8",
+          "date": "2026-12-24T12:24:42Z",
+          "subject": "KDE: the pause that ends a scroll on X11 is safely too long for a glide (#984)"
+        },
+        {
+          "sha": "5e12d2b45a6b2a87cbbb474cc025585a1e6f4fd7",
+          "url": "https://github.com/airos-works/summit/commit/5e12d2b45a6b2a87cbbb474cc025585a1e6f4fd7",
+          "date": "2026-12-24T12:14:57Z",
+          "subject": "KDE: a page glides on after a touchpad's scroll (#984)"
+        },
+        {
+          "sha": "73435d23571ccb0601f8c7665a212c80bc8e0b77",
+          "url": "https://github.com/airos-works/summit/commit/73435d23571ccb0601f8c7665a212c80bc8e0b77",
+          "date": "2026-12-24T12:12:14Z",
+          "subject": "Windows: --new-window and --private-window, and both in the taskbar's menu (#981)"
+        },
+        {
+          "sha": "66caab606973f25506caabfb39447f38c7a6482c",
+          "url": "https://github.com/airos-works/summit/commit/66caab606973f25506caabfb39447f38c7a6482c",
+          "date": "2026-12-24T12:11:14Z",
+          "subject": "GNOME and KDE: an extension's start page keeps the last session (#978)"
+        },
+        {
+          "sha": "5d2cc0ea76deecc71ec916b29b95b755dc037522",
+          "url": "https://github.com/airos-works/summit/commit/5d2cc0ea76deecc71ec916b29b95b755dc037522",
+          "date": "2026-12-24T12:07:15Z",
+          "subject": "air/OS: a start from a web app's launcher keeps the last session (#978)"
+        },
+        {
+          "sha": "549e99f8f0943e3dbe6138c1dde57b9593f7446a",
+          "url": "https://github.com/airos-works/summit/commit/549e99f8f0943e3dbe6138c1dde57b9593f7446a",
+          "date": "2026-12-24T12:07:15Z",
+          "subject": "Downloads go on after a change of the proxy or the network lock"
+        },
+        {
+          "sha": "7c43cc95cb80a31f0e0efc5a193e6c93af35c1ac",
+          "url": "https://github.com/airos-works/summit/commit/7c43cc95cb80a31f0e0efc5a193e6c93af35c1ac",
+          "date": "2026-12-24T12:07:15Z",
+          "subject": "A proxy's refusal is not a connection failure of the site (#923)"
+        },
+        {
+          "sha": "27aaf5826663c20ac20549a3d101c724d66ada88",
+          "url": "https://github.com/airos-works/summit/commit/27aaf5826663c20ac20549a3d101c724d66ada88",
+          "date": "2026-12-24T12:07:15Z",
+          "subject": "air/OS: a maximized window opens maximized again (#916)"
+        },
+        {
+          "sha": "a35907ede8109d35b63532093c6b456060181f65",
+          "url": "https://github.com/airos-works/summit/commit/a35907ede8109d35b63532093c6b456060181f65",
+          "date": "2026-12-24T12:07:15Z",
+          "subject": "air/OS: Undo after closing all tabs leaves no empty tab (#920)"
+        },
+        {
+          "sha": "3ed9c1681d25944a4cf40ef37684cf11ef9e7f56",
+          "url": "https://github.com/airos-works/summit/commit/3ed9c1681d25944a4cf40ef37684cf11ef9e7f56",
+          "date": "2026-12-24T12:07:15Z",
+          "subject": "air/OS: a proxy that does not answer is named, not the site (#923)"
+        },
+        {
+          "sha": "08ffa926d20af2bc7f728ddf2aade9e2c52017e2",
+          "url": "https://github.com/airos-works/summit/commit/08ffa926d20af2bc7f728ddf2aade9e2c52017e2",
+          "date": "2026-12-24T11:47:21Z",
+          "subject": "GNOME and KDE: a web app's or private window keeps the last session (#978)"
+        },
+        {
+          "sha": "eabc21b5af73dd2cb171979e4c2dd8de14465086",
+          "url": "https://github.com/airos-works/summit/commit/eabc21b5af73dd2cb171979e4c2dd8de14465086",
+          "date": "2026-12-24T11:42:00Z",
+          "subject": "Windows: saved entries as a list under the field, which keeps the keyboard (#968)"
+        },
+        {
+          "sha": "5f7564dfc7ad5ce3f9a04b2353cb68de5655cfce",
+          "url": "https://github.com/airos-works/summit/commit/5f7564dfc7ad5ce3f9a04b2353cb68de5655cfce",
+          "date": "2026-12-24T11:34:21Z",
+          "subject": "GNOME and KDE: a link that starts Summit keeps the last session's tabs (#978)"
+        },
+        {
+          "sha": "ddd3567f78bf438d1112729782bc9da434082ba7",
+          "url": "https://github.com/airos-works/summit/commit/ddd3567f78bf438d1112729782bc9da434082ba7",
+          "date": "2026-12-24T11:30:08Z",
+          "subject": "Content blocker: your filters and added lists block from the first page after an update that changes the lists' folder (#903)"
+        },
+        {
+          "sha": "c3aac008c8d08e763c66ae7eb91f42da95a50466",
+          "url": "https://github.com/airos-works/summit/commit/c3aac008c8d08e763c66ae7eb91f42da95a50466",
+          "date": "2026-12-24T11:28:23Z",
+          "subject": "Linux, Android: Secure DNS keeps its connection to the provider (#964)"
+        },
+        {
+          "sha": "91c1173f75ea1888c172db5da453bd4b7e073049",
+          "url": "https://github.com/airos-works/summit/commit/91c1173f75ea1888c172db5da453bd4b7e073049",
+          "date": "2026-12-24T11:28:21Z",
+          "subject": "Engine: a page's connections beside its requests ask for their route in one place"
+        },
+        {
+          "sha": "85c669029f0a788a06cf64202b553b115ca0058d",
+          "url": "https://github.com/airos-works/summit/commit/85c669029f0a788a06cf64202b553b115ca0058d",
+          "date": "2026-12-24T11:28:18Z",
+          "subject": "Linux: the question for a name and password no longer goes away while someone types (#882)"
+        },
+        {
+          "sha": "f8751306419d228941ba41bbc55430db350fb5cf",
+          "url": "https://github.com/airos-works/summit/commit/f8751306419d228941ba41bbc55430db350fb5cf",
+          "date": "2026-12-24T11:28:15Z",
+          "subject": "Linux: a page can read files the person chose outside the home folder (#803)"
+        },
+        {
+          "sha": "f60fd65e67440a421117fcab786baca466260085",
+          "url": "https://github.com/airos-works/summit/commit/f60fd65e67440a421117fcab786baca466260085",
+          "date": "2026-12-24T11:18:17Z",
+          "subject": "Linux: HTTPS-Only in Tor windows, as on air/OS"
+        },
+        {
+          "sha": "d07934de9ad220def06324670edc9d15d5869401",
+          "url": "https://github.com/airos-works/summit/commit/d07934de9ad220def06324670edc9d15d5869401",
+          "date": "2026-12-24T11:11:36Z",
+          "subject": "Engine: a long press as a page's first touch opens its menu (#960)"
+        },
+        {
+          "sha": "0452f6d990e990416f93df490ed3d41ec82c319d",
+          "url": "https://github.com/airos-works/summit/commit/0452f6d990e990416f93df490ed3d41ec82c319d",
+          "date": "2026-12-24T11:10:33Z",
+          "subject": "Android: a long press opens nothing when the page prevented the touch (#960)"
+        },
+        {
+          "sha": "72c1dc66b9b08569fa78303f3c3a806d8ecb65e3",
+          "url": "https://github.com/airos-works/summit/commit/72c1dc66b9b08569fa78303f3c3a806d8ecb65e3",
+          "date": "2026-12-24T11:09:49Z",
+          "subject": "Linux: the message about the limit of open files is marked"
+        },
+        {
+          "sha": "cbb2eb6fd8fa4b6b2872d92762d32058d40de495",
+          "url": "https://github.com/airos-works/summit/commit/cbb2eb6fd8fa4b6b2872d92762d32058d40de495",
+          "date": "2026-12-24T11:02:20Z",
+          "subject": "Tests: no file-size limit for the core test on Haiku"
+        },
+        {
+          "sha": "eafc2b2e9e6afed5fb648a5efea762c618e3380a",
+          "url": "https://github.com/airos-works/summit/commit/eafc2b2e9e6afed5fb648a5efea762c618e3380a",
+          "date": "2026-12-24T10:55:59Z",
+          "subject": "GNOME and KDE: a proxy that cannot be reached is named, not the site (#923)"
+        },
+        {
+          "sha": "1baa1d161a3766b8a04f4d7627ef6490390ecac1",
+          "url": "https://github.com/airos-works/summit/commit/1baa1d161a3766b8a04f4d7627ef6490390ecac1",
+          "date": "2026-12-24T10:43:27Z",
+          "subject": "Filter lists: many hiding rules no longer end Summit (#970)"
+        },
+        {
+          "sha": "f949b36810ab537c560c3f0ad7be67aa629ade4c",
+          "url": "https://github.com/airos-works/summit/commit/f949b36810ab537c560c3f0ad7be67aa629ade4c",
+          "date": "2026-12-24T10:43:19Z",
+          "subject": "Linux: the start test runs on the installed .deb packages too (#972)"
+        },
+        {
+          "sha": "889c42ccd18f66612aa9c3f64f7cbc9b993f99d4",
+          "url": "https://github.com/airos-works/summit/commit/889c42ccd18f66612aa9c3f64f7cbc9b993f99d4",
+          "date": "2026-12-24T10:41:45Z",
+          "subject": "GNOME: a closed tab lets its page and web process go (#972)"
+        },
+        {
+          "sha": "b6a72e2f47e88706435cc3b9ac18d8f11b271c4f",
+          "url": "https://github.com/airos-works/summit/commit/b6a72e2f47e88706435cc3b9ac18d8f11b271c4f",
+          "date": "2026-12-24T10:33:03Z",
+          "subject": "Sync: the same address saved on two devices becomes one entry (#935)"
+        },
+        {
+          "sha": "b44f14ae12ac247346ac46d36f726686a297a2b3",
+          "url": "https://github.com/airos-works/summit/commit/b44f14ae12ac247346ac46d36f726686a297a2b3",
+          "date": "2026-12-24T10:33:03Z",
+          "subject": "Windows: addresses and cards are saved and filled without Summit Sync (#935)"
+        },
+        {
+          "sha": "a6e36d68462963bd3dcd9f15f407bedcfcb3d0f6",
+          "url": "https://github.com/airos-works/summit/commit/a6e36d68462963bd3dcd9f15f407bedcfcb3d0f6",
+          "date": "2026-12-24T10:25:06Z",
+          "subject": "Content blocker: a compile that is cut short leaves nothing behind (#904)"
+        },
+        {
+          "sha": "1cff4892c443ca4eef5b7d75577c71f35f89ce91",
+          "url": "https://github.com/airos-works/summit/commit/1cff4892c443ca4eef5b7d75577c71f35f89ce91",
+          "date": "2026-12-24T10:25:06Z",
+          "subject": "A save that was cut short when Summit was ended is used at the next start (#908)"
+        },
+        {
+          "sha": "358b09c9be93180583da2c0e18b42be589c2b3e4",
+          "url": "https://github.com/airos-works/summit/commit/358b09c9be93180583da2c0e18b42be589c2b3e4",
+          "date": "2026-12-24T10:18:44Z",
+          "subject": "Windows: the address field shows whether the page's connection is secure (#937)"
+        },
+        {
+          "sha": "1dec9d357c6b701e29d7873b5a77c9eb071905bf",
+          "url": "https://github.com/airos-works/summit/commit/1dec9d357c6b701e29d7873b5a77c9eb071905bf",
+          "date": "2026-12-24T10:18:44Z",
+          "subject": "Windows: a screen reader says Block Element's hint and what is wrong with a rule (#907)"
+        },
+        {
+          "sha": "60659ea4fa8daf4ef0762b6a42305e886eaabc12",
+          "url": "https://github.com/airos-works/summit/commit/60659ea4fa8daf4ef0762b6a42305e886eaabc12",
+          "date": "2026-12-24T10:16:39Z",
+          "subject": "Tests: the link test runs without its sources, the MCP test on iOS"
+        },
+        {
+          "sha": "249f7f2beeab61698c05abe83a8a83e5cc00ccc9",
+          "url": "https://github.com/airos-works/summit/commit/249f7f2beeab61698c05abe83a8a83e5cc00ccc9",
+          "date": "2026-12-24T10:09:58Z",
+          "subject": "Linux: Save Image As works for a picture that is part of the page (#963)"
+        },
+        {
+          "sha": "872e6d22be35fe6ee73934d4bff900bf8c501377",
+          "url": "https://github.com/airos-works/summit/commit/872e6d22be35fe6ee73934d4bff900bf8c501377",
+          "date": "2026-12-24T10:09:58Z",
+          "subject": "Linux: Escape closes an extension's popup, and the page has the keys again (#965)"
+        },
+        {
+          "sha": "3194bb86f786a48673fe9743437e455681543a95",
+          "url": "https://github.com/airos-works/summit/commit/3194bb86f786a48673fe9743437e455681543a95",
+          "date": "2026-12-24T10:01:31Z",
+          "subject": "Library watch: a pin for Summit's own OpenSSL 4, and the review of its report"
+        },
+        {
+          "sha": "b9f45bc42a1bc3ca3a43aca253a4f60748a13c26",
+          "url": "https://github.com/airos-works/summit/commit/b9f45bc42a1bc3ca3a43aca253a4f60748a13c26",
+          "date": "2026-12-24T09:46:24Z",
+          "subject": "A form is not sent again without a question: shared part, GNOME and KDE (#912)"
+        },
+        {
+          "sha": "1e3f887f26dc755850f7ab048452d0bfdbad9389",
+          "url": "https://github.com/airos-works/summit/commit/1e3f887f26dc755850f7ab048452d0bfdbad9389",
+          "date": "2026-12-24T09:35:03Z",
+          "subject": "Tests on Haiku, Windows installer: two checks that failed on main"
+        },
+        {
+          "sha": "3cbb247a2023946dc53aff7ae98d0bfa7bdd5149",
+          "url": "https://github.com/airos-works/summit/commit/3cbb247a2023946dc53aff7ae98d0bfa7bdd5149",
+          "date": "2026-12-24T08:42:31Z",
+          "subject": "Windows: Block Element, and the offer of the list for the system's language (#907)"
+        },
+        {
+          "sha": "3b3956dd05bcb2f2d14b33f104254f8d24a7c0f5",
+          "url": "https://github.com/airos-works/summit/commit/3b3956dd05bcb2f2d14b33f104254f8d24a7c0f5",
+          "date": "2026-12-24T08:33:58Z",
+          "subject": "Linux, Android: a proxy asks for the password again after Cancel (#924)"
+        },
+        {
+          "sha": "8071c614c45b6b0ffe0f32c29c154768b485f265",
+          "url": "https://github.com/airos-works/summit/commit/8071c614c45b6b0ffe0f32c29c154768b485f265",
+          "date": "2026-12-24T08:33:58Z",
+          "subject": "Linux: log messages say what happened, not where"
+        },
+        {
+          "sha": "501734997f63611b13aab8da41c931b55222bccd",
+          "url": "https://github.com/airos-works/summit/commit/501734997f63611b13aab8da41c931b55222bccd",
+          "date": "2026-12-24T08:22:47Z",
+          "subject": "Package test: ask again only for a connection that never reached Summit"
+        },
+        {
+          "sha": "0f8a434ee9425441bf4bebafc10f33494383147a",
+          "url": "https://github.com/airos-works/summit/commit/0f8a434ee9425441bf4bebafc10f33494383147a",
+          "date": "2026-12-24T08:22:47Z",
+          "subject": "MCP: every connection that Summit loses itself is in the log"
+        },
+        {
+          "sha": "590b36233fa28ddf76cb9830c1c0770332aa15a3",
+          "url": "https://github.com/airos-works/summit/commit/590b36233fa28ddf76cb9830c1c0770332aa15a3",
+          "date": "2026-12-24T08:15:55Z",
+          "subject": "Sync: a profile folder copied to another computer becomes a device of its own (#961)"
+        },
+        {
+          "sha": "925687df048c00d6e11b2a78f126f613d3107cb8",
+          "url": "https://github.com/airos-works/summit/commit/925687df048c00d6e11b2a78f126f613d3107cb8",
+          "date": "2026-12-24T08:15:55Z",
+          "subject": "Windows: passwords are saved and filled without Summit Sync (#935)"
+        },
+        {
+          "sha": "3438ab5f8be67f7faeb11c78966809e78f7953db",
+          "url": "https://github.com/airos-works/summit/commit/3438ab5f8be67f7faeb11c78966809e78f7953db",
+          "date": "2026-12-24T08:15:54Z",
+          "subject": "Passwords: typing a name and going on with Tab is no longer interrupted (#935)"
+        },
+        {
+          "sha": "c37a195b07ad59a4450f2eaecb5a05da6fe52151",
+          "url": "https://github.com/airos-works/summit/commit/c37a195b07ad59a4450f2eaecb5a05da6fe52151",
+          "date": "2026-12-24T08:07:32Z",
+          "subject": "Linux: the package build starts the AppImage on a newer system (#926)"
+        },
+        {
+          "sha": "9d696f5e1427473810fd34d09219c95d03d298ce",
+          "url": "https://github.com/airos-works/summit/commit/9d696f5e1427473810fd34d09219c95d03d298ce",
+          "date": "2026-12-24T08:03:55Z",
+          "subject": "Engine, Linux: a crash shows at once, not when its core dump is written (#845)"
+        },
+        {
+          "sha": "969a0b965aac27b6ab8c79ef028b56749cce8865",
+          "url": "https://github.com/airos-works/summit/commit/969a0b965aac27b6ab8c79ef028b56749cce8865",
+          "date": "2026-12-24T08:03:54Z",
+          "subject": "Engine: a paused video shows the picture it was moved to (#898)"
+        },
+        {
+          "sha": "37374b7625d8ab12901f5a2074309e0de0780bb3",
+          "url": "https://github.com/airos-works/summit/commit/37374b7625d8ab12901f5a2074309e0de0780bb3",
+          "date": "2026-12-24T08:02:18Z",
+          "subject": "Android: the off-the-record question stands under the site's address"
+        },
+        {
+          "sha": "a8fa9e1462b50832f08b5cda333f53e53f6f563c",
+          "url": "https://github.com/airos-works/summit/commit/a8fa9e1462b50832f08b5cda333f53e53f6f563c",
+          "date": "2026-12-24T08:01:00Z",
+          "subject": "Linux: Summit's warning pages belong to no website"
+        },
+        {
+          "sha": "1851a2168c87394566de2b0532ee9267b7e5ffc0",
+          "url": "https://github.com/airos-works/summit/commit/1851a2168c87394566de2b0532ee9267b7e5ffc0",
+          "date": "2026-12-24T08:01:00Z",
+          "subject": "Linux: a bounce through one host does not forget the whole site"
+        },
+        {
+          "sha": "a46849a41649e3e370f234f1868096eb7157cefc",
+          "url": "https://github.com/airos-works/summit/commit/a46849a41649e3e370f234f1868096eb7157cefc",
+          "date": "2026-12-24T08:01:00Z",
+          "subject": "Revert the new GNOME and KDE settings (#939, #952) until they are tested on an existing profile"
+        },
+        {
+          "sha": "ca0313325981980087a10df69944c74f4a7ff8d6",
+          "url": "https://github.com/airos-works/summit/commit/ca0313325981980087a10df69944c74f4a7ff8d6",
+          "date": "2026-12-24T07:47:16Z",
+          "subject": "Android: Summit's own pages belong to no website"
+        },
+        {
+          "sha": "dd2e143e0778c61e082425147a19fb6a54a05df6",
+          "url": "https://github.com/airos-works/summit/commit/dd2e143e0778c61e082425147a19fb6a54a05df6",
+          "date": "2026-12-24T07:34:26Z",
+          "subject": "GNOME and KDE: translation rules and language packs in Preferences (#952)"
+        },
+        {
+          "sha": "beb38645280dc07f98c3ac4a92312a9e10dbb8b6",
+          "url": "https://github.com/airos-works/summit/commit/beb38645280dc07f98c3ac4a92312a9e10dbb8b6",
+          "date": "2026-12-24T07:34:26Z",
+          "subject": "GNOME and KDE: Split View, panes, Duplicate Tab and Media Controls as commands (#952)"
+        },
+        {
+          "sha": "bafe1b0c97c750daf7bbc79646af5cfa37f828c3",
+          "url": "https://github.com/airos-works/summit/commit/bafe1b0c97c750daf7bbc79646af5cfa37f828c3",
+          "date": "2026-12-24T07:34:25Z",
+          "subject": "GNOME and KDE: forget sites when their last tab closes, and the sites with data (#952)"
+        },
+        {
+          "sha": "2d4df9a60bae2bc95512f571349e6449bb6dcef6",
+          "url": "https://github.com/airos-works/summit/commit/2d4df9a60bae2bc95512f571349e6449bb6dcef6",
+          "date": "2026-12-24T07:34:25Z",
+          "subject": "The address field finds every setting (#952)"
+        },
+        {
+          "sha": "295baee52fc265278648acd4579fced6aa7c8080",
+          "url": "https://github.com/airos-works/summit/commit/295baee52fc265278648acd4579fced6aa7c8080",
+          "date": "2026-12-24T07:34:25Z",
+          "subject": "Linux: bounce tracking and \"used sites\" count for the whole site (#952)"
+        },
+        {
+          "sha": "93b8debe18034270ef8ee19b328d9293dc1e7db4",
+          "url": "https://github.com/airos-works/summit/commit/93b8debe18034270ef8ee19b328d9293dc1e7db4",
+          "date": "2026-12-24T07:34:25Z",
+          "subject": "GNOME and KDE: choose the spelling language in Preferences (#952)"
+        },
+        {
+          "sha": "7a53e8712fd3189570eb49d29ebbe2fb8f213def",
+          "url": "https://github.com/airos-works/summit/commit/7a53e8712fd3189570eb49d29ebbe2fb8f213def",
+          "date": "2026-12-24T07:34:24Z",
+          "subject": "Settings index: every row of the GNOME, KDE and Windows Preferences (#952)"
+        },
+        {
+          "sha": "8cf32f6dc0339e2e0abea76442edbee78a0c50d4",
+          "url": "https://github.com/airos-works/summit/commit/8cf32f6dc0339e2e0abea76442edbee78a0c50d4",
+          "date": "2026-12-24T07:34:24Z",
+          "subject": "GNOME and KDE: Filter lists and the blocker's switches in Preferences (#939)"
+        },
+        {
+          "sha": "553e785447633237ae51e95fc7c9193c7e18750c",
+          "url": "https://github.com/airos-works/summit/commit/553e785447633237ae51e95fc7c9193c7e18750c",
+          "date": "2026-12-24T07:27:15Z",
+          "subject": "Package test: a connection that Summit drops fails the test, with its log"
+        },
+        {
+          "sha": "c8814f8da1b1b4c9bdcaefff365732874b28a2c9",
+          "url": "https://github.com/airos-works/summit/commit/c8814f8da1b1b4c9bdcaefff365732874b28a2c9",
+          "date": "2026-12-24T07:27:15Z",
+          "subject": "air/OS: writing to a closed connection does not end Summit"
+        },
+        {
+          "sha": "5befbd361425bbbf62ded97096c3864002bdb503",
+          "url": "https://github.com/airos-works/summit/commit/5befbd361425bbbf62ded97096c3864002bdb503",
+          "date": "2026-12-24T07:18:14Z",
+          "subject": "Linux: Forget This Site forgets the whole site"
+        },
+        {
+          "sha": "dc128758a38db027f0c10242ea06224f7413baf9",
+          "url": "https://github.com/airos-works/summit/commit/dc128758a38db027f0c10242ea06224f7413baf9",
+          "date": "2026-12-24T07:18:14Z",
+          "subject": "Linux: site icons are cleared with the history"
+        },
+        {
+          "sha": "cfbcd34262df8e99cdf392fafcbfe1ec5772418e",
+          "url": "https://github.com/airos-works/summit/commit/cfbcd34262df8e99cdf392fafcbfe1ec5772418e",
+          "date": "2026-12-24T07:17:45Z",
+          "subject": "KDE: a key that is held is one key to a page"
+        },
+        {
+          "sha": "7edcad5e2c0ab065f235bf1c41f7d0e4ea8de810",
+          "url": "https://github.com/airos-works/summit/commit/7edcad5e2c0ab065f235bf1c41f7d0e4ea8de810",
+          "date": "2026-12-24T07:17:45Z",
+          "subject": "Linux: dead keys and input methods work in pages (#932)"
+        },
+        {
+          "sha": "39ab21a41509c5c259c4772b523d7b0c1a5a00b2",
+          "url": "https://github.com/airos-works/summit/commit/39ab21a41509c5c259c4772b523d7b0c1a5a00b2",
+          "date": "2026-12-24T06:59:44Z",
+          "subject": "Block Element: events that a page makes itself choose nothing"
+        },
+        {
+          "sha": "091480529bc565f069119674f3a26a52dfa049a9",
+          "url": "https://github.com/airos-works/summit/commit/091480529bc565f069119674f3a26a52dfa049a9",
+          "date": "2026-12-24T06:54:04Z",
+          "subject": "air/OS package test: wait until Summit's own server in the VM answers"
+        },
+        {
+          "sha": "832c540c3c93b8a6b704137ea29aa2cb350190e2",
+          "url": "https://github.com/airos-works/summit/commit/832c540c3c93b8a6b704137ea29aa2cb350190e2",
+          "date": "2026-12-24T06:48:58Z",
+          "subject": "Sync: a lost, damaged or older profile takes the vault's data, and deletes nothing there (#961)"
+        },
+        {
+          "sha": "957dc303291f02a0b1378e54c6466b4e73a0bda5",
+          "url": "https://github.com/airos-works/summit/commit/957dc303291f02a0b1378e54c6466b4e73a0bda5",
+          "date": "2026-12-24T06:48:58Z",
+          "subject": "Sync: a list of sign-ins that starts again takes the vault's, and deletes nothing there"
+        },
+        {
+          "sha": "55af8bc3df63e4e2b7f2d164b3b4ec996e2ca78c",
+          "url": "https://github.com/airos-works/summit/commit/55af8bc3df63e4e2b7f2d164b3b4ec996e2ca78c",
+          "date": "2026-12-24T06:38:06Z",
+          "subject": "Merge engine-next: the engine changes of 23 and 24 December"
+        },
+        {
+          "sha": "f92bbfa4a6406360315fe728611046459dd74b51",
+          "url": "https://github.com/airos-works/summit/commit/f92bbfa4a6406360315fe728611046459dd74b51",
+          "date": "2026-12-24T06:36:30Z",
+          "subject": "Engine: a long press after a cancelled touch opens its menu (#883)"
+        },
         {
           "sha": "a1ad0b004ea77e0b4f667857c09f3b920126d395",
           "url": "https://github.com/airos-works/summit/commit/a1ad0b004ea77e0b4f667857c09f3b920126d395",
@@ -46418,10 +47330,28 @@
           "subject": "Android: the address field follows the page that is shown"
         },
         {
+          "sha": "3fe59613fa759c1da9d7c2a3844c76bf78dbe317",
+          "url": "https://github.com/airos-works/summit/commit/3fe59613fa759c1da9d7c2a3844c76bf78dbe317",
+          "date": "2026-12-24T01:18:04Z",
+          "subject": "Engine, Linux: a page draws in software when NVIDIA's driver runs out of contexts (#755)"
+        },
+        {
+          "sha": "b6453eeb77733d431ea132770d974ce014384bb8",
+          "url": "https://github.com/airos-works/summit/commit/b6453eeb77733d431ea132770d974ce014384bb8",
+          "date": "2026-12-24T01:17:14Z",
+          "subject": "Engine: a page goes on after a lost context found while it paints (#867, #852)"
+        },
+        {
           "sha": "08b10b82744419ff01c7cb2f0573f5ee020c2625",
           "url": "https://github.com/airos-works/summit/commit/08b10b82744419ff01c7cb2f0573f5ee020c2625",
           "date": "2026-12-24T01:15:27Z",
           "subject": "Tests, Android: press the buttons of Summit's own pages (#815)"
+        },
+        {
+          "sha": "65ed9ecaa4c25d4a75444ea577773b70e7d9cf52",
+          "url": "https://github.com/airos-works/summit/commit/65ed9ecaa4c25d4a75444ea577773b70e7d9cf52",
+          "date": "2026-12-24T01:07:57Z",
+          "subject": "Engine, Linux: the first page's requests are checked for disguised trackers too (#865)"
         },
         {
           "sha": "c666dfc1cdc7ce139321b422d433bc9b19c474f9",
@@ -46446,6 +47376,12 @@
           "url": "https://github.com/airos-works/summit/commit/2d02597d4acb93cb1e0ce4cc8db18c39c4dd2fa3",
           "date": "2026-12-24T01:04:21Z",
           "subject": "Test: one damaged entry of the history is left out, the rest stays"
+        },
+        {
+          "sha": "1e5a12804fd7a013934908491fa3dca6c683b0fc",
+          "url": "https://github.com/airos-works/summit/commit/1e5a12804fd7a013934908491fa3dca6c683b0fc",
+          "date": "2026-12-24T00:38:36Z",
+          "subject": "Merge main into engine-next"
         },
         {
           "sha": "f90cb402b129b5d709bb5cd6d0cee7830e01abfb",
@@ -46562,6 +47498,12 @@
           "subject": "Docs: where the last picture of an ended video comes from on Android (#876)"
         },
         {
+          "sha": "203e6c0f4e8fbaa6e6bad2ad2f591eb7c458c09e",
+          "url": "https://github.com/airos-works/summit/commit/203e6c0f4e8fbaa6e6bad2ad2f591eb7c458c09e",
+          "date": "2026-12-24T00:04:14Z",
+          "subject": "Engine: put back the touch and pointercancel changes lost from the patch (#883, #455)"
+        },
+        {
           "sha": "ba8f297959242e82a6ce30579b37a7202e14474c",
           "url": "https://github.com/airos-works/summit/commit/ba8f297959242e82a6ce30579b37a7202e14474c",
           "date": "2026-12-24T00:01:23Z",
@@ -46572,6 +47514,12 @@
           "url": "https://github.com/airos-works/summit/commit/fce78b20108a66ea2cb224d7cfdc8515b06754bb",
           "date": "2026-12-24T00:01:23Z",
           "subject": "air/OS: Preferences says when Automatic secure DNS uses the system's DNS"
+        },
+        {
+          "sha": "50b16a8affa76b128b8be85accc7b566a1046dfa",
+          "url": "https://github.com/airos-works/summit/commit/50b16a8affa76b128b8be85accc7b566a1046dfa",
+          "date": "2026-12-24T00:01:21Z",
+          "subject": "Engine: a heavy page that was left gives its memory back (#862)"
         },
         {
           "sha": "198f821b133c7e2fea8c9be79d49f16ed7e5d157",
@@ -46592,6 +47540,36 @@
           "subject": "Docs: when WebKit sends icecandidateerror (#884)"
         },
         {
+          "sha": "8c23806fa4a58485ca6dab879bb3119b501f2daa",
+          "url": "https://github.com/airos-works/summit/commit/8c23806fa4a58485ca6dab879bb3119b501f2daa",
+          "date": "2026-12-23T23:50:00Z",
+          "subject": "Engine: compiling a block list writes no temporary files (#873)"
+        },
+        {
+          "sha": "1f31f6a30e5fec7d66d508a5462fd8fceada4e0a",
+          "url": "https://github.com/airos-works/summit/commit/1f31f6a30e5fec7d66d508a5462fd8fceada4e0a",
+          "date": "2026-12-23T23:49:54Z",
+          "subject": "Engine: a page's hiding rules are no longer collected and removed one by one (#868)"
+        },
+        {
+          "sha": "fcbc4ee72a8acb86bfa19f26934ee7f9c0e9883a",
+          "url": "https://github.com/airos-works/summit/commit/fcbc4ee72a8acb86bfa19f26934ee7f9c0e9883a",
+          "date": "2026-12-23T23:49:46Z",
+          "subject": "Engine: DOM changes count without a call for a thread-local variable (#764)"
+        },
+        {
+          "sha": "a8c55ebfd22b9ac1134b12a34d3df50417538ab4",
+          "url": "https://github.com/airos-works/summit/commit/a8c55ebfd22b9ac1134b12a34d3df50417538ab4",
+          "date": "2026-12-23T23:48:39Z",
+          "subject": "Tests: hiding rules with a site's exceptions, and the pipeline test compiles again (#868)"
+        },
+        {
+          "sha": "f934c4061959f102b5436e15c4b979d8732d41cf",
+          "url": "https://github.com/airos-works/summit/commit/f934c4061959f102b5436e15c4b979d8732d41cf",
+          "date": "2026-12-23T23:48:39Z",
+          "subject": "Docs: results of the memory and content blocker changes (#862, #868, #873)"
+        },
+        {
           "sha": "dbbdfbdbd2d7a6d069e3db1afce5dd9cde6d80c2",
           "url": "https://github.com/airos-works/summit/commit/dbbdfbdbd2d7a6d069e3db1afce5dd9cde6d80c2",
           "date": "2026-12-23T23:48:34Z",
@@ -46610,6 +47588,18 @@
           "subject": "GNOME and KDE: a small window can stay above other windows (#841)"
         },
         {
+          "sha": "517e4b3032c2f6534ea696448bf209619b9eaafc",
+          "url": "https://github.com/airos-works/summit/commit/517e4b3032c2f6534ea696448bf209619b9eaafc",
+          "date": "2026-12-23T23:37:24Z",
+          "subject": "Engine, Linux: touches reach the page of a cross-site iframe (#455)"
+        },
+        {
+          "sha": "35f38f2e855767898971b85a55a5d44a72c39833",
+          "url": "https://github.com/airos-works/summit/commit/35f38f2e855767898971b85a55a5d44a72c39833",
+          "date": "2026-12-23T23:37:15Z",
+          "subject": "Engine: a touch that is cancelled again gets its pointercancel again (#883)"
+        },
+        {
           "sha": "6fe6a739836aeab0a345afb5c313f370ef98baf8",
           "url": "https://github.com/airos-works/summit/commit/6fe6a739836aeab0a345afb5c313f370ef98baf8",
           "date": "2026-12-23T23:27:13Z",
@@ -46620,6 +47610,12 @@
           "url": "https://github.com/airos-works/summit/commit/a8706beda6b29fc08161f7e07663d04b8f18be98",
           "date": "2026-12-23T23:27:13Z",
           "subject": "Windows: say that a proxy script cannot be followed, and wait for a choice (#879)"
+        },
+        {
+          "sha": "22f93e5dd1f40c62e38c457a9ab2aa933051f254",
+          "url": "https://github.com/airos-works/summit/commit/22f93e5dd1f40c62e38c457a9ab2aa933051f254",
+          "date": "2026-12-23T23:14:08Z",
+          "subject": "Engine and Linux: pages use the compiled block lists' files, not a copy"
         },
         {
           "sha": "2ba6c5c71ac30770c16b5f954056b621243538f2",
@@ -75930,138 +76926,138 @@
   "images": [
     {
       "target": "x86_64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261224024350-15d2dab519",
-      "published": "2026-12-24T02:53:28Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-x86_64-20261224103909-e82b331a4c",
+      "published": "2026-12-24T10:53:51Z",
       "assets": [
         {
           "name": "airos-x86_64.iso.xz",
-          "size": 1318767440,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261224024350-15d2dab519/airos-x86_64.iso.xz",
-          "digest": "sha256:f81246e7c95604ea3443321bf9c3406690936afe891271de228512c7a4628164"
+          "size": 1318844316,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261224103909-e82b331a4c/airos-x86_64.iso.xz",
+          "digest": "sha256:a4aa55c77f2c06584aea154a752626d0df425b6ca07771b30c4aacbdf1a26d7b"
         },
         {
           "name": "airos-x86_64.iso.xz.sha256",
           "size": 86,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261224024350-15d2dab519/airos-x86_64.iso.xz.sha256",
-          "digest": "sha256:c57b4a8f7b7ba9eda337cdf7d9765174e6b580cb3ec8fa6fa56a15d47d8168ff"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261224103909-e82b331a4c/airos-x86_64.iso.xz.sha256",
+          "digest": "sha256:d3b66f731e6deaee6890e48f16517956b8e961a6d6116aa1bb13ff15b9e5ea79"
         },
         {
           "name": "manifest.json",
           "size": 14905,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261224024350-15d2dab519/manifest.json",
-          "digest": "sha256:3547c6394f679a10db60ece03581fdd0e4e88f5c9cbd258bca2fa57e8bfd5f8f"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20261224103909-e82b331a4c/manifest.json",
+          "digest": "sha256:3006b62eec9160f3a5c55385fbfb190c15ab94910fbceacb611c901508dd2bda"
         }
       ]
     },
     {
       "target": "arm64",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261224015055-15d2dab519",
-      "published": "2026-12-24T01:55:48Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-arm64-20261224103355-e82b331a4c",
+      "published": "2026-12-24T10:44:17Z",
       "assets": [
         {
           "name": "airos-arm64.iso.xz",
-          "size": 760666852,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261224015055-15d2dab519/airos-arm64.iso.xz",
-          "digest": "sha256:c3fc0160ce8ae6b1c637bd9b66ca29814a465a42eb79b69c18928d8297bb2cd1"
+          "size": 760790284,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261224103355-e82b331a4c/airos-arm64.iso.xz",
+          "digest": "sha256:84e8c74ca27f33697d8dad8ec171262fd894a2a40b8e6255604ef6ff7c49eff9"
         },
         {
           "name": "airos-arm64.iso.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261224015055-15d2dab519/airos-arm64.iso.xz.sha256",
-          "digest": "sha256:695cf701763b314d8697e09b56974e05b06d1994046e3a682dde6cf83eaad490"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261224103355-e82b331a4c/airos-arm64.iso.xz.sha256",
+          "digest": "sha256:a7d5c9fc1f4840bb86eb9bdcd0fd0726cb36783d3acc156490588977624e69a5"
         },
         {
           "name": "manifest.json",
           "size": 15918,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261224015055-15d2dab519/manifest.json",
-          "digest": "sha256:0ca28d1654143e73083bd7f027d71e76809315589c44c849f8930d135aea74e3"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-arm64-20261224103355-e82b331a4c/manifest.json",
+          "digest": "sha256:94017da9a8526be5c2c5ae061b67031c700b1a88eb95ae08d1f044a86dd4a124"
         }
       ]
     },
     {
       "target": "rpi4",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261224021533-15d2dab519",
-      "published": "2026-12-24T02:17:45Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-rpi4-20261224132352-7ebe5e0693",
+      "published": "2026-12-24T13:26:28Z",
       "assets": [
         {
           "name": "airos-rpi4.img.xz",
-          "size": 752215236,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261224021533-15d2dab519/airos-rpi4.img.xz",
-          "digest": "sha256:182a0ea5b476e9f3eab95e381b78dc73d0517598d47a65e9d3a4a82ef806ac8a"
+          "size": 752288024,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261224132352-7ebe5e0693/airos-rpi4.img.xz",
+          "digest": "sha256:d6f9d6604c9bb4a85beb29745a0e346913ee1619c71b28162d5c5376f08b65bb"
         },
         {
           "name": "airos-rpi4.img.xz.sha256",
           "size": 84,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261224021533-15d2dab519/airos-rpi4.img.xz.sha256",
-          "digest": "sha256:e2e004f9cfd02d6a4d510717490d219ca44ef173bfe1384340d377901f7d2cbc"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261224132352-7ebe5e0693/airos-rpi4.img.xz.sha256",
+          "digest": "sha256:a3a9e317fe14b6fd22fab18213c82c7a06028507179c1727923d569cc62a4a6b"
         },
         {
           "name": "manifest.json",
           "size": 13768,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261224021533-15d2dab519/manifest.json",
-          "digest": "sha256:3984b6570829922b1e5d937753eddcace921f194502dcc20f50e705185efe441"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20261224132352-7ebe5e0693/manifest.json",
+          "digest": "sha256:6f83ba064f7c999a3d7c6a4308696511190e3bfa6fdabc628e63b399a993d5ae"
         }
       ]
     },
     {
       "target": "cubie",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261224022636-15d2dab519",
-      "published": "2026-12-24T02:32:00Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-cubie-20261224125516-7ebe5e0693",
+      "published": "2026-12-24T13:04:35Z",
       "assets": [
         {
           "name": "airos-cubie.img.xz",
-          "size": 750518616,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261224022636-15d2dab519/airos-cubie.img.xz",
-          "digest": "sha256:1e2bbbfb3237e03aae9cf2d89ad721637ae333d12219ef930f30592c66d74c39"
+          "size": 750655912,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261224125516-7ebe5e0693/airos-cubie.img.xz",
+          "digest": "sha256:11c314ca0f2ab0005305c11d04ca5e70e5d643a509e7529b7a21dec067113599"
         },
         {
           "name": "airos-cubie.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261224022636-15d2dab519/airos-cubie.img.xz.sha256",
-          "digest": "sha256:37ac82ba2ac1aafc4da98e064d51e820251e2a760f8f2c01b2f57f2f60145ff4"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261224125516-7ebe5e0693/airos-cubie.img.xz.sha256",
+          "digest": "sha256:a4daa96df97ed787bed25a1045724ccf5924941394080ebe8ce67778978f5488"
         },
         {
           "name": "manifest.json",
           "size": 17341,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261224022636-15d2dab519/manifest.json",
-          "digest": "sha256:bc06e52d9503b90ed6d876568c096a5890eb695c72763a3b831bd47f7a55bd81"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-cubie-20261224125516-7ebe5e0693/manifest.json",
+          "digest": "sha256:f705d63578e4f4872ad522e15bd6b60850f005ab1fc8d35a41fcc1157fe50944"
         }
       ]
     },
     {
       "target": "apple",
-      "release": "https://github.com/airos-works/haiku/releases/tag/image-apple-20261224020358-15d2dab519",
-      "published": "2026-12-24T02:09:08Z",
+      "release": "https://github.com/airos-works/haiku/releases/tag/image-apple-20261224122956-7ebe5e0693",
+      "published": "2026-12-24T12:37:30Z",
       "assets": [
         {
           "name": "airos-apple-loader.efi",
           "size": 1475050,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224020358-15d2dab519/airos-apple-loader.efi",
-          "digest": "sha256:ded4c2fd3a6b4aee825d4bfda3f93acdcaab390290e72a55ba8039054218c21b"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224122956-7ebe5e0693/airos-apple-loader.efi",
+          "digest": "sha256:45c799e67b8e55e1577d0b42c5168bdb4bd69edaebbeb5682cea2a10d506189c"
         },
         {
           "name": "airos-apple-loader.efi.sha256",
           "size": 89,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224020358-15d2dab519/airos-apple-loader.efi.sha256",
-          "digest": "sha256:694e3a6be1d5dd9bd284658f250e33aec733b51e72799987e11e191ac79c9a38"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224122956-7ebe5e0693/airos-apple-loader.efi.sha256",
+          "digest": "sha256:6c2e3821f71f9fcd8e6e9178c1bad7a7013b1efe5581fd8d22bd3cd4ba24565b"
         },
         {
           "name": "airos-apple.img.xz",
-          "size": 750762844,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224020358-15d2dab519/airos-apple.img.xz",
-          "digest": "sha256:eb4e0751927e79c0bdbf0d40eb79e7e43d083ebc783b4571e28f8adf1a14b5e4"
+          "size": 750903212,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224122956-7ebe5e0693/airos-apple.img.xz",
+          "digest": "sha256:259f837d23c15134acc71a5b7e9f1a332076d05faa21a4cb8bce735d1d3a2072"
         },
         {
           "name": "airos-apple.img.xz.sha256",
           "size": 85,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224020358-15d2dab519/airos-apple.img.xz.sha256",
-          "digest": "sha256:f0587f99825e922f6a52165e361e1020898745a641865347eac129f6d6712d05"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224122956-7ebe5e0693/airos-apple.img.xz.sha256",
+          "digest": "sha256:2b6e52936ed42bc5316c12b5b5bdde94d2666315747e0b063947a3474da53b0d"
         },
         {
           "name": "manifest.json",
           "size": 15918,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224020358-15d2dab519/manifest.json",
-          "digest": "sha256:50f6189e5d45faf9217e14290554b8f94f309eccff1ca4ea99ef5861c90ddc18"
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20261224122956-7ebe5e0693/manifest.json",
+          "digest": "sha256:d66624e35e69e8a602e6f47e9cf908aeae2efbc0d0e096bcbb0d6d42f8d24a9b"
         }
       ]
     }
