@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:09:07+00:00",
+  "updated": "2026-12-26T13:23:33+00:00",
   "ci_head": "064e0bb60fea2987458984d045143d96f76e5452",
   "sources": [
     {
@@ -49835,8 +49835,260 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "c2e9de781216f57af59503b0b12eb6572a14499d",
+      "head": "8bc26baf9324472c398946d397a6fbdc5578a078",
       "commits": [
+        {
+          "sha": "dbc4238139ba846e4d150cc7f32710c8f1dc8131",
+          "url": "https://github.com/airos-works/summit/commit/dbc4238139ba846e4d150cc7f32710c8f1dc8131",
+          "date": "2026-12-26T11:41:08Z",
+          "subject": "Resolve CSS page margins against the physical sheet before scaling print content (#1273)"
+        },
+        {
+          "sha": "c3b9066417bf7ccd80507304f7a637f80942c288",
+          "url": "https://github.com/airos-works/summit/commit/c3b9066417bf7ccd80507304f7a637f80942c288",
+          "date": "2026-12-26T11:33:27Z",
+          "subject": "Exercise Stop during a cross-site redirect on a local server (#928)"
+        },
+        {
+          "sha": "bcc8e8454c0be7d3c89b1056b956aaf28358a75c",
+          "url": "https://github.com/airos-works/summit/commit/bcc8e8454c0be7d3c89b1056b956aaf28358a75c",
+          "date": "2026-12-26T11:28:52Z",
+          "subject": "Run the library inventory regressions with the Linux build checks (#1168, #1339)"
+        },
+        {
+          "sha": "d90998a872ab4712a6baf0290cc41b8d26d65f63",
+          "url": "https://github.com/airos-works/summit/commit/d90998a872ab4712a6baf0290cc41b8d26d65f63",
+          "date": "2026-12-26T11:25:42Z",
+          "subject": "Identify proxy connection failures on Android and link to Network Settings (#923)"
+        },
+        {
+          "sha": "ece0a05016f0203fea2c087ceec9bfaa8d91eeb0",
+          "url": "https://github.com/airos-works/summit/commit/ece0a05016f0203fea2c087ceec9bfaa8d91eeb0",
+          "date": "2026-12-26T11:22:43Z",
+          "subject": "Count Android FFmpeg only when selected and check the package for it (#1339)"
+        },
+        {
+          "sha": "9f1a03b131fc7c7e3f284583a6719184185e5d2b",
+          "url": "https://github.com/airos-works/summit/commit/9f1a03b131fc7c7e3f284583a6719184185e5d2b",
+          "date": "2026-12-26T11:10:34Z",
+          "subject": "Compare two GNOME builds with 20 loaded tabs on NVIDIA (#753)"
+        },
+        {
+          "sha": "a32c5ec4b26094aefe5675dafabe55c5e2529302",
+          "url": "https://github.com/airos-works/summit/commit/a32c5ec4b26094aefe5675dafabe55c5e2529302",
+          "date": "2026-12-26T10:47:29Z",
+          "subject": "Document measured per-page graphics costs on Linux (#753)"
+        },
+        {
+          "sha": "806fc30a6522bf1d22d04371c1c670a09496f30f",
+          "url": "https://github.com/airos-works/summit/commit/806fc30a6522bf1d22d04371c1c670a09496f30f",
+          "date": "2026-12-26T10:42:11Z",
+          "subject": "Exercise repeated calls with a shared AudioContext (#1225)"
+        },
+        {
+          "sha": "b86108ec7e199d575c5d801450c262268d9c03ed",
+          "url": "https://github.com/airos-works/summit/commit/b86108ec7e199d575c5d801450c262268d9c03ed",
+          "date": "2026-12-26T10:38:42Z",
+          "subject": "Check file entries beside and inside dropped folders (#1327)"
+        },
+        {
+          "sha": "968604c5a03185c293075476b66acfa855f868ce",
+          "url": "https://github.com/airos-works/summit/commit/968604c5a03185c293075476b66acfa855f868ce",
+          "date": "2026-12-26T10:36:21Z",
+          "subject": "Convert file times without sampling two clocks between repeated reads (#1222)"
+        },
+        {
+          "sha": "bb5c8e49dc8e65f4840191699649ae6cdb62fd77",
+          "url": "https://github.com/airos-works/summit/commit/bb5c8e49dc8e65f4840191699649ae6cdb62fd77",
+          "date": "2026-12-26T10:36:17Z",
+          "subject": "Use the registered file timestamp for sandboxed file entries (#1327, #1222)"
+        },
+        {
+          "sha": "2b74add699a5b40bdee1e9465d78087f1cd6887c",
+          "url": "https://github.com/airos-works/summit/commit/2b74add699a5b40bdee1e9465d78087f1cd6887c",
+          "date": "2026-12-26T10:36:13Z",
+          "subject": "Exercise a reused connection descriptor in the WebKit launcher on stock Haiku (#881)"
+        },
+        {
+          "sha": "96766cd33479c765dbafd0893efebfe4cbcb22b4",
+          "url": "https://github.com/airos-works/summit/commit/96766cd33479c765dbafd0893efebfe4cbcb22b4",
+          "date": "2026-12-26T10:16:45Z",
+          "subject": "Refresh HaikuPorts when the package test VM lacks a Summit dependency"
+        },
+        {
+          "sha": "cd37eaf1afad3e097ae4ef64d99390587be8434d",
+          "url": "https://github.com/airos-works/summit/commit/cd37eaf1afad3e097ae4ef64d99390587be8434d",
+          "date": "2026-12-26T10:14:06Z",
+          "subject": "Clear saved and live Back and Forward lists with history on air/OS (#915)"
+        },
+        {
+          "sha": "074592053e38839eb29c8902913d8c0f10bb8aba",
+          "url": "https://github.com/airos-works/summit/commit/074592053e38839eb29c8902913d8c0f10bb8aba",
+          "date": "2026-12-26T09:58:56Z",
+          "subject": "Keep explicitly requested HTTPS addresses on their own error page on air/OS (#1017)"
+        },
+        {
+          "sha": "3969f680927b69a2f2320a454a27794d80570c59",
+          "url": "https://github.com/airos-works/summit/commit/3969f680927b69a2f2320a454a27794d80570c59",
+          "date": "2026-12-26T09:55:00Z",
+          "subject": "Keep the first frame when an air/OS tab is hidden during painting (#1242)"
+        },
+        {
+          "sha": "63fdb04147916a641cd10246b07538b8b1f625ec",
+          "url": "https://github.com/airos-works/summit/commit/63fdb04147916a641cd10246b07538b8b1f625ec",
+          "date": "2026-12-26T09:49:37Z",
+          "subject": "Exercise dismissing a permission and closing the tab that asked (#1278)"
+        },
+        {
+          "sha": "d94e2b34f99eef1994846a560b0595c6a0d25597",
+          "url": "https://github.com/airos-works/summit/commit/d94e2b34f99eef1994846a560b0595c6a0d25597",
+          "date": "2026-12-26T09:48:02Z",
+          "subject": "Keep each native drop with its own reply on air/OS (#1329)"
+        },
+        {
+          "sha": "b9e44154d83fa8a920bbacf49b527bb368387db5",
+          "url": "https://github.com/airos-works/summit/commit/b9e44154d83fa8a920bbacf49b527bb368387db5",
+          "date": "2026-12-26T09:46:46Z",
+          "subject": "Keep the responsiveness timer from declaring a page hung during a dialog (#1323)"
+        },
+        {
+          "sha": "587cb73f624ff8e72539903d1483d0d54c307cbf",
+          "url": "https://github.com/airos-works/summit/commit/587cb73f624ff8e72539903d1483d0d54c307cbf",
+          "date": "2026-12-26T09:36:23Z",
+          "subject": "Shorten narrow address fields at site boundaries on Linux and air/OS (#1332)"
+        },
+        {
+          "sha": "e2a1387d47a66e18f699651af75d3d6b8514bf37",
+          "url": "https://github.com/airos-works/summit/commit/e2a1387d47a66e18f699651af75d3d6b8514bf37",
+          "date": "2026-12-26T09:30:52Z",
+          "subject": "Keep long hostnames identifiable in the Android address field (#1332)"
+        },
+        {
+          "sha": "68d1542d4aa033e7ad30db1dd8561445aaae4ce8",
+          "url": "https://github.com/airos-works/summit/commit/68d1542d4aa033e7ad30db1dd8561445aaae4ce8",
+          "date": "2026-12-26T09:28:58Z",
+          "subject": "Recompute inline positions when a nested block carries collapsing margins (#1326)"
+        },
+        {
+          "sha": "8f65401b06ac636f43f7da48e766c4b044c87ee0",
+          "url": "https://github.com/airos-works/summit/commit/8f65401b06ac636f43f7da48e766c4b044c87ee0",
+          "date": "2026-12-26T09:21:31Z",
+          "subject": "Preserve the method and form data on an HSTS upgrade in Soup (#1333)"
+        },
+        {
+          "sha": "f5cd0c9e1057570cc7336dde02085271d9c1904b",
+          "url": "https://github.com/airos-works/summit/commit/f5cd0c9e1057570cc7336dde02085271d9c1904b",
+          "date": "2026-12-26T09:21:27Z",
+          "subject": "Record paired air/OS first paint runs and the per-page cost of the blocker (#761)"
+        },
+        {
+          "sha": "c7ae0268b14c052ee1e41620ed429995e51273ef",
+          "url": "https://github.com/airos-works/summit/commit/c7ae0268b14c052ee1e41620ed429995e51273ef",
+          "date": "2026-12-26T09:12:56Z",
+          "subject": "Use the shared address row order and Enter action on Linux, air/OS and Android (#1330)"
+        },
+        {
+          "sha": "177cb29c68b7546bdd2794258ffbec1bf6fb2153",
+          "url": "https://github.com/airos-works/summit/commit/177cb29c68b7546bdd2794258ffbec1bf6fb2153",
+          "date": "2026-12-26T08:29:06Z",
+          "subject": "Use the active session and top-level cookie rules for downloads from a page menu (#1335)"
+        },
+        {
+          "sha": "c5832b7a1f80cbbd782500e2331ce00c322f4e37",
+          "url": "https://github.com/airos-works/summit/commit/c5832b7a1f80cbbd782500e2331ce00c322f4e37",
+          "date": "2026-12-26T08:27:16Z",
+          "subject": "Use the Windows Content-Disposition filename parser for all curl builds (#1026)"
+        },
+        {
+          "sha": "56b5cb47f6f5c2e573bf745a784c1b56da876491",
+          "url": "https://github.com/airos-works/summit/commit/56b5cb47f6f5c2e573bf745a784c1b56da876491",
+          "date": "2026-12-26T08:26:16Z",
+          "subject": "Test address suggestion order by command ID on Haiku and other platforms (#1330)"
+        },
+        {
+          "sha": "d1dfc6878af195b8663eae81b7e9f01d3a08f5bc",
+          "url": "https://github.com/airos-works/summit/commit/d1dfc6878af195b8663eae81b7e9f01d3a08f5bc",
+          "date": "2026-12-26T07:42:38Z",
+          "subject": "Keep large visible pages from discarding compiled code on every memory poll (#891)"
+        },
+        {
+          "sha": "bc3517880a1236e7b859f17fcb98b7a8346dec8f",
+          "url": "https://github.com/airos-works/summit/commit/bc3517880a1236e7b859f17fcb98b7a8346dec8f",
+          "date": "2026-12-26T07:38:47Z",
+          "subject": "Apply MathML operator spacing around the complete row child and track nested changes (#1215, #1216)"
+        },
+        {
+          "sha": "e4aa59740bca8c63010a0773d336f063b1ff04f0",
+          "url": "https://github.com/airos-works/summit/commit/e4aa59740bca8c63010a0773d336f063b1ff04f0",
+          "date": "2026-12-26T07:33:42Z",
+          "subject": "Check the maker of blob URLs for camera and microphone decisions (#1310)"
+        },
+        {
+          "sha": "c93274e45d44a9dd7a767d389d1cc27f69126ab2",
+          "url": "https://github.com/airos-works/summit/commit/c93274e45d44a9dd7a767d389d1cc27f69126ab2",
+          "date": "2026-12-26T07:27:12Z",
+          "subject": "Pass Android default network changes to the network process and navigator.onLine (#1338)"
+        },
+        {
+          "sha": "c2558527a8362f30912676f2169f8d6ec257a6de",
+          "url": "https://github.com/airos-works/summit/commit/c2558527a8362f30912676f2169f8d6ec257a6de",
+          "date": "2026-12-26T07:14:09Z",
+          "subject": "Document local root trust for Windows and air/OS page loads (#1058)"
+        },
+        {
+          "sha": "1d984732a9270b475d4d9c8db85fe2c9c2f3b85e",
+          "url": "https://github.com/airos-works/summit/commit/1d984732a9270b475d4d9c8db85fe2c9c2f3b85e",
+          "date": "2026-12-26T07:11:52Z",
+          "subject": "Exercise mixed-case cookie domains in the Android network suite (#1171)"
+        },
+        {
+          "sha": "a5812404eb8f4a374c58056a0cfd2bf4203dd16b",
+          "url": "https://github.com/airos-works/summit/commit/a5812404eb8f4a374c58056a0cfd2bf4203dd16b",
+          "date": "2026-12-26T07:05:27Z",
+          "subject": "Check upstream OSV aliases and Debian in the library watch, fail on missing coverage (#1168)"
+        },
+        {
+          "sha": "ca672d0a2935fcccd49defce33409c817cdc2541",
+          "url": "https://github.com/airos-works/summit/commit/ca672d0a2935fcccd49defce33409c817cdc2541",
+          "date": "2026-12-26T06:53:01Z",
+          "subject": "Recheck with bindings in the interpreter and JIT before reading (#1214)"
+        },
+        {
+          "sha": "c432de1b527f7dd157716ee6f799c72001f11c3f",
+          "url": "https://github.com/airos-works/summit/commit/c432de1b527f7dd157716ee6f799c72001f11c3f",
+          "date": "2026-12-26T06:52:51Z",
+          "subject": "Throw in the evaluating realm for new on non-constructible natives (#1211)"
+        },
+        {
+          "sha": "be887231ffec8bf7e955290f0b080eb1ebb607ef",
+          "url": "https://github.com/airos-works/summit/commit/be887231ffec8bf7e955290f0b080eb1ebb607ef",
+          "date": "2026-12-26T06:52:51Z",
+          "subject": "Show page tooltips in GNOME and KDE through the WPE view (#1337)"
+        },
+        {
+          "sha": "e0af456dc8ae0d33b358ac244e754077db566099",
+          "url": "https://github.com/airos-works/summit/commit/e0af456dc8ae0d33b358ac244e754077db566099",
+          "date": "2026-12-26T06:52:51Z",
+          "subject": "Leave Escape unhandled in empty search fields (#1313)"
+        },
+        {
+          "sha": "436f4560847dc262aba02e65287ee882b36ff488",
+          "url": "https://github.com/airos-works/summit/commit/436f4560847dc262aba02e65287ee882b36ff488",
+          "date": "2026-12-26T06:52:51Z",
+          "subject": "Invalidate script-cached styles under display:none roots (#1315)"
+        },
+        {
+          "sha": "dfc44e7543c6b980f32fbe2758a64cd14d3857ae",
+          "url": "https://github.com/airos-works/summit/commit/dfc44e7543c6b980f32fbe2758a64cd14d3857ae",
+          "date": "2026-12-26T06:52:51Z",
+          "subject": "Send Fetch and XHR header bytes unchanged through Soup and curl (#1218)"
+        },
+        {
+          "sha": "c864321f0009a804868d2226d3baf1223222b03b",
+          "url": "https://github.com/airos-works/summit/commit/c864321f0009a804868d2226d3baf1223222b03b",
+          "date": "2026-12-26T06:40:16Z",
+          "subject": "Fetch: expose a null body for HEAD, CONNECT and null-body statuses (#1219)"
+        },
         {
           "sha": "c2e9de781216f57af59503b0b12eb6572a14499d",
           "url": "https://github.com/airos-works/summit/commit/c2e9de781216f57af59503b0b12eb6572a14499d",
@@ -85180,55 +85432,55 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-23T18:20:20Z",
+      "published": "2026-12-26T13:07:35Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261223.1440-1-arm64.hpkg",
-          "size": 56056847,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261223.1440-1-arm64.hpkg",
-          "digest": "sha256:a1cb643118ea316e0c936a9a2ede813adf253fc5eba652196bc41e1d52c73f2a"
+          "name": "summit-0.1.0.git20261226.1047-1-arm64.hpkg",
+          "size": 57067348,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261226.1047-1-arm64.hpkg",
+          "digest": "sha256:7f9124b4ac54d1a4b13f416c11793995946db6822649458bd11589899c1f4dae"
         },
         {
-          "name": "summit-0.1.0.git20261223.1440-1-x86_64.hpkg",
-          "size": 57525442,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261223.1440-1-x86_64.hpkg",
-          "digest": "sha256:6bdb55720a001b3b18c04c4704d18489c5d2bced133be2554b08fb2551bde9da"
+          "name": "summit-0.1.0.git20261226.1047-1-x86_64.hpkg",
+          "size": 58639583,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261226.1047-1-x86_64.hpkg",
+          "digest": "sha256:6205f9da21320a249ef1d962948fd633ee60cf6abbad2afc3438c75a671fed8d"
         },
         {
           "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
-          "size": 6901919,
+          "size": 6901911,
           "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-arm64.hpkg",
-          "digest": "sha256:55bc051814c28537cf4341e3fcfde37cf53ce7fdbacbfeb22b853e5fc37b3f36"
+          "digest": "sha256:4cbc526685808b1339f990252879bc966d463351a8b2a15815f0d643ac874390"
         },
         {
           "name": "summit_tor-0.4.9.18-5-x86_64.hpkg",
           "size": 7731234,
           "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-x86_64.hpkg",
-          "digest": "sha256:479096526585c60a176709db86c27dfe232443ea914b61acb5df65c134df055e"
+          "digest": "sha256:8337b3aa04db959b272b1e67de60a6d93ccb2415f84da10605e0cd247e67a803"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261223.1440-1-arm64.hpkg",
-          "size": 113139854,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261223.1440-1-arm64.hpkg",
-          "digest": "sha256:2a5bdc1cbbabcd20fd9ce749282a761e594e0363dcb262af6ea979a3d6f56d9c"
+          "name": "summit_webkit-1.10.1.git20261226.1047-1-arm64.hpkg",
+          "size": 113553405,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261226.1047-1-arm64.hpkg",
+          "digest": "sha256:a84d9052d884c4ee63e3dd11aef15e939d0232cf35b1fc502260ce53ae39101f"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261223.1440-1-x86_64.hpkg",
-          "size": 113434396,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261223.1440-1-x86_64.hpkg",
-          "digest": "sha256:b27948073f351599e0c17a3a395373a303171652f72a5e42ddb939dd439ef67c"
+          "name": "summit_webkit-1.10.1.git20261226.1047-1-x86_64.hpkg",
+          "size": 113859266,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261226.1047-1-x86_64.hpkg",
+          "digest": "sha256:a914859be41f428024065ecc7584361648518a139541e7957c7f3169a7ad4486"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261223.1440-1-arm64.hpkg",
-          "size": 881168,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261223.1440-1-arm64.hpkg",
-          "digest": "sha256:c63a2633d6415a3b15593bf4ad5fb33a778e2edefc53faa6df91ae6554ca9212"
+          "name": "summit_webkitlegacy-1.10.1.git20261226.1047-1-arm64.hpkg",
+          "size": 923027,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261226.1047-1-arm64.hpkg",
+          "digest": "sha256:dfaed7f723e4f0bd0d797683cb02c0b6a38f837fbd46109e7a9b0b2f279c8201"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261223.1440-1-x86_64.hpkg",
-          "size": 928475,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261223.1440-1-x86_64.hpkg",
-          "digest": "sha256:733c8ec4b3cfcb8726a33c64a3a7c92ccd77098e67c8d2420929ac89179f9923"
+          "name": "summit_webkitlegacy-1.10.1.git20261226.1047-1-x86_64.hpkg",
+          "size": 974994,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261226.1047-1-x86_64.hpkg",
+          "digest": "sha256:b9c86c59a1c016bd0822ca33a22c0c603b980455eb20567c2a1cb9e2922a4c96"
         }
       ]
     },
