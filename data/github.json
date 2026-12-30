@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:45:55+00:00",
+  "updated": "2026-12-30T19:41:58+00:00",
   "ci_head": "a2a8bbc7435c167ad62e3140e3c83124393bf111",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "group": "Operating system",
       "description": "Haiku kernel, desktop, drivers and airOS integration.",
       "ref": "master",
-      "head": "8213a2d4460e31c71f7be522702aca7b3fd5b51a",
+      "head": "e487d2b3ff2c9c792f981bb74909559f4011cd68",
       "commits": [
         {
           "sha": "84b77e2accf45608b498de8e945d1d29e138a6fc",
@@ -15463,6 +15463,12 @@
           "subject": "docs/airos/USB-NCM: RTL8156 test plan with install routes and the stall check"
         },
         {
+          "sha": "d2126369c81620751738925eca8b3a6dfb942279",
+          "url": "https://github.com/airos-works/haiku/commit/d2126369c81620751738925eca8b3a6dfb942279",
+          "date": "2026-11-17T09:23:59Z",
+          "subject": "bluetooth: LE Secure Connections, pairing for applications (#112)"
+        },
+        {
           "sha": "a126a0225ecf5db320446ee65f80b2c245df221d",
           "url": "https://github.com/airos-works/haiku/commit/a126a0225ecf5db320446ee65f80b2c245df221d",
           "date": "2026-11-17T10:54:23Z",
@@ -24095,6 +24101,18 @@
           "url": "https://github.com/airos-works/haiku/commit/8213a2d4460e31c71f7be522702aca7b3fd5b51a",
           "date": "2026-12-29T23:50:13Z",
           "subject": "Tracker: navigate favorites, places, volumes and tags in Open panels"
+        },
+        {
+          "sha": "b1c7aa0a8a920b7d34988ad76956955696f53782",
+          "url": "https://github.com/airos-works/haiku/commit/b1c7aa0a8a920b7d34988ad76956955696f53782",
+          "date": "2026-12-30T09:15:49Z",
+          "subject": "Merge remote-tracking branch 'origin/ble-sc-pairing-112' into integrate-ble112"
+        },
+        {
+          "sha": "e487d2b3ff2c9c792f981bb74909559f4011cd68",
+          "url": "https://github.com/airos-works/haiku/commit/e487d2b3ff2c9c792f981bb74909559f4011cd68",
+          "date": "2026-12-30T09:27:49Z",
+          "subject": "Bluetooth: accept a peripheral PIN in the system LE pairing prompt"
         }
       ],
       "url": "https://github.com/airos-works/haiku/tree/master"
@@ -50147,8 +50165,26 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "a95d0d2b9f81b429515e36b71063a3a9bbeaf0f0",
+      "head": "bb9721bdac68bcc8c92096e368bb7ba4a13abb62",
       "commits": [
+        {
+          "sha": "7b024def51da3b6726653797a1fcc04d88d2a101",
+          "url": "https://github.com/airos-works/summit/commit/7b024def51da3b6726653797a1fcc04d88d2a101",
+          "date": "2026-12-30T09:28:08Z",
+          "subject": "Web Bluetooth: secure protected GATT operations through air/OS"
+        },
+        {
+          "sha": "7ca8557dd00efd80f1253cac2e74141f9356c94a",
+          "url": "https://github.com/airos-works/summit/commit/7ca8557dd00efd80f1253cac2e74141f9356c94a",
+          "date": "2026-12-30T07:35:16Z",
+          "subject": "Drop DTR reliably on Web Serial close for nRF52 DFU on air/OS"
+        },
+        {
+          "sha": "2818d59ec6ba4d6a15a62ba191e2784b1bdc4542",
+          "url": "https://github.com/airos-works/summit/commit/2818d59ec6ba4d6a15a62ba191e2784b1bdc4542",
+          "date": "2026-12-30T07:22:20Z",
+          "subject": "Recognize serial chooser clicks inside delegated frames on Haiku"
+        },
         {
           "sha": "a95d0d2b9f81b429515e36b71063a3a9bbeaf0f0",
           "url": "https://github.com/airos-works/summit/commit/a95d0d2b9f81b429515e36b71063a3a9bbeaf0f0",
@@ -87484,55 +87520,55 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2026-12-30T00:04:47Z",
+      "published": "2026-12-30T10:51:06Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20261229.2227-1-arm64.hpkg",
-          "size": 58252448,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261229.2227-1-arm64.hpkg",
-          "digest": "sha256:7f74caa235c3670674adffeac487a86479dc1b6916ae49254c3a497115e7bbe0"
+          "name": "summit-0.1.0.git20261230.0928-1-arm64.hpkg",
+          "size": 58280266,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261230.0928-1-arm64.hpkg",
+          "digest": "sha256:5cf20b2ced4f51c9a1741f19bdb270a17566ca2118d878b23c781878c9ed590c"
         },
         {
-          "name": "summit-0.1.0.git20261229.2227-1-x86_64.hpkg",
-          "size": 59784790,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261229.2227-1-x86_64.hpkg",
-          "digest": "sha256:44a60731c87d3fca85886d440a6387428363a93d8afb46c65642cfc59c21c819"
+          "name": "summit-0.1.0.git20261230.0928-1-x86_64.hpkg",
+          "size": 59812781,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20261230.0928-1-x86_64.hpkg",
+          "digest": "sha256:b571b404e91f2bdced2b8c06844b71b467d8c4b85ed4cabb90ca02e95b0a93e4"
         },
         {
           "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
-          "size": 6901915,
+          "size": 6901912,
           "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-arm64.hpkg",
-          "digest": "sha256:9acd6e4d260f9ced937abfd031dc7adbaa2abadbf0aca94dd4e3b919f0f822e2"
+          "digest": "sha256:fcf1e87e958955a662b0dbbdc2f197754741d3845f9862d09edd463bb0fc61a4"
         },
         {
           "name": "summit_tor-0.4.9.18-5-x86_64.hpkg",
-          "size": 7731235,
+          "size": 7731244,
           "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_tor-0.4.9.18-5-x86_64.hpkg",
-          "digest": "sha256:23882c7bbf5d16c9b84be7cf34f544ae883190831a69ae5d92b8ebeaff923e05"
+          "digest": "sha256:fe4258ae9037a5427a6b40521bdec64a5b080eb8b210a82c6e1f8a2038a32f6e"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261229.2227-1-arm64.hpkg",
-          "size": 113774011,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261229.2227-1-arm64.hpkg",
-          "digest": "sha256:ca08e93baffc083d235bc4815072ef9fe7accd5d7bbb2479ddf5787a03da3a65"
+          "name": "summit_webkit-1.10.1.git20261230.0928-1-arm64.hpkg",
+          "size": 113835797,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261230.0928-1-arm64.hpkg",
+          "digest": "sha256:052d1aae480ac4fe92a0a9bc0770d743cd4d1a65cff5bbcff023553221109d08"
         },
         {
-          "name": "summit_webkit-1.10.1.git20261229.2227-1-x86_64.hpkg",
-          "size": 114125472,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261229.2227-1-x86_64.hpkg",
-          "digest": "sha256:8409792f26e0ad09120a1c1d6564828c88233d1a3408277eef15911703634806"
+          "name": "summit_webkit-1.10.1.git20261230.0928-1-x86_64.hpkg",
+          "size": 114185362,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20261230.0928-1-x86_64.hpkg",
+          "digest": "sha256:b5105ee246dd319ac42047a537a2a5e9d5c0b757afd9f9431e9d0cdbba807747"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261229.2227-1-arm64.hpkg",
-          "size": 923124,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261229.2227-1-arm64.hpkg",
-          "digest": "sha256:5de28bd304c2a34770667714db55d135a311f7401926f7e48bc7e890366467f9"
+          "name": "summit_webkitlegacy-1.10.1.git20261230.0928-1-arm64.hpkg",
+          "size": 923115,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261230.0928-1-arm64.hpkg",
+          "digest": "sha256:f10a2fb56745d54a8e4102e9700d6919e82c9b9305928d48c14ecf1622c27af1"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20261229.2227-1-x86_64.hpkg",
-          "size": 975006,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261229.2227-1-x86_64.hpkg",
-          "digest": "sha256:ba83c472d9c03c410a43da8829e24aa57386ff8a53467a1d0123c4777e1ac638"
+          "name": "summit_webkitlegacy-1.10.1.git20261230.0928-1-x86_64.hpkg",
+          "size": 975002,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20261230.0928-1-x86_64.hpkg",
+          "digest": "sha256:7e1fdad60b13112d4ca4cf37ce5a7dc36e865b5d90a006585c4798477250d8f0"
         }
       ]
     },
