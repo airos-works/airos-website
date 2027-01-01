@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:10:05+00:00",
+  "updated": "2027-01-01T19:59:26+00:00",
   "ci_head": "4c58d3fb43be59208b7d4f8afaec3065e6564993",
   "sources": [
     {
@@ -50219,8 +50219,284 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "d0c4f12788a0164a5a8b95411768833888daa57e",
+      "head": "89bc78be523ef5a44610b90a0ee7586142a9de2b",
       "commits": [
+        {
+          "sha": "f7e715995648256df9d4c2bd54cfb83870f69988",
+          "url": "https://github.com/airos-works/summit/commit/f7e715995648256df9d4c2bd54cfb83870f69988",
+          "date": "2027-01-01T17:20:24Z",
+          "subject": "Record Speedometer 3.1 scores for the published Linux SDK"
+        },
+        {
+          "sha": "08a2880b65255d086fbd27fc860d5d6522da1d84",
+          "url": "https://github.com/airos-works/summit/commit/08a2880b65255d086fbd27fc860d5d6522da1d84",
+          "date": "2027-01-01T17:03:40Z",
+          "subject": "Record 50 paired Speedometer 3.1 runs and page memory on Linux"
+        },
+        {
+          "sha": "e019da710c53c126f3c88963418757add972ca24",
+          "url": "https://github.com/airos-works/summit/commit/e019da710c53c126f3c88963418757add972ca24",
+          "date": "2027-01-01T14:02:06Z",
+          "subject": "Windows: a live folder leaves a tab that is off the record alone"
+        },
+        {
+          "sha": "50880c8939bfea9723eb2591d48fafdbf1d4896a",
+          "url": "https://github.com/airos-works/summit/commit/50880c8939bfea9723eb2591d48fafdbf1d4896a",
+          "date": "2027-01-01T14:02:06Z",
+          "subject": "Windows: a live folder of a feed has its posts at the start"
+        },
+        {
+          "sha": "ec2a9096735767f13ff9bb26fa024634abdcf648",
+          "url": "https://github.com/airos-works/summit/commit/ec2a9096735767f13ff9bb26fa024634abdcf648",
+          "date": "2027-01-01T13:27:54Z",
+          "subject": "Windows: what was removed from the history stays removed"
+        },
+        {
+          "sha": "1a4173408b48ad21185e7789489f87b3152dc00e",
+          "url": "https://github.com/airos-works/summit/commit/1a4173408b48ad21185e7789489f87b3152dc00e",
+          "date": "2027-01-01T13:20:01Z",
+          "subject": "Windows: a pin whose container this device does not have asks before it opens"
+        },
+        {
+          "sha": "c6e7474d997a0964ddd92e6fa55704cdf6b62e3f",
+          "url": "https://github.com/airos-works/summit/commit/c6e7474d997a0964ddd92e6fa55704cdf6b62e3f",
+          "date": "2027-01-01T12:23:33Z",
+          "subject": "Reuse alternating attribute lists in WebCore\u2019s fragment parser"
+        },
+        {
+          "sha": "562983b58ce1298a413442ab4fab8d5c3cba10e3",
+          "url": "https://github.com/airos-works/summit/commit/562983b58ce1298a413442ab4fab8d5c3cba10e3",
+          "date": "2027-01-01T12:17:08Z",
+          "subject": "Windows: a container can have a history of its own (#1318)"
+        },
+        {
+          "sha": "5ace8d4a73d577c59835ae7c795dc16db675d278",
+          "url": "https://github.com/airos-works/summit/commit/5ace8d4a73d577c59835ae7c795dc16db675d278",
+          "date": "2027-01-01T12:17:08Z",
+          "subject": "Windows: a container for a space's new tabs (#1033)"
+        },
+        {
+          "sha": "0c284281df2f37af9864ef1229cf7e683708cb24",
+          "url": "https://github.com/airos-works/summit/commit/0c284281df2f37af9864ef1229cf7e683708cb24",
+          "date": "2027-01-01T12:15:18Z",
+          "subject": "Keep the blocker\u2019s host and list indexes in ten bytes per pair"
+        },
+        {
+          "sha": "ffc93dd32b6f5ccb3843073b70978b2da8d86dd6",
+          "url": "https://github.com/airos-works/summit/commit/ffc93dd32b6f5ccb3843073b70978b2da8d86dd6",
+          "date": "2027-01-01T11:20:30Z",
+          "subject": "Apply the text break cache budget when adding new font widths"
+        },
+        {
+          "sha": "3bd5bfc6158e4658583ade9ae14bba1b6c1b23ff",
+          "url": "https://github.com/airos-works/summit/commit/3bd5bfc6158e4658583ade9ae14bba1b6c1b23ff",
+          "date": "2027-01-01T11:06:37Z",
+          "subject": "Reduce peak memory and CPU when saving sessions and history"
+        },
+        {
+          "sha": "68375bd395736b72c71c057e227c86b58a644631",
+          "url": "https://github.com/airos-works/summit/commit/68375bd395736b72c71c057e227c86b58a644631",
+          "date": "2027-01-01T10:52:03Z",
+          "subject": "Double browser and rendering checks and measure shared core coverage"
+        },
+        {
+          "sha": "0879c5700db9b09c6021bb516f204e58a179c03b",
+          "url": "https://github.com/airos-works/summit/commit/0879c5700db9b09c6021bb516f204e58a179c03b",
+          "date": "2027-01-01T10:18:27Z",
+          "subject": "Allocate one font record for the first set of cached text widths"
+        },
+        {
+          "sha": "21584d440751230c41bd4eb3519665e4968bd944",
+          "url": "https://github.com/airos-works/summit/commit/21584d440751230c41bd4eb3519665e4968bd944",
+          "date": "2027-01-01T10:17:51Z",
+          "subject": "A tab loaded again by Forget This Site stays unrecorded after a restart"
+        },
+        {
+          "sha": "6ad7145e1a3cbd3e4e4553c784783b0b5024ed4c",
+          "url": "https://github.com/airos-works/summit/commit/6ad7145e1a3cbd3e4e4553c784783b0b5024ed4c",
+          "date": "2027-01-01T09:48:20Z",
+          "subject": "History that was removed stays removed"
+        },
+        {
+          "sha": "438aeae7a26e6a70f76759c3c7b7be2eb5776c69",
+          "url": "https://github.com/airos-works/summit/commit/438aeae7a26e6a70f76759c3c7b7be2eb5776c69",
+          "date": "2027-01-01T09:21:49Z",
+          "subject": "Resume parsing UTF-16 JSON properties directly at the delimiter"
+        },
+        {
+          "sha": "72db3cfcad0145616e2e16679f09cc806147e54d",
+          "url": "https://github.com/airos-works/summit/commit/72db3cfcad0145616e2e16679f09cc806147e54d",
+          "date": "2027-01-01T09:19:14Z",
+          "subject": "Audit the 45 system names that the new air/OS features import"
+        },
+        {
+          "sha": "ac75de26b12da6011c4686802c378a3a8384ac57",
+          "url": "https://github.com/airos-works/summit/commit/ac75de26b12da6011c4686802c378a3a8384ac57",
+          "date": "2027-01-01T09:04:56Z",
+          "subject": "Windows: a tab whose container is missing asks before it opens without one (#1382)"
+        },
+        {
+          "sha": "2bd8511e53a3fb03f7317f0c7c6e8ee9a322512a",
+          "url": "https://github.com/airos-works/summit/commit/2bd8511e53a3fb03f7317f0c7c6e8ee9a322512a",
+          "date": "2027-01-01T08:42:31Z",
+          "subject": "Windows: more page tweaks, links of a space, Reader's look, feeds as live folders, watched pages, Arc's links and shortcuts"
+        },
+        {
+          "sha": "4e05af46ce7d042ddab03e395718900241098e4f",
+          "url": "https://github.com/airos-works/summit/commit/4e05af46ce7d042ddab03e395718900241098e4f",
+          "date": "2027-01-01T08:42:31Z",
+          "subject": "Windows: lock a space (#1377)"
+        },
+        {
+          "sha": "eec67a1d32cc4f1c014fca17af69eef820c4cfc3",
+          "url": "https://github.com/airos-works/summit/commit/eec67a1d32cc4f1c014fca17af69eef820c4cfc3",
+          "date": "2027-01-01T08:42:31Z",
+          "subject": "Windows: the archive as a page, hours for each space, pages that are never suggested"
+        },
+        {
+          "sha": "4213b5b93d09e39246e02ede385eac3142e1e298",
+          "url": "https://github.com/airos-works/summit/commit/4213b5b93d09e39246e02ede385eac3142e1e298",
+          "date": "2027-01-01T08:42:30Z",
+          "subject": "Windows: the vertical tabs can stand at the right"
+        },
+        {
+          "sha": "a93e968377b4ee41e854a2a3593b1bc473d65b72",
+          "url": "https://github.com/airos-works/summit/commit/a93e968377b4ee41e854a2a3593b1bc473d65b72",
+          "date": "2027-01-01T08:42:30Z",
+          "subject": "Windows: more commands for spaces and pins, Back to Pinned Page, where new tabs open"
+        },
+        {
+          "sha": "40bc9c646d747288f96bc59c8d490c70467b43d3",
+          "url": "https://github.com/airos-works/summit/commit/40bc9c646d747288f96bc59c8d490c70467b43d3",
+          "date": "2027-01-01T08:34:39Z",
+          "subject": "A pin whose container this device does not have asks before it opens"
+        },
+        {
+          "sha": "6a39d0c32b08ea1ee174507639cb946317741ad2",
+          "url": "https://github.com/airos-works/summit/commit/6a39d0c32b08ea1ee174507639cb946317741ad2",
+          "date": "2027-01-01T08:20:38Z",
+          "subject": "air/OS: a notification when a page changes (#1376)"
+        },
+        {
+          "sha": "623ed34a41456ca91946e835bd01c9b3cef63339",
+          "url": "https://github.com/airos-works/summit/commit/623ed34a41456ca91946e835bd01c9b3cef63339",
+          "date": "2027-01-01T08:20:38Z",
+          "subject": "air/OS: spaces that lock (#1377)"
+        },
+        {
+          "sha": "1cb0561353a761e57e761d54cafa242efdf4cb4f",
+          "url": "https://github.com/airos-works/summit/commit/1cb0561353a761e57e761d54cafa242efdf4cb4f",
+          "date": "2027-01-01T08:18:45Z",
+          "subject": "Android: a check with Summit closed leaves no process behind (#1376)"
+        },
+        {
+          "sha": "65a6ddb006d6d9690711900eeb2f093aa964e259",
+          "url": "https://github.com/airos-works/summit/commit/65a6ddb006d6d9690711900eeb2f093aa964e259",
+          "date": "2027-01-01T08:18:44Z",
+          "subject": "Android: clearing the history also clears the tracked pages"
+        },
+        {
+          "sha": "505f77407d5e0754fdb725dd741dfde004afa05b",
+          "url": "https://github.com/airos-works/summit/commit/505f77407d5e0754fdb725dd741dfde004afa05b",
+          "date": "2027-01-01T08:17:55Z",
+          "subject": "Windows: containers (#1032)"
+        },
+        {
+          "sha": "40e374778f4e3fe73b5867f42b9198472f5637e8",
+          "url": "https://github.com/airos-works/summit/commit/40e374778f4e3fe73b5867f42b9198472f5637e8",
+          "date": "2027-01-01T08:17:55Z",
+          "subject": "Windows engine: stores of containers for the extension host (#1032)"
+        },
+        {
+          "sha": "3e08ebe56bba7bac9e7cdbf58e28c227e2c96198",
+          "url": "https://github.com/airos-works/summit/commit/3e08ebe56bba7bac9e7cdbf58e28c227e2c96198",
+          "date": "2027-01-01T07:58:18Z",
+          "subject": "Recently Cleaned as a page (#1355)"
+        },
+        {
+          "sha": "74e581cd8067079383fc7d9cd3068931582c70a4",
+          "url": "https://github.com/airos-works/summit/commit/74e581cd8067079383fc7d9cd3068931582c70a4",
+          "date": "2027-01-01T07:50:55Z",
+          "subject": "Windows: sync works where the proxy script or automatic detection finds no proxy"
+        },
+        {
+          "sha": "47af5008d8cabb23bc28ef10d7b0f5c058d12163",
+          "url": "https://github.com/airos-works/summit/commit/47af5008d8cabb23bc28ef10d7b0f5c058d12163",
+          "date": "2027-01-01T07:50:55Z",
+          "subject": "Windows: lists of closed and synced tabs have a tab's last page that answered"
+        },
+        {
+          "sha": "4c21cc45f8e602033f7742753d114a694147139f",
+          "url": "https://github.com/airos-works/summit/commit/4c21cc45f8e602033f7742753d114a694147139f",
+          "date": "2027-01-01T07:50:19Z",
+          "subject": "Android: notify me when this page changes (#1376)"
+        },
+        {
+          "sha": "f504d2fa405f6b4ba587ff30ddef76ad5a527e4d",
+          "url": "https://github.com/airos-works/summit/commit/f504d2fa405f6b4ba587ff30ddef76ad5a527e4d",
+          "date": "2027-01-01T07:50:19Z",
+          "subject": "Android: the setting for a container's own history says what stays shared"
+        },
+        {
+          "sha": "da1fbf7ae144fcedbc9a6b5b732d623b886eb7ac",
+          "url": "https://github.com/airos-works/summit/commit/da1fbf7ae144fcedbc9a6b5b732d623b886eb7ac",
+          "date": "2027-01-01T07:50:19Z",
+          "subject": "Android: archived tabs of a container open in it again"
+        },
+        {
+          "sha": "4151c5d32db6d3ea9292d2c9cfad3f3396d46d6a",
+          "url": "https://github.com/airos-works/summit/commit/4151c5d32db6d3ea9292d2c9cfad3f3396d46d6a",
+          "date": "2027-01-01T07:50:18Z",
+          "subject": "Android: the menu has no Close Tab for a locked tab"
+        },
+        {
+          "sha": "a6145534ac84c069388343c5ed7dd0cbd885a1d9",
+          "url": "https://github.com/airos-works/summit/commit/a6145534ac84c069388343c5ed7dd0cbd885a1d9",
+          "date": "2027-01-01T07:50:18Z",
+          "subject": "Android: import Arc's exported list of links"
+        },
+        {
+          "sha": "c1698cb54a284916236a52239a2b5b8074f8af81",
+          "url": "https://github.com/airos-works/summit/commit/c1698cb54a284916236a52239a2b5b8074f8af81",
+          "date": "2027-01-01T07:49:57Z",
+          "subject": "A watch's file goes at once with the page's record (#1376)"
+        },
+        {
+          "sha": "14877a90de2be8f0f6da376fc25c9b91afb76045",
+          "url": "https://github.com/airos-works/summit/commit/14877a90de2be8f0f6da376fc25c9b91afb76045",
+          "date": "2027-01-01T07:49:57Z",
+          "subject": "Linux: a live folder of a feed's posts, and without drafts (#1368)"
+        },
+        {
+          "sha": "95eb54a7f0af0cef4af00b0dc20c79c33c9d400c",
+          "url": "https://github.com/airos-works/summit/commit/95eb54a7f0af0cef4af00b0dc20c79c33c9d400c",
+          "date": "2027-01-01T07:49:56Z",
+          "subject": "Linux: Page Tweaks' switch, colours, capitals and file (#1362)"
+        },
+        {
+          "sha": "0b17de54130259319580869ff5d62015d26afd97",
+          "url": "https://github.com/airos-works/summit/commit/0b17de54130259319580869ff5d62015d26afd97",
+          "date": "2027-01-01T07:49:56Z",
+          "subject": "Linux: a sidebar from a file, and another browser's shortcuts (#1364, #1373)"
+        },
+        {
+          "sha": "85c7e331b5bd2e719b742840dfe3a947f8f68322",
+          "url": "https://github.com/airos-works/summit/commit/85c7e331b5bd2e719b742840dfe3a947f8f68322",
+          "date": "2027-01-01T07:49:56Z",
+          "subject": "Linux: locked spaces, watched pages, and a space's links (#1377, #1376, #1363)"
+        },
+        {
+          "sha": "123b595631022f4cb0177231ec4221f5fa4e544a",
+          "url": "https://github.com/airos-works/summit/commit/123b595631022f4cb0177231ec4221f5fa4e544a",
+          "date": "2027-01-01T07:26:58Z",
+          "subject": "A tab whose container is missing asks before it opens without one"
+        },
+        {
+          "sha": "bd731411bd4e6429a4bd49846e81316a25d72ce0",
+          "url": "https://github.com/airos-works/summit/commit/bd731411bd4e6429a4bd49846e81316a25d72ce0",
+          "date": "2027-01-01T07:12:54Z",
+          "subject": "Tabs are duplicates only in the same container"
+        },
         {
           "sha": "290c1c7ad44a45941df3881cede6d0a88561ce4d",
           "url": "https://github.com/airos-works/summit/commit/290c1c7ad44a45941df3881cede6d0a88561ce4d",
@@ -88012,19 +88288,19 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "note": "Install Summit and its matching summit_webkit engine together. airOS packages are below; stock Haiku R1/beta6 has a separate build.",
       "release": "https://github.com/airos-works/summit/releases/tag/latest",
-      "published": "2027-01-01T03:53:00Z",
+      "published": "2027-01-01T17:18:51Z",
       "assets": [
         {
-          "name": "summit-0.1.0.git20270101.0245-1-arm64.hpkg",
-          "size": 58282050,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20270101.0245-1-arm64.hpkg",
-          "digest": "sha256:d34861bbaf77e60e0d7fdce2641be6408f724289ac5f89543c50dc53de1c0c80"
+          "name": "summit-0.1.0.git20270101.1703-1-arm64.hpkg",
+          "size": 58620357,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20270101.1703-1-arm64.hpkg",
+          "digest": "sha256:9ebb06d99c74f0c83df4660a2192da22ef48967c9f9b06bb17d5be89e292f37e"
         },
         {
-          "name": "summit-0.1.0.git20270101.0245-1-x86_64.hpkg",
-          "size": 59850657,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20270101.0245-1-x86_64.hpkg",
-          "digest": "sha256:3459c3d71777ea01b30ccf53c3d14e317c5da901b1e9576a739c24049e9a5ff7"
+          "name": "summit-0.1.0.git20270101.1703-1-x86_64.hpkg",
+          "size": 60195238,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit-0.1.0.git20270101.1703-1-x86_64.hpkg",
+          "digest": "sha256:49f2ff344c8b5911844cf40f08088a4431d6a02175e59b30e3144b44635311b2"
         },
         {
           "name": "summit_tor-0.4.9.18-5-arm64.hpkg",
@@ -88039,28 +88315,28 @@
           "digest": "sha256:21f0959b9b2a28929c1ec27a692df6fe58326bcf8efbedeed2531fc06859a90c"
         },
         {
-          "name": "summit_webkit-1.10.1.git20270101.0245-1-arm64.hpkg",
-          "size": 113839205,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20270101.0245-1-arm64.hpkg",
-          "digest": "sha256:b184bbda5d604cbcb5c4bc1793ee8ef74ce1d67a113824e60fcd7dd436c8d8cf"
+          "name": "summit_webkit-1.10.1.git20270101.1703-1-arm64.hpkg",
+          "size": 113910560,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20270101.1703-1-arm64.hpkg",
+          "digest": "sha256:b7b87293710ea3948e20a0fadc4c88e55ea8176df0d2d0e48e45defbac4fd170"
         },
         {
-          "name": "summit_webkit-1.10.1.git20270101.0245-1-x86_64.hpkg",
-          "size": 114216062,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20270101.0245-1-x86_64.hpkg",
-          "digest": "sha256:c099bdfbf7cfd93050642b1d420ccfb542b8c66c5f6214210edc09fea97cf8b7"
+          "name": "summit_webkit-1.10.1.git20270101.1703-1-x86_64.hpkg",
+          "size": 114214639,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkit-1.10.1.git20270101.1703-1-x86_64.hpkg",
+          "digest": "sha256:757663337098d374e14ed7a93446b5fe98526f78859d0c5df1175cc73ed91f4b"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20270101.0245-1-arm64.hpkg",
-          "size": 923080,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20270101.0245-1-arm64.hpkg",
-          "digest": "sha256:7bbdb99ed55b33f5e125eb68e531b6badc2e702ae2f75a53f9b4c799ed763f46"
+          "name": "summit_webkitlegacy-1.10.1.git20270101.1703-1-arm64.hpkg",
+          "size": 923113,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20270101.1703-1-arm64.hpkg",
+          "digest": "sha256:588bfea8c62d1a3eb4494a49bf0c3a08f267ccbf41b472cf531664816342e684"
         },
         {
-          "name": "summit_webkitlegacy-1.10.1.git20270101.0245-1-x86_64.hpkg",
-          "size": 975007,
-          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20270101.0245-1-x86_64.hpkg",
-          "digest": "sha256:3140a6a18cdb74f776614378de4f929c95c715cae9219ec7a8b7775f0b4d0e9a"
+          "name": "summit_webkitlegacy-1.10.1.git20270101.1703-1-x86_64.hpkg",
+          "size": 975032,
+          "browser_download_url": "https://github.com/airos-works/summit/releases/download/latest/summit_webkitlegacy-1.10.1.git20270101.1703-1-x86_64.hpkg",
+          "digest": "sha256:d09214f9d7bfe0bfef7b6cd0e0ac341690d8151a475d88e4b4692b956416b065"
         }
       ]
     },
