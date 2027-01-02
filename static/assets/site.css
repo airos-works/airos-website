@@ -214,6 +214,7 @@ pre{padding:18px 22px;border-radius:var(--r-sm);background:var(--night);color:#d
 .install :not(pre)>code,.note code{font-family:var(--mono);font-size:.9em;padding:1px 6px;background:var(--panel);border-radius:6px;overflow-wrap:anywhere}.note code{background:var(--white)}
 .note.caution{border-left:4px solid var(--sun)}
 .install+.install{margin-top:-70px}
+.install>div>:first-child{margin-top:0}.app-actions{margin-bottom:28px}
 
 /* Report an issue */
 .report-option{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--white);text-decoration:none;color:var(--ink);min-width:0;transition:background .2s,border-color .2s,transform .2s}

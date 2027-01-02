@@ -495,5 +495,57 @@
     "credit": "Shows the Android apps of Reddit and Duolingo; Reddit and Duolingo are trademarks of their owners, and the captures are not endorsed by them",
     "width": 760,
     "height": 800
+  },
+  {
+    "id": "aircal",
+    "title": "airCal · week",
+    "category": "Everyday",
+    "file": "aircal.png",
+    "description": "A week of events from several calendars, with the month and the upcoming events and tasks in the sidebar.",
+    "source": "https://github.com/airos-works/airCal",
+    "captured": "2027-01-02",
+    "provenance": "QMP screendump of a QEMU/KVM VM (1440×900) running the 2 January 2027 x86-64 image (hrev60207-5251) live, with the aircal 1.0.0-13 package it includes; native window region below the title tab, pointer moved off the window, no other edits. The account is a made-up one on airCal's own test server (tools/fake-cloud.py), not Google's, and the VM's clock was set to 29 December 2026 to match its events.",
+    "credit": "Example data",
+    "width": 1289,
+    "height": 827
+  },
+  {
+    "id": "aircal-tasks",
+    "title": "airCal · tasks",
+    "category": "Everyday",
+    "file": "aircal-tasks.png",
+    "description": "Two task lists with due dates, notes and a subtask.",
+    "source": "https://github.com/airos-works/airCal",
+    "captured": "2027-01-02",
+    "provenance": "The same VM and session as the week capture; native window region below the title tab, pointer moved off the window, no other edits. The account is a made-up one on airCal's own test server (tools/fake-cloud.py), not Google's, and the VM's clock was set to 29 December 2026 to match its events.",
+    "credit": "Example data",
+    "width": 1289,
+    "height": 827
+  },
+  {
+    "id": "cloud-storage",
+    "title": "Cloud Storage",
+    "category": "System",
+    "file": "cloud-storage.png",
+    "description": "An account that is up to date, with its folder, sync direction, Settings Sync and the settings for all accounts.",
+    "source": "https://github.com/airos-works/haiku/blob/master/docs/airos/CLOUD-STORAGE.md",
+    "captured": "2027-01-02",
+    "provenance": "QMP screendump of a QEMU/KVM VM (1440×900) running the 2 January 2027 x86-64 image (hrev60207-5251) live. The account is a WebDAV server (rclone serve webdav) in the same VM with made-up files; native window region below the title tab, no other edits.",
+    "credit": "Example account",
+    "width": 787,
+    "height": 691
+  },
+  {
+    "id": "cloud-storage-services",
+    "title": "Cloud Storage · add an account",
+    "category": "System",
+    "file": "cloud-storage-services.png",
+    "description": "Choosing a service, with Google Drive selected.",
+    "source": "https://github.com/airos-works/haiku/blob/master/docs/airos/CLOUD-STORAGE.md",
+    "captured": "2027-01-02",
+    "provenance": "The same VM and session as the Cloud Storage capture; native window region below the title tab, no other edits.",
+    "credit": "Product names and logos belong to their owners, who do not endorse airOS",
+    "width": 693,
+    "height": 426
   }
 ]

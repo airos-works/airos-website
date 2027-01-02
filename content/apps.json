@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-07",
+  "reviewed": "2027-01-02",
   "tabs": [
     {
       "id": "office",
@@ -352,9 +352,31 @@
       "id": "everyday",
       "label": "Everyday",
       "heading": "And the everyday favourites",
-      "tag": "Clipboard, screenshots and images",
-      "lead": "A clipboard history, a screenshot editor and an image writer: small tools that are always within reach.",
+      "tag": "Calendar, clipboard, screenshots and images",
+      "lead": "A calendar with your to-dos, a clipboard history, a screenshot editor and an image writer: small tools that are always within reach.",
       "items": [
+        {
+          "id": "aircal",
+          "title": "airCal",
+          "text": "Calendars and to-dos in one native window. Type what you mean, see it in a clean day, week, month or year, and keep it in sync with Google, iCloud, Todoist and other services.",
+          "features": [
+            "Plain-English entry: “Lunch with Sam tomorrow 12:30pm” or “todo Pay rent due Nov 1”, with a live preview of what will be created",
+            "Day, week, month and year views; drag to create, move and resize events, with undo and redo",
+            "Tasks with due dates, priorities, labels and subtasks, shown in the calendar on the day they are due",
+            "Two-way sync with Google Calendar and Google Tasks, CalDAV (iCloud, Fastmail, Nextcloud and others) and Todoist",
+            "Works offline and sends your changes later; alerts arrive as system notifications",
+            "Included in every airOS image, with a touch layout for phones and tablets"
+          ],
+          "source": "https://github.com/airos-works/airCal/blob/main/README.md",
+          "screenshots": [
+            "aircal",
+            "aircal-tasks"
+          ],
+          "wide": true,
+          "report_repo": "haiku",
+          "page": "apps/aircal/",
+          "download": "downloads/#aircal"
+        },
         {
           "id": "clipper",
           "title": "Clipper",
@@ -458,10 +480,10 @@
     {
       "id": "system",
       "label": "System",
-      "summary": "Media preferences · MediaConverter · Bluetooth · Wi-Fi · Screen · Quick Look · Network shares · Mail · Terminal",
+      "summary": "Media preferences · MediaConverter · Bluetooth · Wi-Fi · Screen · Quick Look · Network shares · Cloud Storage · Mail · Terminal",
       "heading": "Haiku’s own apps, reworked",
       "tag": "Included in airOS system builds",
-      "lead": "The apps and preferences that come with the system have been rebuilt or added: clearer Media preferences, a new MediaConverter, new Wi-Fi and Bluetooth panels, a Screen panel for several monitors, Quick Look and network shares in Tracker, a new Mail app and a faster Terminal.",
+      "lead": "The apps and preferences that come with the system have been rebuilt or added: clearer Media preferences, a new MediaConverter, new Wi-Fi and Bluetooth panels, a Screen panel for several monitors, Quick Look and network shares in Tracker, folders synced with your cloud storage, a new Mail app and a faster Terminal.",
       "note": "GPU encoding depends on the installed driver and card: AMD VA-API includes AV1 on verified VCN 4 hardware; NVIDIA NVENC runs a self-test before use; the Dragon Q8B encodes H.264 and HEVC on its Iris codec. Other codecs and devices may use the CPU. Check MediaConverter’s Video hardware window for the current machine. Wi-Fi and Bluetooth have been tested with Intel AX210, MediaTek MT7922 and AIC8800 radios; see the hardware notes for other cards. Arranging and mirroring several monitors needs a graphics driver that supports display layouts, such as AMD’s and NVIDIA’s; with the VESA and frame buffer drivers, Screen sets and scales a single display.",
       "items": [
         {
@@ -570,6 +592,27 @@
           ],
           "source": "https://github.com/airos-works/haiku/tree/master/src/add-ons/kernel/file_systems/smbfs",
           "screenshot": "network-shares",
+          "download": "downloads/#system"
+        },
+        {
+          "id": "cloud-storage",
+          "title": "Cloud Storage",
+          "text": "Keep folders on your computer in sync with the cloud storage you already use. Sign in, choose the folders you want, and work with ordinary files in Tracker.",
+          "features": [
+            "Dropbox, Google Drive, OneDrive, Box, pCloud, Proton Drive, MEGA, iCloud Drive, Nextcloud, WebDAV and SFTP",
+            "Sync both ways, download only or upload only, and leave any folder in the cloud",
+            "Syncs seconds after a file changes and checks the cloud on a schedule you choose, with optional speed limits",
+            "A file changed on both sides is kept twice, and a sync that would delete more than half your files stops and asks",
+            "Settings Sync carries the accounts and settings of your apps to your other computers, encrypted with your passphrase",
+            "Built on the open-source rclone"
+          ],
+          "source": "https://github.com/airos-works/haiku/blob/master/docs/airos/CLOUD-STORAGE.md",
+          "screenshots": [
+            "cloud-storage",
+            "cloud-storage-services"
+          ],
+          "wide": true,
+          "page": "apps/cloud-storage/",
           "download": "downloads/#system"
         },
         {

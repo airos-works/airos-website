@@ -53,6 +53,14 @@ both from the repository's actual Pages configuration.
   Mail, Terminal), so no app appears in two tabs. A panel
   opens when its tab is selected; links to a panel or to an app inside one open it.
   Without JavaScript the tabs are jump links and every panel is shown.
+- App pages (`apps/aircal/`, `apps/cloud-storage/`) and the privacy policy (`privacy/`, linked from every
+  page's footer; `check.py` enforces that): the home pages and policy that Google's OAuth registrations
+  for the two apps name, so their addresses must not move. The policy states what the code does, checked
+  on 2 January 2027 against airCal 2aa0d61 (`src/sync/OAuth.cpp`, `src/platform/KeyStoreSecrets.cpp`,
+  `src/sync/SettingsSync.h`) and airos-works/haiku ea98cc78b5 (`src/servers/cloud_storage`,
+  `docs/airos/CLOUD-STORAGE.md`, `docs/airos/SETTINGS-SYNC.md`). When an app asks for another scope, keeps
+  data elsewhere or talks to another service, change the policy and `PRIVACY_DATE` first. When the apps ship
+  with a Google client of their own, remove the two "OAuth client" notes in `aircal()` and `cloud_storage()`.
 - New hardware: curated capabilities, gaps and links to the lab's test notes.
 - Documentation (`docs/`): developer documentation built by `scripts/docs.py`. It does not
   repeat Haiku's API reference; it links to the Haiku Book and the Be Book and documents only
@@ -184,6 +192,11 @@ artwork is MIT-licensed. The 96-pixel transparent PNGs were rendered from recove
 `BEOS:ICON` resources on the X399 and reviewed at 16–128 pixels on light and dark
 backgrounds. [`content/native-icons.json`](content/native-icons.json) pins their
 fork source commits and records the HVIF and PNG hashes.
+
+airCal's and Cloud Storage's 96-pixel icons were rendered from the `BEOS:ICON` attribute of the
+installed apps with the airos-icons skill's renderer, compared with Haiku's HVIFTranslator at 64 pixels.
+Their captures (2 January 2027) come from the release image in a QEMU VM with made-up accounts: airCal's
+`tools/fake-cloud.py` and a local `rclone serve webdav`.
 
 Curated content lives in `content/`. `static/assets/` holds the logo, original
 captures, CSS and JavaScript. The build produces `dist/`. Screenshots are real captures, with capture dates, dimensions and provenance in

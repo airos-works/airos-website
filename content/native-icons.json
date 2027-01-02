@@ -35,6 +35,24 @@
       "hvif_sha256": "4f706eff6ce4db06ee3b78dd94b968a5b5b48ba80ad55c2a1339931a25ef73d8",
       "png": "static/assets/icons/amp.png",
       "png_sha256": "202a553b7062f6d5ae840d5d06094063b0448f4820f476504627f4c8d225232f"
+    },
+    {
+      "app": "aircal",
+      "author": "airCal contributors",
+      "source": "https://github.com/airos-works/airCal/blob/2aa0d61/resources/airCal.hvif",
+      "hvif_sha256": "8f6c08b948d9d17c1fa9a475425ca6ef62a90af75d6ffa8fa28495777a474898",
+      "png": "static/assets/icons/aircal.png",
+      "png_sha256": "a7126152c8b80872699492f4c7c612d693688c8b83f5ba437996adfc75f430d6",
+      "renderer": "airos-icons skill’s HVIF renderer, from the BEOS:ICON attribute of the installed app; compared with Haiku’s HVIFTranslator at 64 pixels"
+    },
+    {
+      "app": "cloud-storage",
+      "author": "airOS contributors",
+      "source": "https://github.com/airos-works/haiku/blob/ea98cc78b5/src/preferences/cloudstorage/CloudStorage.rdef",
+      "hvif_sha256": "1d6b63d6a27b0b48d73dbc48f961ae4378f215f0d025f157caf0b595d19d7b08",
+      "png": "static/assets/icons/cloud-storage.png",
+      "png_sha256": "e1a359559d19e517250d2f4a4b103e0a5c8b1e78c879c958155969b66adae50d",
+      "renderer": "As aircal"
     }
   ]
 }

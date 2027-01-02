@@ -24,6 +24,9 @@ NAV = [('', 'Project'), ('apps/', 'Apps'), (SUMMIT_SITE, 'Summit'), ('hardware/'
 # Documentation's menu in the header: the API pages (docs/ and the pages under it
 # but the guides), the installation guides and running air/OS in a virtual machine.
 DOCS_MENU = [('docs/', 'API'), ('docs/install/', 'Installation'), ('docs/virtualization/', 'Virtualization')]
+# The privacy policy, linked from every page's footer. Google's sign-in registrations for airCal and
+# Cloud Storage name this address, so it must not move.
+PRIVACY = ('privacy/', 'Privacy')
 # The community subreddit, linked from the header (icon) and the footer.
 REDDIT = 'https://reddit.com/r/air_os'
 REDDIT_ICON = '<svg class="reddit-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14.6" rx="8" ry="5.6"/><circle cx="4.9" cy="10.6" r="1.7"/><circle cx="19.1" cy="10.6" r="1.7"/><path d="M12 9l1.3-4.8 3.6.9"/><circle cx="18.4" cy="5.4" r="1.4"/><circle class="dot" cx="9.1" cy="13.6" r=".6"/><circle class="dot" cx="14.9" cy="13.6" r=".6"/><path d="M9.2 17.1c1.7 1.1 3.9 1.1 5.6 0"/></svg>'
@@ -37,7 +40,7 @@ def link(href, label, cls=''):
 
 def page(path, title, description, body):
     canonical = ORIGIN + '/' + path
-    current = lambda p: p == path or p in ('changelog/', 'downloads/', 'docs/') and path.startswith(p)
+    current = lambda p: p == path or p in ('apps/', 'changelog/', 'downloads/', 'docs/') and path.startswith(p)
     def nav_item(p, t):
         if p != 'docs/':
             return link(url(p), t, 'active' if current(p) else '')
@@ -49,7 +52,7 @@ def page(path, title, description, body):
     nav = ''.join(nav_item(p, t) for p, t in NAV if p != 'downloads/')
     cta = link(url('downloads/'), 'Downloads', 'button primary header-cta' + (' active' if current('downloads/') else ''))
     reddit = f'<a class="header-social" href="{REDDIT}" aria-label="air/OS on Reddit" title="r/air_os on Reddit">{REDDIT_ICON}</a>'
-    footer_links = ''.join(f'<li>{link(url(p), t)}</li>' for p, t in NAV[:5] + DOCS_MENU[1:] + NAV[5:])
+    footer_links = ''.join(f'<li>{link(url(p), t)}</li>' for p, t in NAV[:5] + DOCS_MENU[1:] + NAV[5:] + [PRIVACY])
     html = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>air/OS</title><meta name="description" content="{e(description, quote=True)}">
@@ -121,7 +124,8 @@ def app_icon(id, size):
     return f'<img class="app-icon" src="{url("assets/icons/"+id+".png")}" width="{size}" height="{size}" alt="" loading="lazy">'
 
 def feature_row(item, prefix=''):
-    links = link(item['source'], 'Feature and port notes ↗', 'text-link')
+    links = link(url(item['page']), f'More about {e(item["title"])} →', 'text-link') if item.get('page') else ''
+    links += link(item['source'], 'Feature and port notes ↗', 'text-link')
     if download := item.get('download'):
         label = 'In airOS system builds →' if download == 'downloads/#system' else 'Downloads & availability →'
         links += link(url(download), label, 'text-link')
@@ -177,7 +181,90 @@ def applications():
             body += f'<div class="how-it-works"><p class="eyebrow">How it works</p><ol>{steps}</ol></div>'
         body += '</section>'
     body += '<p class="meta">Features and port notes reviewed '+data['reviewed']+'. See each project’s source for current limitations. Found a problem? '+link(url('report/'), 'Report an issue →')+'</p>'
-    page('apps/', 'Applications', 'The airOS apps: the Craft office suite, media tools, developer tools, Docker Desktop, the Summit browser, Proton VPN and Proton Mail Bridge, Clipper, AirShot, AirImager, airDroid for Android apps, and the reworked system apps and preferences.', body)
+    page('apps/', 'Applications', 'The airOS apps: the Craft office suite, media tools, developer tools, Docker Desktop, the Summit browser, Proton VPN and Proton Mail Bridge, Clipper, AirShot, AirImager, the airCal calendar, Cloud Storage, airDroid for Android apps, and the reworked system apps and preferences.', body)
+
+GOOGLE_POLICY = 'https://developers.google.com/terms/api-services-user-data-policy'
+GOOGLE_CONNECTIONS = 'https://myaccount.google.com/connections'
+
+def app_item(id):
+    return next(item for tab in app_tabs()['tabs'] for item in tab.get('items', []) if item['id'] == id)
+
+def section(id, title, body):
+    return f'<section class="install" id="{id}"><h2>{title}</h2><div>{body}</div></section>'
+
+def bullets(items):
+    return '<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'
+
+def app_page(id, kicker, lead, sections, description):
+    # A page of its own for an app that signs in to other services: what it does and what it does
+    # with the account. Google's app registrations use these as the apps' home pages.
+    item = app_item(id)
+    body = intro(kicker, e(item['title']), lead, wide=True)
+    actions = link(url(item['download']), 'Get it with airOS' if item['download'].endswith('#system') else 'Download', 'button primary')
+    body += f'<div class="actions app-actions">{actions}{link(url("privacy/#" + id), "Privacy policy", "button")}{link(item["source"], "Source and notes ↗", "button")}</div>'
+    body += capture(item['screenshots'][0])
+    body += section('features', 'What it does', bullets(e(x) for x in item['features']))
+    body += capture(item['screenshots'][1])
+    body += ''.join(section(*s) for s in sections)
+    page(item['page'], item['title'], description, body)
+
+def aircal():
+    app_page('aircal', 'Calendar and tasks', 'A native calendar and to-do app for airOS. Type what you mean, see your days at a glance, and keep everything in sync with the services you already use.', [
+        ('accounts', 'Your accounts', '<p>airCal works on its own, with a calendar and a task list kept on your computer. Connect an account to bring in the rest:</p>' + bullets([
+            '<strong>Google.</strong> All your Google calendars and Google Tasks lists. You sign in on Google’s page in your browser; airCal never sees your password.',
+            '<strong>CalDAV.</strong> iCloud, Fastmail, Nextcloud and other calendar servers.',
+            '<strong>Todoist.</strong> Your projects and tasks.']) + '<p>Google sign-in currently needs an OAuth client that you create yourself. ' + link('https://github.com/airos-works/airCal/blob/main/README.md#google-calendar-and-google-tasks', 'How to set it up ↗') + '</p>'),
+        ('google-data', 'What airCal does with Google data', '<p>airCal asks Google for access to your calendars and tasks, your name and your email address. It uses them for these things only:</p>' + bullets([
+            '<strong>Calendars:</strong> to show your calendars and events, and to create, change and delete the events you edit.',
+            '<strong>Tasks:</strong> to show your task lists, and to create, change, complete, move and delete the tasks you edit.',
+            '<strong>Name and email address:</strong> to label the account in airCal.']) + f'<p>The data goes directly between your computer and Google. The airOS project has no server in between and never receives it. {link(url("privacy/#aircal"), "Read the privacy policy →")}</p>'),
+    ], 'airCal is a native calendar and to-do app for airOS that syncs with Google Calendar, Google Tasks, CalDAV and Todoist.')
+
+def cloud_storage():
+    app_page('cloud-storage', 'Included in airOS', 'Keep folders on your computer in sync with the cloud storage you already use. Cloud Storage is part of airOS, in the Deskbar’s Preferences menu.', [
+        ('start', 'Setting it up', '<ol><li><strong>Add an account.</strong> Choose the service and sign in, on the service’s own web page or with a user name and password.</li><li><strong>Choose your folders.</strong> Folders you leave unchecked stay in the cloud.</li><li><strong>Start syncing.</strong> Nothing is transferred before this. Your files appear in <code>Cloud Storage</code> in your home folder, or in a folder you choose.</li></ol><p>For Google Drive you can enter an OAuth client of your own. Without one, sign-in uses the shared client of rclone, which its makers are retiring. ' + link('https://rclone.org/drive/#making-your-own-client-id', 'How to make a client ↗') + '</p>'),
+        ('safety', 'Careful with your files', bullets([
+            'The first sync merges the two sides and deletes nothing.',
+            'If a file changed on both sides, both versions are kept.',
+            'If your local folder is missing, for example because its disk is not mounted, syncing stops and nothing is deleted in the cloud.',
+            'If a sync would delete more than half the files on one side, it stops and asks first.',
+            'Removing an account leaves your files where they are, on your computer and in the cloud.'])),
+        ('google-data', 'What Cloud Storage does with Google data', f'<p>If you add a Google Drive account, Cloud Storage asks Google for access to the files in your Drive. It lists, downloads, uploads, changes and deletes files there to keep them the same as the folder on your computer, and shows how much storage is used. It needs access to the whole Drive because the files you want to sync were made by other apps.</p><p>Files go directly between your computer and Google. The airOS project has no server in between and never receives them. {link(url("privacy/#cloud-storage"), "Read the privacy policy →")}</p>'),
+    ], 'Cloud Storage keeps folders on an airOS computer in sync with Google Drive, Dropbox, OneDrive, Proton Drive, Nextcloud and other services.')
+
+# The date of the policy's last change; update it with the text.
+PRIVACY_DATE = '2 January 2027'
+
+def privacy():
+    body = intro(f'Last updated {PRIVACY_DATE}', 'Privacy policy', 'The airOS project does not collect your data. airCal and Cloud Storage talk directly to the services you connect, and what they fetch stays on your computer.', wide=True)
+    body += f'<aside class="note">This policy covers this website, airCal and Cloud Storage. The Summit browser’s privacy details are on {link(SUMMIT_SITE + "/privacy/", "its own website ↗")}. “We” means the airOS project, an independent open-source project.</aside>'
+    body += section('summary', 'In short', bullets([
+        '<strong>No airOS account and no server of ours.</strong> airCal and Cloud Storage send us nothing: no files, calendars, sign-ins or usage statistics.',
+        '<strong>No advertising and no selling of data.</strong>',
+        '<strong>You are in control.</strong> You can remove an account from the app, and withdraw its access at the service, at any time.']))
+    body += section('aircal', 'airCal', '<h3>What it accesses</h3><p>Only the accounts you add. With a Google account, airCal asks for:</p>' + bullets([
+        '<strong>Your Google calendars</strong> (<code>auth/calendar</code>), to show them and to create, change and delete events when you edit them.',
+        '<strong>Your Google Tasks</strong> (<code>auth/tasks</code>), to show your lists and to create, change, complete, move and delete tasks when you edit them.',
+        '<strong>Your name and email address</strong> (<code>openid</code>, <code>email</code>, <code>profile</code>), to label the account in airCal.'])
+        + '<p>With Todoist or a CalDAV server, it accesses the calendars and tasks of that account in the same way.</p><h3>Where it is kept</h3><p>airCal keeps a copy of your events and tasks on your computer, in <code>~/config/settings/airCal</code>, so that it works offline. Sign-ins are kept in the airOS key store, or in a file only your user account can read if the key store is unavailable.</p><h3>Who receives it</h3><p>Only the service the account belongs to. If you invite people to an event, that service sends them the invitation.</p>')
+    body += section('cloud-storage', 'Cloud Storage', '<h3>What it accesses</h3><p>Only the accounts you add. With a Google account, Cloud Storage asks for access to <strong>your Google Drive files</strong> (<code>auth/drive</code>). It uses this to list your folders and to download, upload, change and delete files so that Drive and the folder on your computer stay the same, and to show the storage used. Other services are used in the same way.</p><h3>Where it is kept</h3><p>Synced files are ordinary files in the folder you chose. Sign-ins, settings, a record of the last sync and a log are kept in <code>~/config/settings/CloudStorage</code>, which only your user account can open. Saved sign-ins there are not encrypted, so treat that folder, and any backup of it, as confidential.</p><h3>Who receives it</h3><p>Only the service the account belongs to. Cloud Storage uses the open-source program rclone, which runs on your computer.</p>')
+    body += section('settings-sync', 'Settings Sync', '<p>Settings Sync is off until you turn it on. It copies the accounts and settings of your apps, including airCal’s sign-ins, to a hidden folder in the cloud storage account you choose, so that your other computers can use them. They are encrypted on your computer with your passphrase first. Neither we nor the storage service receives the passphrase; it is saved with your sign-ins on each computer.</p><p>airCal’s copy of your Google events and tasks is not included; each computer fetches its own.</p>')
+    body += section('google', 'Google user data', f'<p>The use and transfer of information received from Google APIs by airCal and Cloud Storage adheres to the {link(GOOGLE_POLICY, "Google API Services User Data Policy ↗")}, including the Limited Use requirements. In particular, Google user data is:</p>' + bullets([
+        'used only for the features described above;',
+        'never received by us, so no person working on airOS can read it;',
+        'never sold, used for advertising or used to train AI models;',
+        'never passed to anyone else, except as you direct: to Google itself, to people you invite, and, encrypted, to the storage account you choose for Settings Sync.']))
+    body += section('control', 'Removing access and deleting data', bullets([
+        '<strong>In airCal:</strong> open Calendar › Accounts… and remove the account. Its sign-in, events and tasks are removed from your computer. Nothing is deleted at the service.',
+        '<strong>In Cloud Storage:</strong> select the account and choose Remove…. Its sign-in is removed and syncing stops. Your files stay on your computer and in the cloud until you delete them.',
+        f'<strong>At Google:</strong> removing an account from an app does not withdraw the permission you gave. Do that at {link(GOOGLE_CONNECTIONS, "your Google Account’s connections ↗")}.',
+        '<strong>Settings Sync:</strong> to erase what it stored, turn it off on your computers and delete the folder <code>.airos-settings-sync</code> from your cloud storage.',
+        'We hold no data about you, so there is nothing for us to delete.']))
+    body += section('website', 'This website', f'<p>airos.works has no accounts, cookies, analytics or advertising.</p>' + bullets([
+        '<strong>GitHub</strong> hosts the site and its downloads, and receives technical data such as your IP address. Pages with download links also ask GitHub’s public interface for the latest builds.',
+        'Links lead to other websites, which have policies of their own.']) + f'<p>See {link("https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement", "GitHub’s privacy statement ↗")}.</p>')
+    body += section('contact', 'Changes and questions', f'<p>If this policy changes, the new version appears here with a new date. {link(GITHUB + "/airos-website/commits/main/scripts/build.py", "Earlier versions are in the site’s public history ↗")}.</p><p>For questions, {link(new_issue("haiku", "Privacy"), "open an issue on GitHub ↗")}. Issues are public, so leave out personal details.</p>')
+    page('privacy/', 'Privacy policy', 'What airCal, Cloud Storage and the airos.works website do with your data, including Google user data: it stays on your computer and with the services you connect.', body)
 
 def image_asset(target):
     im = next((i for i in D['images'] if i['target'] == target), None)
@@ -408,7 +495,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / 'static', OUT)
-    for build in [home, applications, hardware, downloads, write_guide, report, sources, changelog]:
+    for build in [home, applications, aircal, cloud_storage, privacy, hardware, downloads, write_guide, report, sources, changelog]:
         build()
     # The developer documentation: Haiku's API differences and the Neural Kit.
     sys.path.insert(0, str(ROOT / 'scripts'))
