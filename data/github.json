@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:59:20+00:00",
+  "updated": "2027-01-02T06:41:55+00:00",
   "ci_head": "0f0dfb97280b4280169cd15e96861c25379674a9",
   "sources": [
     {
@@ -51125,8 +51125,14 @@
       "description": "A native WebKit browser with reader mode, a PDF viewer, extensions, streaming media and developer tools.",
       "group": "Applications",
       "ref": "main",
-      "head": "c457e58fa7d9b058a14e19bd9ac90643245420a3",
+      "head": "1ed8ab92af1e07a3ed2cf118dbb0bd87061a11e3",
       "commits": [
+        {
+          "sha": "1ed8ab92af1e07a3ed2cf118dbb0bd87061a11e3",
+          "url": "https://github.com/airos-works/summit/commit/1ed8ab92af1e07a3ed2cf118dbb0bd87061a11e3",
+          "date": "2027-01-02T05:59:52Z",
+          "subject": "Android: the click of a tap comes from its finger (#1385)"
+        },
         {
           "sha": "c457e58fa7d9b058a14e19bd9ac90643245420a3",
           "url": "https://github.com/airos-works/summit/commit/c457e58fa7d9b058a14e19bd9ac90643245420a3",
@@ -89924,16 +89930,16 @@
           "digest": "sha256:ebe035505a0bb6fc5352f954611e6134dcad5132cf2b4954252a96a08247d7c3"
         },
         {
-          "name": "manifest.json",
-          "size": 18468,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20270102034410-ea98cc78b5/manifest.json",
-          "digest": "sha256:38bb18dee73b0b72d8be78dc6f16b22ac36674efc64e67010a8741009fe4a9f3"
-        },
-        {
           "name": "airos-x86_64.iso.xz.sha256",
           "size": 86,
           "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20270102034410-ea98cc78b5/airos-x86_64.iso.xz.sha256",
           "digest": "sha256:af2dbdce6f625fdae492376edfc7b2bc87842d6ac6c752689cca248051e2c299"
+        },
+        {
+          "name": "manifest.json",
+          "size": 18468,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-x86_64-20270102034410-ea98cc78b5/manifest.json",
+          "digest": "sha256:38bb18dee73b0b72d8be78dc6f16b22ac36674efc64e67010a8741009fe4a9f3"
         }
       ]
     },
@@ -89968,12 +89974,6 @@
       "published": "2027-01-02T03:14:46Z",
       "assets": [
         {
-          "name": "manifest.json",
-          "size": 17216,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20270102031242-ea98cc78b5/manifest.json",
-          "digest": "sha256:1e52a6ef4f4235fb809c9ffe0d0d8539196f2f1dad2fe0eaef74956bb7cf5eee"
-        },
-        {
           "name": "airos-rpi4.img.xz",
           "size": 754575820,
           "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20270102031242-ea98cc78b5/airos-rpi4.img.xz",
@@ -89984,6 +89984,12 @@
           "size": 84,
           "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20270102031242-ea98cc78b5/airos-rpi4.img.xz.sha256",
           "digest": "sha256:beabf957106d77ee50ec1654f219e87f66f79149c01933a6166d97f5959eb70b"
+        },
+        {
+          "name": "manifest.json",
+          "size": 17216,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-rpi4-20270102031242-ea98cc78b5/manifest.json",
+          "digest": "sha256:1e52a6ef4f4235fb809c9ffe0d0d8539196f2f1dad2fe0eaef74956bb7cf5eee"
         }
       ]
     },
@@ -90018,10 +90024,10 @@
       "published": "2027-01-02T03:35:12Z",
       "assets": [
         {
-          "name": "airos-apple.img.xz",
-          "size": 752364540,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20270102033057-ea98cc78b5/airos-apple.img.xz",
-          "digest": "sha256:8e440a7c772464f2cedd2e5e15239f2af811ac3accc956184f2b624ac6246c67"
+          "name": "airos-apple-loader.efi",
+          "size": 1475050,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20270102033057-ea98cc78b5/airos-apple-loader.efi",
+          "digest": "sha256:f981b029d9b2ffd1d87fe0135160c0250b6ed4a62e32af13d1c23ca89c53a8ce"
         },
         {
           "name": "airos-apple-loader.efi.sha256",
@@ -90030,10 +90036,10 @@
           "digest": "sha256:9687b663ac49d617551da58906b12c361e474fb17f2876fb527442e26f4d46e2"
         },
         {
-          "name": "airos-apple-loader.efi",
-          "size": 1475050,
-          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20270102033057-ea98cc78b5/airos-apple-loader.efi",
-          "digest": "sha256:f981b029d9b2ffd1d87fe0135160c0250b6ed4a62e32af13d1c23ca89c53a8ce"
+          "name": "airos-apple.img.xz",
+          "size": 752364540,
+          "browser_download_url": "https://github.com/airos-works/haiku/releases/download/image-apple-20270102033057-ea98cc78b5/airos-apple.img.xz",
+          "digest": "sha256:8e440a7c772464f2cedd2e5e15239f2af811ac3accc956184f2b624ac6246c67"
         },
         {
           "name": "airos-apple.img.xz.sha256",
